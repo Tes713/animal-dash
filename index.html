@@ -10,7 +10,7 @@
    ※ 다음 버전에서도 window.__UPD.swapped 약속은 그대로 지킬 것 */
 (function(){
 var SITE="https://tes713.github.io/animal-dash/";
-var BUILT=88;
+var BUILT=89;
 var W=window,U=W.__UPD||(W.__UPD={});
 var swappedIn=!!U.swapped;
 U.site=SITE;U.built=BUILT;U.running=BUILT;U.ok=0;
@@ -2106,6 +2106,54 @@ body #game #message.isOver #rankMbtn,body #game #message.isOver #setMbtn{display
 #game .setRow.updRow .ic .ic,#game .setRow.updRow .ic svg{width:26px;height:26px}
 #game .setRow.updRow.hot{background:linear-gradient(180deg,#9cf08a,#4fc04a)!important;color:#10300f!important;box-shadow:0 5px 0 #1c4a16,0 0 0 3px rgba(120,230,120,.35),0 0 14px rgba(120,230,120,.45)!important;text-shadow:none!important}
 #game .setRow.updRow.hot .go{color:#10300f!important}
+</style>
+<style id="v89">
+/* (89) 대결 : 표창 버튼 없음 · ② 능력이 표창 자리로 */
+#game.battle #shieldBtn{display:none!important}
+#game.battle #fu2Btn{right:80px;bottom:24px}
+
+/* (89) 대결 VS 화면 : 프로필 카드 */
+#vsSplash .vsCard{position:relative;overflow:hidden;width:min(172px,100%);margin:0 auto;padding:12px 6px 12px;box-sizing:border-box;border-radius:22px;border:4px solid #2b160b;box-shadow:0 6px 0 rgba(43,22,11,.55),0 12px 26px rgba(0,0,0,.35);background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.08))}
+#vsSplash .vsCard>*{position:relative;z-index:1}
+#vsSplash .vsCard .vsPort{width:108px;height:108px}
+#vsSplash .vsCard .vsPort canvas{width:108px;height:108px}
+#vsSplash .vsCard .vsName{font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 2px}
+#vsSplash .vsTier{display:flex;justify-content:center;margin:3px 0 2px;font-size:12px}
+#vsSplash .vsTier .tierChip{padding:2px 8px 2px 4px;border-radius:10px;background:rgba(10,6,30,.45);border:2px solid rgba(43,22,11,.8)}
+#vsSplash .vsTier .tierChip svg{width:18px;height:18px}
+#vsSplash .vsCard .vsSub{font-size:12px}
+
+/* (89) 애니멀 사커 : 경기 전 프로필 */
+#scScreen .scVs{position:absolute;inset:0;z-index:95;display:none;overflow:hidden;font-family:var(--font);color:#fff;touch-action:none;user-select:none}
+#scScreen .scVs.on{display:block}
+#scScreen .scVs.out{animation:scVsOut .38s ease-in forwards}
+@keyframes scVsOut{to{opacity:0;transform:scale(1.06)}}
+#scScreen .scVsBg{position:absolute;inset:0;background:linear-gradient(105deg,rgba(40,120,255,.93) 0 49.5%,#ffe14a 49.5% 50.5%,rgba(255,60,82,.93) 50.5% 100%)}
+#scScreen .scVsBg::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(105deg,rgba(255,255,255,.06) 0 18px,rgba(255,255,255,0) 18px 40px)}
+#scScreen .scVsCol{position:absolute;top:50%;width:45%;display:flex;flex-direction:column;align-items:center;gap:10px;transform:translateY(-50%)}
+#scScreen .scVsCol.l{left:2.5%}
+#scScreen .scVsCol.r{right:2.5%}
+#scScreen .scVsT{font-size:15px;font-weight:900;padding:3px 14px;border-radius:12px;border:3px solid #2b160b;background:rgba(10,10,40,.45);text-shadow:1.5px 0 #2b160b,-1.5px 0 #2b160b,0 1.5px #2b160b,0 -1.5px #2b160b;opacity:0;animation:scVsFade .3s ease-out .05s forwards}
+#scScreen .scVsC{position:relative;overflow:hidden;width:100%;max-width:170px;box-sizing:border-box;padding:8px 6px 9px;border-radius:20px;border:4px solid #2b160b;box-shadow:0 5px 0 rgba(43,22,11,.55),0 10px 22px rgba(0,0,0,.3);background:linear-gradient(180deg,rgba(255,255,255,.26),rgba(255,255,255,.08));text-align:center;opacity:0}
+#scScreen .scVsCol.l .scVsC{animation:scVsInL .45s cubic-bezier(.2,.9,.3,1.15) var(--d) forwards}
+#scScreen .scVsCol.r .scVsC{animation:scVsInR .45s cubic-bezier(.2,.9,.3,1.15) var(--d) forwards}
+@keyframes scVsInL{from{opacity:0;transform:translateX(-120%)}to{opacity:1;transform:none}}
+@keyframes scVsInR{from{opacity:0;transform:translateX(120%)}to{opacity:1;transform:none}}
+@keyframes scVsFade{to{opacity:1}}
+#scScreen .scVsC>*{position:relative;z-index:1}
+#scScreen .scVsC.me{outline:3px solid #ffe85a;outline-offset:-1px}
+#scScreen .scVsC .pt{width:72px;height:72px;margin:0 auto 3px;border-radius:50%;border:3px solid #2b160b;background:radial-gradient(circle,rgba(255,255,255,.6),rgba(255,255,255,.12) 70%);box-shadow:0 3px 0 rgba(43,22,11,.5)}
+#scScreen .scVsC .pt canvas{width:66px;height:66px;display:block}
+#scScreen .scVsC .nm{display:block;font-size:15px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:2px 0 #2b160b,-2px 0 #2b160b,0 2px #2b160b,0 -2px #2b160b,1.4px 1.4px #2b160b,-1.4px -1.4px #2b160b,1.4px -1.4px #2b160b,-1.4px 1.4px #2b160b}
+#scScreen .scVsC .tc{display:flex;justify-content:center;margin:2px 0 1px;font-size:11px}
+#scScreen .scVsC .tc .tierChip{padding:1px 7px 1px 3px;border-radius:9px;background:rgba(10,6,30,.45);border:2px solid rgba(43,22,11,.8)}
+#scScreen .scVsC .tc .tierChip svg{width:15px;height:15px}
+#scScreen .scVsC .an{display:block;margin-top:2px;font-size:14px;font-weight:900;color:#ffe85a;text-shadow:1.6px 0 #2b160b,-1.6px 0 #2b160b,0 1.6px #2b160b,0 -1.6px #2b160b}
+#scScreen .scVsC .ab{display:block;margin-top:2px;font-size:11px;font-weight:800;line-height:1.35;text-shadow:1.2px 0 #2b160b,-1.2px 0 #2b160b,0 1.2px #2b160b,0 -1.2px #2b160b}
+#scScreen .scVsMid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(0);font-size:56px;font-weight:900;font-style:italic;color:#ffe14a;text-shadow:0 4px 0 #c75a00,3px 0 #2b160b,-3px 0 #2b160b,0 -3px #2b160b,0 7px 0 #2b160b;animation:scVsSlam .4s cubic-bezier(.2,1.4,.3,1) .5s forwards;z-index:2}
+@keyframes scVsSlam{to{transform:translate(-50%,-50%) scale(1)}}
+#scScreen .scVsSkip{position:absolute;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom));text-align:center;font-size:12px;font-weight:900;opacity:.85;text-shadow:1.2px 0 #2b160b,-1.2px 0 #2b160b,0 1.2px #2b160b,0 -1.2px #2b160b;animation:scVsFade .3s ease-out 1s both}
+#vsSplash .vsMid{z-index:3}
 </style>
 </head>
 
@@ -5501,7 +5549,7 @@ function openModes(){
    <div class="mdCard duel${cur("battle")}" data-m="battle">
      <div class="mdRibbon hot">새 모드</div>
      <div class="mdScene"><div class="mdVs"><div class="l">${curDeer().icon}</div><b>VS</b><div class="r">🐻</div></div><i class="sc w1">▬</i><i class="sc w2">▬</i><i class="sc sp1">▲</i></div>
-     <div class="mdBody"><div class="mdTitle">대결</div><div class="mdDesc">넓은 숲에서 대시 · 표창 · 능력 두 개로<br>온라인 상대나 AI와 한판 붙어요</div><div class="mdChips"><span>🏅 승리 ${wins}회</span><span>${IC("wp")}승리 WP +10</span><span>💪 WP가 오를수록 강한 상대</span></div></div>
+     <div class="mdBody"><div class="mdTitle">대결</div><div class="mdDesc">넓은 숲에서 대시와 능력 두 개로<br>온라인 상대나 AI와 한판 붙어요</div><div class="mdChips"><span>🏅 승리 ${wins}회</span><span>${IC("wp")}승리 WP +10</span><span>💪 WP가 오를수록 강한 상대</span></div></div>
      <div class="mdGo">${go("battle")}</div></div>
    <div class="mdCard def${cur("defense")}" data-m="defense">
      <div class="mdRibbon def">새 모드</div>
@@ -7400,7 +7448,7 @@ function useSkill(){
     ghost(.55);wave(P.x,P.y,66,pal.a,.48,5.5);emblem(P.x,P.y+24,55,pal,.95);flurry(P.x,P.y,28,320,pal,back,.85);
     playSfx("dash");
   }else if(id==="cat"){
-    S.nine=S.nineMax=6;startRing(P,pal,76);flurry(P.x,P.y,28,220,pal,-Math.PI/2,.9);
+    S.nine=S.nineMax=3;startRing(P,pal,76);flurry(P.x,P.y,28,220,pal,-Math.PI/2,.9);
     floatText(P.x,P.y-42,"구사일생 준비!","#ffd76a");playSfx("buy");
   }else if(id==="mole"){
     S.under=.65;S.imm=.7;P.dash=.65;P.vx=P.vy=0;
@@ -7911,7 +7959,7 @@ const AWK={
   rabbit:{n:"초월 점프",d:"더 높고 멀리 뛰고, 착지할 때 충격파로 주변 장애물을 파괴"},
   panda:{n:"금강불괴",d:"지속 2.5초 · 공격을 막을 때마다 충격파로 주변 장애물을 파괴"},
   fox:{n:"분신 환영",d:"더 멀리 돌진 · 지나간 길의 장애물을 모두 파괴 · 돌진 후 짧은 추가 무적"},
-  cat:{n:"아홉 목숨",d:"충돌을 두 번 회피 · 지속 8초"},
+  cat:{n:"아홉 목숨",d:"충돌을 두 번 회피 · 지속 4초"},
   mole:{n:"대지의 분노",d:"더 멀리 이동 · 솟구칠 때 범위 150의 이중 폭발"},
   bear:{n:"대지 붕괴",d:"범위 확대 · 두 번 연속 강타 · 충격파가 더 오래 퍼짐"},
   lion:{n:"왕의 참격",d:"참격 5발 · 더 크고 빠르며 더 멀리 날아감"}
@@ -7963,7 +8011,7 @@ function awakenStart(id){
   if(id==="base"){S.spd=3.0;P.speedBonus+=.3;S.awSp=.3;}
   else if(id==="panda"){S.imm=Math.max(S.imm,2.5);S.steel=2.5;}
   else if(id==="fox"){S.ghost=.42;S.imm=.6;P.dash=.42;}
-  else if(id==="cat"){S.nine=S.nineMax=8;S.nineN=2;}
+  else if(id==="cat"){S.nine=S.nineMax=4;S.nineN=2;}
   else if(id==="mole"){S.under=.8;S.imm=.9;P.dash=.8;}
   else if(id==="lion"){S.lunge=.28;}
 }
@@ -14126,9 +14174,9 @@ pfScreen.addEventListener("click",e=>{
    - X : 이번에만 닫음 (다음에 켜면 다시 나옴)
    - 가장 최신 것 하나만 보여 줌
 ========================================================= */
-const PATCH={id:"88",title:"패치 노트",body:[
-  ["이번 업데이트",["🔄 자동 업데이트가 생겼어요 · 이제 새 버전이 나와도 다시 받을 필요 없이 게임을 켜면 알아서 새 버전으로 바뀌어요","🌐 웹 주소 tes713.github.io/animal-dash 에서도 바로 할 수 있어요"]],
-  ["지난 업데이트",["📙 설명서가 생겼어요 · 설정 → 설명서에서 모든 기능을 한눈에 볼 수 있어요","처음 하는 사람은 첫 판이 끝나면 화살표가 설명서까지 안내해 줘요","⚭ 합성 개편 · 같은 두 애니멀로는 합성 애니멀이 하나만 · 이름과 모습은 가장 잘 어울리게 정해져요 (토끼+곰 → 토곰)","⚔ 대결에서 모든 애니멀이 능력 두 개 · ② 두 번째 능력은 보라 버튼 (PC: Q)"]]
+const PATCH={id:"89",title:"패치 노트",body:[
+  ["이번 업데이트",["⚔ 대결에서 단풍잎 표창이 빠졌어요 · 이제 능력 두 개로만 싸워요 · ② 능력은 표창이 있던 자리","⚽ 애니멀 사커도 시작 전에 네 애니멀의 프로필이 나와요 · 대결 · 사커 프로필에 WP 프로필 배경이 보여요","🐱 고양이 구사일생 지속시간이 절반으로 · 🦁 사자 참격은 한 번 쓸 때 하트 2개까지만"]],
+  ["지난 업데이트",["🔄 자동 업데이트가 생겼어요 · 이제 새 버전이 나와도 다시 받을 필요 없이 게임을 켜면 알아서 새 버전으로 바뀌어요","🌐 웹 주소 tes713.github.io/animal-dash 에서도 바로 할 수 있어요","📙 설명서가 생겼어요 · 설정 → 설명서에서 모든 기능을 한눈에 볼 수 있어요","처음 하는 사람은 첫 판이 끝나면 화살표가 설명서까지 안내해 줘요"]]
 ]};
 const PN_KEY="dearDashPatchHide";
 function showPatch(){
@@ -14354,7 +14402,7 @@ function newMatch(){
     p.fu=(p.d&&p.d.fu)||null;p.x2=!!(p.fu&&p.human&&lvOf(p.type)>=10);p.awk=!!(p.human&&typeof isAw==="function"&&(isAw(p.type)||!!p.fu));}
   buildObs();G.score=[0,0];G.win=-1;G.t=0;G.st={hit:0,ko:0,tk:0,thr:0,blk:0,dodge:0};G.owl=[0,0];G.owlBy=[null,null];
   scInitExtra();
-  board();kickoff(true);
+  board();kickoff(true);scVsShow();
 }
 function clearField(){
   G.pt2.length=0;G.rings.length=0;G.texts.length=0;G.pr.length=0;G.fences.length=0;G.zones.length=0;G.carrots.length=0;G.holes.length=0;G.fxs.length=0;G.trails.length=0;G.acorns.length=0;
@@ -14435,6 +14483,7 @@ function open(){
 }
 function close(){
   if(!SCX.on)return;
+  scVsHide();
   sctEnd();
   SCX.on=false;cancelAnimationFrame(raf);scr.classList.remove("on");
   ovPause.classList.remove("on");ovEnd.classList.remove("on");
@@ -15051,7 +15100,7 @@ function updPlayer(p,dt){
   if(Math.abs(p.fx)>.15)p.sx=p.fx>0?1:-1;
   /* 사자 참격 (3번) */
   if(p.slash){const S=p.slash;S.t-=pdt;if(S.t<=0){S.t=.13;S.n--;const a=Math.atan2(S.fy,S.fx);
-    G.pr.push({k:"slash",x:p.x+S.fx*(p.r+6),y:p.y+S.fy*(p.r+6),vx:S.fx*(S.aw?620:560),vy:S.fy*(S.aw?620:560),a,team:p.team,own:p,life:.62,r:S.aw?28:24,hit:{},tr:[]});sfx("slash");if(S.n<=0)p.slash=null;}}
+    G.pr.push({k:"slash",x:p.x+S.fx*(p.r+6),y:p.y+S.fy*(p.r+6),vx:S.fx*(S.aw?620:560),vy:S.fy*(S.aw?620:560),a,team:p.team,own:p,life:.62,r:S.aw?28:24,hit:{},tr:[],cast:S.cast||(S.cast={})});sfx("slash");if(S.n<=0)p.slash=null;}}
   /* 곰 대지 강타 */
   if(p.slam>0){p.slam-=pdt;if(p.slam<=0){p.slam=0;sfx("slam");G.shake=Math.max(G.shake,12);ring(p.x,p.y+8,"#e8c890",12,118,.42,9);ring(p.x,p.y+8,"#ffffff",8,96,.3,3);dust(p.x,p.y+8,24);rocks(p.x,p.y+8,18,330);impact(p.x,p.y-4,"#ffd28a",48);
     addFx({k:"crack",x:p.x,y:p.y+10,life:2.4});
@@ -15145,7 +15194,7 @@ function updProj(dt){
       r.hit[q.id]=1;
       /* 거북이 등껍질 : 금빛 표창으로 되돌려 보냄 */
       if(q.shell>0){const[dx,dy]=nrm(-r.vx,-r.vy);G.pr.push({k:"star",x:q.x+dx*(q.r+8),y:q.y+dy*(q.r+8),vx:dx*560,vy:dy*560,team:q.team,own:q,life:.9,r:13,rot:0,hit:{}});ftext(q.x,q.y-q.r*2.6,"반사!","#ffd76a",15);sfx("block");dead=true;break;}
-      const res=hurt(q,r.own,"proj",r.x-r.vx*.05,r.y-r.vy*.05,r.k==="slash"?.1:.65);
+      if(r.cast&&(r.cast[q.id]|0)>=2)continue;const res=hurt(q,r.own,"proj",r.x-r.vx*.05,r.y-r.vy*.05,r.k==="slash"?.1:.65);if(res==="hit"&&r.cast)r.cast[q.id]=(r.cast[q.id]|0)+1;
       if(res==="miss"){r.hit[q.id]=0;continue;}
       if(res==="block"||res==="hit"||res==="dodge"){if(r.k!=="slash"||res==="block")dead=true;if(r.k==="yarn"){burst(r.x,r.y,10,["#ff8ad8","#ffd0f0"],40,180,"dot");}}
       if(dead)break;
@@ -15174,9 +15223,10 @@ function updWorld(dt){
   G.shake=Math.max(0,G.shake-dt*30);G.flash=Math.max(0,G.flash-dt*1.6);G.bounceT=Math.max(0,G.bounceT-dt);
 }
 function update(dt){
+  if(G.vsT>0&&G.phase!=="intro")scVsHide();
   G.t+=dt;G.seaTr=Math.min(1,(G.seaTr||0)+dt/1.6);
   if(SCT)sctUpdate(dt);
-  if(G.phase==="intro"){G.kickT-=dt;if(G.kickT<=.6&&!G.goShown){G.goShown=true;showBan("GO!","go",.8);sfx("go");sfx("whistle");vib(25);}if(G.kickT<=0){G.phase="play";G.goShown=false;}}
+  if(G.phase==="intro"){if(G.vsT>0){if(SCT)scVsHide();else{G.vsT-=dt;if(G.vsT<=0)scVsEnd();}}else G.kickT-=dt;if(G.kickT<=.6&&!G.goShown){G.goShown=true;showBan("GO!","go",.8);sfx("go");sfx("whistle");vib(25);}if(G.kickT<=0){G.phase="play";G.goShown=false;}}
   else if(G.phase==="goal"){G.goalT+=dt;rpTick();if(G.goalT>G.goalEnd){G.rp=null;G.rpS=null;rpUI(false);
     if(G.gold){G.win=G.goalBy;G.endWhy="gold";endMatch();return;}
     if(G.score[0]>=WIN||G.score[1]>=WIN){G.win=G.score[0]>=WIN?0:1;G.endWhy="win5";endMatch();return;}
@@ -16309,7 +16359,7 @@ const SC_AB={
   cat:["구사일생 · 잠깐 동안 공격을 한 번 맞아도 피해 없이 넘겨요","털실 공을 던져요. 벽에 튕기며 굴러가 상대에게 피해를 줘요","가끔 공격을 피해요"],
   mole:["땅속으로 파고들어 돌진해요. 한 번 더 누르면 그 자리에서 솟구쳐 주변 상대에게 피해를 줘요","굴 입구를 파 둬요. 한 번 더 누르면 입구까지 땅굴로 돌아가 솟구쳐요","땅굴로 지나간 길에서는 우리 팀이 빨라져요"],
   bear:["뛰어올라 땅을 내려찍어요. 주변 상대에게 피해를 주고 나무 상자도 부서져요","꿀단지를 던져요. 꿀밭에서는 상대가 느려지고 공도 멈춰요",""],
-  lion:["참격을 3번 날려요. 3번 모두 맞으면 상대가 기절해요","황금 갈기 · 앞에서 오는 공격과 태클을 막고 공을 튕겨 내요","가까이 있는 상대가 조금 느려져요"],
+  lion:["참격을 3번 날려요. 한 번 쓸 때 상대 체력은 2칸까지만 줄어요","황금 갈기 · 앞에서 오는 공격과 태클을 막고 공을 튕겨 내요","가까이 있는 상대가 조금 느려져요"],
   squirrel:["도토리 함정을 심어요. 최대 3개까지, 상대가 밟으면 펑 터져요","버섯 우산을 펼쳐요. 날아오는 공격을 막아요",""],
   turtle:["등껍질 · 모든 공격을 막고, 날아온 공격은 금빛 표창으로 되돌려요. 대신 느려져요","되감기 · 3초 전 자리와 체력으로 돌아가요",""],
   owl:["한밤의 눈 · 3초 동안 상대 팀 전부가 느려져요. 우리 팀이 던진 공은 그대로예요","잠깐 날아올라 상대와 지형을 넘어가요","경기 시간이 지날수록 조금씩 빨라져요"]
@@ -16488,6 +16538,33 @@ function sctScreen(g){
   const tx=MINI.x+MINI.w+16+pu*4,ty=MINI.y+MINI.h/2;g.strokeText("◀ 작은 지도",tx,ty);g.fillText("◀ 작은 지도",tx,ty);
   g.restore();
 }
+/* (89) 경기 전 프로필 : 네 동물이 누구인지 한눈에 · WP 프로필 배경 · 누르면 넘기기 */
+let vsEl=null,vsDevT=0;
+function scVsShow(dev){
+  try{
+    if(SCT&&!dev)return;
+    if(!vsEl){vsEl=document.createElement("div");vsEl.className="scVs";scr.appendChild(vsEl);
+      vsEl.addEventListener("pointerdown",e=>{e.stopPropagation();e.preventDefault();if(G.vsT>.4)G.vsT=.3;else if(vsDevT){clearTimeout(vsDevT);vsDevT=0;scVsHide();}});}
+    let g0="",tg="bronze",w=0;try{g0=prof.g||"";}catch(e){}try{w=wpGet();tg=TIERS[tierIdx(w)].id;}catch(e){}
+    const card=(p,i,k)=>{const d=p.d||{},a1=(d.ab&&d.ab.n)||"",a2=(d.ab2&&d.ab2.n)||"",g=p.human?g0:tg;
+      const nm=p.human?escH(String(myName||"나").slice(0,12)):(p.team===0?"팀원 AI":"상대 AI");
+      return `<div class="scVsC${g?" pfBg pfBg-"+g:""}${p.human?" me":""}" style="--d:${(.15+k*.12).toFixed(2)}s"><div class="pt"><canvas width="128" height="128" data-i="${i}"></canvas></div>`+
+        `<b class="nm">${nm}</b>${p.human?`<div class="tc">${tierChip(w)}</div>`:""}<span class="an">${escH(d.n||"")}</span><span class="ab">① ${escH(a1)}${a2?`<br>② ${escH(a2)}`:""}</span></div>`;};
+    const col=t=>G.P.filter(p=>p.team===t).map((p,k)=>card(p,G.P.indexOf(p),k)).join("");
+    vsEl.innerHTML=`<div class="scVsBg"></div><div class="scVsCol l"><div class="scVsT">${TEAM[0].n} 팀</div>${col(0)}</div><div class="scVsMid">VS</div><div class="scVsCol r"><div class="scVsT">${TEAM[1].n} 팀</div>${col(1)}</div><div class="scVsSkip">화면을 누르면 바로 시작</div>`;
+    vsEl.querySelectorAll("canvas[data-i]").forEach(cv=>{const p=G.P[+cv.dataset.i];if(!p)return;const g=cv.getContext("2d");g.setTransform(2,0,0,2,0,0);g.clearRect(0,0,64,64);g.save();g.translate(32,41);const s=.8*Math.max(.8,Math.min(1.1,p.sz||1));g.scale(p.team?-s:s,s);try{paintDeerX(g,p.skin,{time:.6,walk:0,moving:false,bounce:0,ai:1},p.type);}catch(e){}g.restore();});
+    vsEl.classList.remove("out");vsEl.classList.add("on");
+    if(dev){clearTimeout(vsDevT);vsDevT=setTimeout(()=>{vsDevT=0;scVsHide();},3200);return;}
+    G.vsT=3.2;banEl.classList.remove("on");clearTimeout(banEl._t);
+  }catch(e){G.vsT=0;scVsHide();}
+}
+function scVsEnd(){
+  G.vsT=0;
+  if(vsEl){vsEl.classList.add("out");setTimeout(()=>{if(vsEl&&!(G.vsT>0)&&!vsDevT)vsEl.classList.remove("on","out");},380);}
+  showBan("READY?","ready",1.1);sfx("ready");
+}
+function scVsHide(){G.vsT=0;if(vsEl)vsEl.classList.remove("on","out");}
+SCX.vs=()=>scVsShow(true);SCX.vsHide=scVsHide;
 SCX.sct=()=>SCT;SCX.sctGo=i=>sctGo(i);
 
 SCX.paintCard=function(k){
@@ -16640,7 +16717,7 @@ function drawAiLeaf(o){
    - 켤 때 · 시작 버튼 누를 때 · 앱으로 돌아올 때 · 2분마다 확인
    - 인터넷이 안 되거나 서버 값을 못 읽으면 그냥 플레이 가능
 ========================================================= */
-const GAME_VER=Math.max(+PATCH.id,88);
+const GAME_VER=Math.max(+PATCH.id,89);
 let verLocked=0,verBusy=false,verLast=0;
 async function verCheck(force){
   if(!LB_URL||verBusy)return verLocked;
@@ -18118,10 +18195,10 @@ function btResult(wd,o){
   const Tme=btTitles(won,st.thr,st.lfHit,st.pHurt),Tai=btTitles(!won,aThr,st.aiLfHit,st.dmg);
   const pct=(h,t)=>t>0?Math.round(h/t*100)+"%":"-";
   const card=(isMe,i)=>{const win=isMe?won:!won,T=isMe?Tme:Tai;
-    const rows=isMe?[["준 피해",st.dmg],["받은 피해",st.pHurt],["표창 명중",st.lfHit+"/"+st.thr],["아이템",st.itP]]:[["준 피해",st.pHurt],["받은 피해",st.dmg],["표창 명중",st.aiLfHit+"/"+aThr],["아이템",st.itA]];
+    const rows=isMe?[["준 피해",st.dmg],["받은 피해",st.pHurt],["아이템",st.itP]]:[["준 피해",st.pHurt],["받은 피해",st.dmg],["아이템",st.itA]];
     return `<div class="srCard${win?" mvp":""}${isMe?" me t0":" t1"}${boss&&!isMe?" boss":""}" style="--d:${(.55+i*.14).toFixed(2)}s">${win?'<div class="srMvp"><i>★</i>승리</div>':""}
       <canvas class="srPort" width="160" height="160" data-me="${isMe?1:0}"></canvas>
-      <div class="srNm">${isMe?"나":mp?oppN:boss?"👑 보스 AI":"AI "+aiN}</div><div class="brSub">${isMe?me.n:(boss?"보스 "+aiN:aiN)} · 명중률 ${isMe?pct(st.lfHit,st.thr):pct(st.aiLfHit,aThr)}</div>
+      <div class="srNm">${isMe?"나":mp?oppN:boss?"👑 보스 AI":"AI "+aiN}</div><div class="brSub">${isMe?me.n:(boss?"보스 "+aiN:aiN)}</div>
       <div class="srSt">${rows.map(([k,v])=>`<span>${k}<b>${v}</b></span>`).join("")}</div>
       <div class="srTt">${T.map(([k,n])=>`<em class="tt-${k}">${k==="perfect"?"💎 ":"🎯 "}${n}</em>`).join("")}</div></div>`;};
   let wp="";try{const v=wpGet();wp=`<div class="srWp"><div class="srWpD ${wd>0?"up":wd<0?"dn":"eq"}">${IC("wp")}<b>WP ${wd>=0?"+":""}${wd}</b></div>${typeof tierProgHTML==="function"?tierProgHTML(v):""}</div>`;}catch(e){}
@@ -18220,11 +18297,11 @@ const MP=(function(){
   const SV={".sv":"timestamp"};
   function info(){
     let wp=0;try{wp=wpGet();}catch(e){}
-    return{pid,n:String(myName||"플레이어").slice(0,12),d:activeDeer,s:activeSkin,lv:(()=>{try{return lvOf(activeDeer);}catch(e){return 1;}})(),wp,mh:Math.max(3,maxHpNow()),v:MP_VER,gv:GAME_VER};
+    return{pid,n:String(myName||"플레이어").slice(0,12),d:activeDeer,s:activeSkin+((()=>{try{return prof.g?"~"+prof.g:"";}catch(e){return"";}})()),lv:(()=>{try{return lvOf(activeDeer);}catch(e){return 1;}})(),wp,mh:Math.max(3,maxHpNow()),v:MP_VER,gv:GAME_VER};
   }
   function clean(o){
     o=o||{};const ids=DEERS.map(d=>d.id);if(typeof o.d==="string"&&fuEnsure(o.d))ids.push(o.d);
-    return{pid:String(o.pid||""),n:String(o.n||"상대").replace(/[\u0000-\u001f]/g,"").slice(0,12)||"상대",d:ids.includes(o.d)?o.d:"base",s:typeof o.s==="string"?o.s.slice(0,24):"default",
+    return{pid:String(o.pid||""),n:String(o.n||"상대").replace(/[\u0000-\u001f]/g,"").slice(0,12)||"상대",d:ids.includes(o.d)?o.d:"base",s:typeof o.s==="string"?(o.s.split("~")[0]||"default").slice(0,24):"default",g:(()=>{const q=typeof o.s==="string"?o.s.split("~")[1]:"";return TIERS.some(T=>T.id===q)?q:"";})(),
       lv:Math.max(1,Math.min(99,o.lv|0)),wp:Math.max(0,o.wp|0),mh:Math.max(3,Math.min(9,o.mh|0||3))};
   }
   /* 서버 시계 : 내 기기 시계와의 차이 */
@@ -18867,7 +18944,7 @@ const AWK2={
   rabbit:{n:"달토끼 점프",d:"더 높고 멀리 뜀 · 착지 충격파가 커지고 달빛 충격파가 한 번 더 퍼짐"},
   panda:{n:"금강 판다왕",d:"지속 3.5초 · 막을 때마다 더 큰 충격파 · 몸에 닿는 장애물도 부숨"},
   fox:{n:"구미호",d:"더 멀리 돌진 · 지나간 길을 넓게 부수고, 끝에 여우불이 터짐"},
-  cat:{n:"고양이 대왕",d:"10초 동안 충돌을 세 번 회피 · 회피할 때마다 충격파"},
+  cat:{n:"고양이 대왕",d:"5초 동안 충돌을 세 번 회피 · 회피할 때마다 충격파"},
   mole:{n:"지각 변동",d:"더 멀리 이동 · 솟구칠 때 더 큰 폭발과 여진이 한 번 더 퍼짐"},
   bear:{n:"대지 대붕괴",d:"범위가 더 넓어지고 세 번 연속으로 내리침"},
   lion:{n:"사자왕의 포효",d:"참격 7발이 부채꼴로 퍼져 날아감"},
@@ -19048,7 +19125,7 @@ function fuAbPop(f,n){
   if(id==="base"){S.spd=3.8;P.speedBonus+=.15;S.awSp=(S.awSp||0)+.15;}
   else if(id==="panda"){S.imm=Math.max(S.imm,3.5);S.steel=3.5;}
   else if(id==="fox"){S.ghost=.55;S.imm=.75;P.dash=.55;}
-  else if(id==="cat"){S.nine=S.nineMax=10;S.nineN=3;}
+  else if(id==="cat"){S.nine=S.nineMax=5;S.nineN=3;}
   else if(id==="mole"){S.under=1;S.imm=1.1;P.dash=1;}
   try{const[ca,cb]=fuCols(fuCur().fu[0],fuCur().fu[1]);wave(P.x,P.y,120,ca,.6,7);wave(P.x,P.y,90,cb,.55,6,.08);flurry(P.x,P.y,30,380,{a:ca,b:cb,c:"#ffffff",sh:"star",skin:"default"});}catch(e){}
 };}
@@ -19741,7 +19818,7 @@ const MAN=[
     `<b>10턴</b>마다 카드를 골라 강해지고 <b>30턴</b>마다 보스가 나와요`]},
   {id:"bt",ic:"⚔",t:"대결",c:"#ff6b6b",L:[
     `온라인 상대나 AI와 1:1 · 상대 ❤를 먼저 다 없애면 승리`,
-    `${MK("gr","표창 · E")} 단풍잎 표창 · ${MK("or","① R")} ${MK("pu","② 보라 · Q")} 능력 두 개`,
+    `${MK("or","① R")} ${MK("pu","② 보라 · E")} 능력 두 개로 싸워요 · 시작 전에 서로의 프로필이 나와요`,
     `상자를 부수면 보호막 · 부스터 · 하트가 나와요 · 가끔은 함정`,
     `<b>덤불</b>에 숨으면 상대가 못 봐요 · 왼쪽 위 작은 지도 · 화면 밖 상대는 화살표`,
     `이기면 WP +10 · 지면 WP -3 · 온라인에서 중간에 나가면 패배`]},
@@ -19751,7 +19828,8 @@ const MAN=[
     `디펜스 코인과 강화는 디펜스 안에서만 써요`,
     `언제 나가도 <b>그 턴부터 이어서</b> 할 수 있어요`]},
   {id:"sc",ic:"⚽",t:"애니멀 사커",c:"#5ad0ff",L:[
-    `2:2 경기 · 공에 닿으면 내 공 · ${MK("bl","대시")} 버튼이 던지기로 바뀌어요`,
+    `2:2 경기 · 시작 전에 네 애니멀의 프로필이 나와요`,
+    `공에 닿으면 내 공 · ${MK("bl","대시")} 버튼이 던지기로 바뀌어요`,
     `던지기는 <b>길게 누를수록 세게</b> · 우리 팀 쪽으로 던지면 패스`,
     `상대가 공을 들고 있으면 대시로 부딪혀서 빼앗아요`,
     `머리 위 하트 3개가 다 없어지면 기절 · 3초 뒤 일어나요`,
@@ -19986,6 +20064,68 @@ function updRowRender(){
   });
 })();
 UPD.ok=1;
+
+/* =========================================================
+   (89) 대결 : 단풍잎 표창 없앰 → ② 능력이 표창 자리(E)로 · AI 는 능력을 더 자주
+        사자 참격 : 한 번 쓸 때 상대 하트는 2개까지 · 고양이 구사일생 지속시간 절반 (값은 패치에서)
+        대결 시작 VS 화면 : 프로필 카드 + WP 프로필 배경
+========================================================= */
+{const i=LEAF_MODES.indexOf("battle");if(i>=0)LEAF_MODES.splice(i,1);}
+{const _as9=activateShield;activateShield=function(){if(gameMode==="battle"){bt2Press();return;}return _as9.apply(this,arguments);};}
+{const _fs9=fu2Sync;fu2Sync=function(){const r=_fs9.apply(this,arguments);try{const k=fu2Btn.querySelector(".kk");if(k&&k.textContent!=="E")k.textContent="E";}catch(e){}return r;};}
+/* AI : 표창을 안 던지는 대신 능력 쿨타임을 조금 짧게 */
+const AI_CD89=.72;
+{const _at9=aiThrowLeaf;aiThrowLeaf=function(){if(gameMode==="battle")return;return _at9.apply(this,arguments);};}
+{const _ad9=aiDashIn;aiDashIn=function(kind){if(kind==="leaf")return false;return _ad9.apply(this,arguments);};}
+{const _ak9=aiSkill;aiSkill=function(dt){const a=bt&&bt.ai,s0=a?a.sk:0;const r=_ak9.apply(this,arguments);if(a&&typeof s0==="number"&&a.sk>s0+.5)a.sk*=AI_CD89;return r;};}
+{const _ae9=aiDashEnd;aiDashEnd=function(){const a=bt&&bt.ai,s0=a?a.sk:0;const r=_ae9.apply(this,arguments);if(a&&typeof s0==="number"&&a.sk>s0+.5)a.sk*=AI_CD89;return r;};}
+
+/* 사자 참격 : 한 묶음이 같은 기록(cast)을 나눠 씀 · 하트 2개까지 */
+{const _lv9=lionVolley;lionVolley=function(aw){
+  const n0=LQ.length;const r=_lv9.apply(this,arguments);
+  const c={left:aw?1:0,n:0,max:2};for(let i=n0;i<LQ.length;i++)LQ[i].cs=c;
+  return r;};}
+{const _ha9=hitAI;hitAI=function(x,y,R,dir,half,label,src){
+  const c=src&&src.cast;if(c&&c.max&&(c.n|0)>=c.max)return;
+  const was=!!(src&&src.hit);const r=_ha9.apply(this,arguments);
+  if(c&&c.max&&!was&&src&&src.hit)c.n=(c.n|0)+1;
+  return r;};}
+
+/* 대결 VS 화면 : 프로필 카드 (닉네임 · 티어 · WP 프로필 배경) */
+function pfG89(){try{return prof.g||"";}catch(e){return"";}}
+function aiG89(boss){if(boss)return"myth";try{return TIERS[tierIdx(wpGet())].id;}catch(e){return"bronze";}}
+{const _sv9=showVsSplash;showVsSplash=function(){
+  const r=_sv9.apply(this,arguments);
+  try{
+    const wrap=(side,g,nm,chip)=>{
+      if(!side)return;const card=document.createElement("div");card.className="vsCard"+(g?" pfBg pfBg-"+g:"");
+      while(side.firstChild)card.appendChild(side.firstChild);side.appendChild(card);
+      const n=card.querySelector(".vsName");if(n&&nm!=null)n.textContent=nm;
+      if(chip&&n)n.insertAdjacentHTML("afterend",`<div class="vsTier">${chip}</div>`);
+    };
+    let w=0;try{w=wpGet();}catch(e){}
+    wrap(vs.querySelector(".vsSide.l"),pfG89(),String(myName||"나").slice(0,12),tierChip(w));
+    const opp=bt&&bt.mp&&bt.mp.opp;
+    if(opp)wrap(vs.querySelector(".vsSide.r"),opp.g||"",null,tierChip(opp.wp||0));
+    else wrap(vs.querySelector(".vsSide.r"),aiG89(bt&&bt.boss),null,"");
+  }catch(e){}
+  return r;};}
+
+/* =========================================================
+   개발자 패널 맨 아래 : (89) 대결 · 사커 프로필
+========================================================= */
+(function(){
+  const body=document.querySelector("#devPanel #dvBody");if(!body)return;
+  body.insertAdjacentHTML("beforeend",'<h4>(89) 대결 · 사커 프로필</h4>'
+  +'<div class="r"><button id="dv89G">프로필 배경 바꿔 보기</button><button id="dv89S">사커 시작 프로필 다시 보기</button></div>'
+  +'<div style="font-size:11px;opacity:.8">배경 바꿔 보기 : 저장 안 함 · 껐다 켜면 원래 배경 · 사커 프로필은 사커 경기 중에만</div><div id="dv89Msg" style="font-size:11px;color:#ffd76a;min-height:14px"></div>');
+  const msg=t=>{const m=document.getElementById("dv89Msg");if(m)m.textContent=t;};
+  body.addEventListener("click",e=>{
+    const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b))return;
+    if(b.id==="dv89G"){const L=[""].concat(TIERS.map(T=>T.id)),i=(L.indexOf(prof.g||"")+1)%L.length;prof.g=L[i];try{updChip(true);}catch(er){}const T=TIERS.find(x=>x.id===prof.g);msg("지금 배경 : "+(T?T.n:"기본"));}
+    else if(b.id==="dv89S"){if(typeof SCX!=="undefined"&&SCX.on&&SCX.vs){SCX.vs();msg("사커 시작 프로필을 다시 띄웠어요");}else msg("애니멀 사커 경기 중에 눌러 주세요");}
+  });
+})();
 
 })();
 </script>
