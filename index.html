@@ -10,7 +10,7 @@
    ※ 다음 버전에서도 window.__UPD.swapped 약속은 그대로 지킬 것 */
 (function(){
 var SITE="https://tes713.github.io/animal-dash/";
-var BUILT=89;
+var BUILT=90;
 var W=window,U=W.__UPD||(W.__UPD={});
 var swappedIn=!!U.swapped;
 U.site=SITE;U.built=BUILT;U.running=BUILT;U.ok=0;
@@ -2154,6 +2154,46 @@ body #game #message.isOver #rankMbtn,body #game #message.isOver #setMbtn{display
 @keyframes scVsSlam{to{transform:translate(-50%,-50%) scale(1)}}
 #scScreen .scVsSkip{position:absolute;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom));text-align:center;font-size:12px;font-weight:900;opacity:.85;text-shadow:1.2px 0 #2b160b,-1.2px 0 #2b160b,0 1.2px #2b160b,0 -1.2px #2b160b;animation:scVsFade .3s ease-out 1s both}
 #vsSplash .vsMid{z-index:3}
+</style>
+<style id="v90">
+/* (90) 계정 */
+#game .setRow.acRow small{font-size:11px;font-weight:900;opacity:.75;margin-left:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:56%}
+#game .setRow.acRow .ic .ic,#game .setRow.acRow .ic svg{width:26px;height:26px}
+#game .setRow.acRow.on{background:linear-gradient(180deg,#8fd8ff,#3f8cff)!important;color:#06224a!important;box-shadow:0 5px 0 #123a8a,0 0 0 3px rgba(120,190,255,.35)!important;text-shadow:none!important}
+#game .setRow.acRow.on .go{color:#06224a!important}
+#acOv h2 .ic,#acOv h2 svg{width:30px;height:30px;vertical-align:-6px}
+#acOv .acCard{width:100%;max-width:330px;box-sizing:border-box;display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:16px 16px 18px;margin:2px 0 14px;border-radius:22px;border:4px solid #2b160b;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,0) 40%),var(--wood);box-shadow:0 6px 0 rgba(43,22,11,.6)}
+#acOv .acT{text-align:center;font-size:18px;font-weight:900;color:#fff1d0;text-shadow:1.5px 0 #2b160b,-1.5px 0 #2b160b,0 1.5px #2b160b,0 -1.5px #2b160b}
+#acOv .acNote{font-size:13px;font-weight:800;line-height:1.55;text-align:center;color:#fff;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b;margin:2px 0 6px}
+#acOv .acNote b{color:#ffe14a}
+#acOv .acIn{width:100%;height:48px;box-sizing:border-box;border-radius:15px;border:4px solid #2b160b;background:#fff;color:#2b160b;font-size:17px;font-weight:900;text-align:center;outline:none;box-shadow:0 4px 0 rgba(43,22,11,.55);-webkit-user-select:text;user-select:text;font-family:inherit}
+#acOv .acIn::placeholder{color:#a08a76;font-size:13px;font-weight:800}
+#acOv .acIn:focus{border-color:#3f8cff}
+#acOv .acErr{min-height:18px;color:#fff;font-size:12px;font-weight:900;text-align:center;text-shadow:1px 0 #a0102a,-1px 0 #a0102a,0 1px #a0102a,0 -1px #a0102a}
+#acOv .acWarn{font-size:12px;font-weight:900;line-height:1.5;text-align:center;color:#3a1a00;background:#ffe27a;border:3px solid #2b160b;border-radius:12px;padding:6px 8px}
+#acOv .ddBtn{width:100%;max-width:none;margin:0}
+#acOv>.ddBtn{width:min(72%,260px)}
+#acOv .ddBtn.acSub{background:linear-gradient(180deg,#9cf08a,#4fc04a)!important;color:#10300f!important}
+#acOv .ddBtn.acOut{background:linear-gradient(180deg,#ff9a9a,#e0324a)!important;color:#fff!important;text-shadow:1px 0 #5a0a14,-1px 0 #5a0a14,0 1px #5a0a14,0 -1px #5a0a14}
+#acOv .acLink{text-align:center;font-size:12px;font-weight:800;color:#fff1d0;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b}
+#acOv .acLink button{font:inherit;font-weight:900;color:#ffe14a;background:none;border:0;padding:4px 2px;text-decoration:underline;cursor:pointer;text-shadow:inherit}
+#acOv .acMe{display:flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:900;color:#fff1d0;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b}
+#acOv .acMe .ic,#acOv .acMe svg{width:26px;height:26px}
+#acOv .acMe b{font-size:20px;color:#fff}
+#acOv .acSync{text-align:center;font-size:12px;font-weight:900;color:#10300f;background:#bff3c2;border:3px solid #2b160b;border-radius:12px;padding:6px 8px}
+#acOv .acSync.bad{background:#ffd0d6;color:#5a0a14}
+#acOv .acVs{display:flex;gap:10px;width:100%;max-width:360px;margin:4px 0 14px}
+#acOv .acSum{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px;padding:10px 10px 12px;border-radius:18px;border:4px solid #2b160b;background:var(--wood);box-shadow:0 5px 0 rgba(43,22,11,.6);font-size:12px;font-weight:800;color:#fff1d0;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b}
+#acOv .acSum.cl{background:linear-gradient(180deg,#5aa8ff,#2f6fe0)}
+#acOv .acSum .h{align-self:center;font-size:12px;font-weight:900;padding:2px 10px;border-radius:10px;background:rgba(0,0,0,.3);margin-bottom:2px}
+#acOv .acSum .nm{text-align:center;font-size:16px;color:#fff;margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#acOv .acSum span{display:flex;align-items:center;gap:4px}
+#acOv .acSum span b{margin-left:auto;color:#ffe85a;font-size:14px}
+#acOv .acSum .ic,#acOv .acSum svg{width:16px;height:16px;flex:none}
+#acOv>.ddBtn+.ddBtn{margin-top:10px}
+#acOv .acSpin{width:46px;height:46px;margin:4px auto;border-radius:50%;border:6px solid rgba(255,255,255,.25);border-top-color:#ffe14a;animation:acSpin .8s linear infinite}
+@keyframes acSpin{to{transform:rotate(360deg)}}
+#game:has(#acOv.must.on) #menuTopCloseBtn{display:none!important}
 </style>
 </head>
 
@@ -14174,9 +14214,9 @@ pfScreen.addEventListener("click",e=>{
    - X : 이번에만 닫음 (다음에 켜면 다시 나옴)
    - 가장 최신 것 하나만 보여 줌
 ========================================================= */
-const PATCH={id:"89",title:"패치 노트",body:[
-  ["이번 업데이트",["⚔ 대결에서 단풍잎 표창이 빠졌어요 · 이제 능력 두 개로만 싸워요 · ② 능력은 표창이 있던 자리","⚽ 애니멀 사커도 시작 전에 네 애니멀의 프로필이 나와요 · 대결 · 사커 프로필에 WP 프로필 배경이 보여요","🐱 고양이 구사일생 지속시간이 절반으로 · 🦁 사자 참격은 한 번 쓸 때 하트 2개까지만"]],
-  ["지난 업데이트",["🔄 자동 업데이트가 생겼어요 · 이제 새 버전이 나와도 다시 받을 필요 없이 게임을 켜면 알아서 새 버전으로 바뀌어요","🌐 웹 주소 tes713.github.io/animal-dash 에서도 바로 할 수 있어요","📙 설명서가 생겼어요 · 설정 → 설명서에서 모든 기능을 한눈에 볼 수 있어요","처음 하는 사람은 첫 판이 끝나면 화살표가 설명서까지 안내해 줘요"]]
+const PATCH={id:"90",title:"패치 노트",body:[
+  ["이번 업데이트",["👤 계정이 생겼어요 · 설정 → 계정에서 아이디 · 비밀번호로 가입하면 기록이 계정에 저장돼요","로그인하면 파일 · 웹 · 다른 기기 어디서든 같은 기록으로 이어서 할 수 있어요"]],
+  ["지난 업데이트",["⚔ 대결에서 단풍잎 표창이 빠졌어요 · 이제 능력 두 개로만 싸워요 · ② 능력은 표창이 있던 자리","⚽ 애니멀 사커도 시작 전에 네 애니멀의 프로필이 나와요 · 대결 · 사커 프로필에 WP 프로필 배경이 보여요","🔄 자동 업데이트가 생겼어요 · 이제 새 버전이 나와도 다시 받을 필요 없이 게임을 켜면 알아서 새 버전으로 바뀌어요","🌐 웹 주소 tes713.github.io/animal-dash 에서도 바로 할 수 있어요"]]
 ]};
 const PN_KEY="dearDashPatchHide";
 function showPatch(){
@@ -16717,7 +16757,7 @@ function drawAiLeaf(o){
    - 켤 때 · 시작 버튼 누를 때 · 앱으로 돌아올 때 · 2분마다 확인
    - 인터넷이 안 되거나 서버 값을 못 읽으면 그냥 플레이 가능
 ========================================================= */
-const GAME_VER=Math.max(+PATCH.id,89);
+const GAME_VER=Math.max(+PATCH.id,90);
 let verLocked=0,verBusy=false,verLast=0;
 async function verCheck(force){
   if(!LB_URL||verBusy)return verLocked;
@@ -20124,6 +20164,288 @@ function aiG89(boss){if(boss)return"myth";try{return TIERS[tierIdx(wpGet())].id;
     const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b))return;
     if(b.id==="dv89G"){const L=[""].concat(TIERS.map(T=>T.id)),i=(L.indexOf(prof.g||"")+1)%L.length;prof.g=L[i];try{updChip(true);}catch(er){}const T=TIERS.find(x=>x.id===prof.g);msg("지금 배경 : "+(T?T.n:"기본"));}
     else if(b.id==="dv89S"){if(typeof SCX!=="undefined"&&SCX.on&&SCX.vs){SCX.vs();msg("사커 시작 프로필을 다시 띄웠어요");}else msg("애니멀 사커 경기 중에 눌러 주세요");}
+  });
+})();
+
+/* =========================================================
+   (90) 계정 : 아이디 · 비밀번호로 로그인 → 기록을 계정(서버)에 저장
+   - 로그인 : Firebase Authentication 의 이메일/비밀번호 기능을 씀 (아이디 → "아이디@animaldash.app")
+   - 기록 : saves/<uid> = {rev, t, dev, n, data:{ 이 기기 localStorage 의 dearDash 키들 }}
+   - rev 는 1씩만 올라가게 데이터베이스 규칙이 막음 → 다른 기기가 더 최근에 저장했으면 덮어쓰지 못하고, 고르는 화면이 나옴
+   - 설정 · 소리 · 조이스틱 · 업데이트 같은 이 기기 전용 값은 올리지 않음
+========================================================= */
+const AC_API="AIzaSyBph1aR9nwmtOMYaGhrgRC5V2q5gKjzs_w";
+const AC_URL={auth:"https://identitytoolkit.googleapis.com/v1",tok:"https://securetoken.googleapis.com/v1",db:LB_URL};
+const AC_DOM="@animaldash.app",AC_LS="adAcct",AC_VER="v10";
+const AC_SKIP=/^dearDash(Upd|Vib|Mute|SfxVol|BgmVol|Joy|PatchHide|WPDevBak|AdmKey)/;
+const acSyncKey=k=>typeof k==="string"&&k.indexOf("dearDash")===0&&!AC_SKIP.test(k);
+const AC={uid:"",id:"",rt:"",tok:"",exp:0,rev:0,dirty:false,last:0,dev:"",busy:false,st:"",block:false,pend:null,pushT:0,first:0,lastPull:0};
+const _acSet=Storage.prototype.setItem,_acRem=Storage.prototype.removeItem;
+function acLoad(){try{const o=JSON.parse(localStorage.getItem(AC_LS)||"{}");for(const k of["uid","id","rt","rev","dirty","last","dev"])if(o[k]!==undefined)AC[k]=o[k];}catch(e){}
+  if(!AC.dev){AC.dev=Math.random().toString(36).slice(2,10);acSave();}}
+function acSave(){try{_acSet.call(localStorage,AC_LS,JSON.stringify({uid:AC.uid,id:AC.id,rt:AC.rt,rev:AC.rev,dirty:AC.dirty,last:AC.last,dev:AC.dev}));}catch(e){}}
+function acCollect(){const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(acSyncKey(k))o[k]=localStorage.getItem(k);}}catch(e){}return o;}
+acLoad();
+
+/* 기록이 바뀌면 표시 → 잠시 뒤 계정에 저장 */
+Storage.prototype.setItem=function(k,v){
+  if(acSyncKey(k)&&this===window.localStorage){
+    if(AC.block)return;
+    let o=null;try{o=this.getItem(k);}catch(e){}
+    const r=_acSet.apply(this,arguments);if(o!==String(v))acMark();return r;}
+  return _acSet.apply(this,arguments);};
+Storage.prototype.removeItem=function(k){
+  if(acSyncKey(k)&&this===window.localStorage){
+    if(AC.block)return;
+    let o=null;try{o=this.getItem(k);}catch(e){}
+    const r=_acRem.apply(this,arguments);if(o!==null)acMark();return r;}
+  return _acRem.apply(this,arguments);};
+function acMark(){
+  if(!AC.uid)return;
+  if(!AC.dirty){AC.dirty=true;acSave();acSt(AC.st==="off"?"off":"wait");}
+  if(!AC.first)AC.first=Date.now();
+  clearTimeout(AC.pushT);AC.pushT=setTimeout(acPush,Date.now()-AC.first>15000?200:4000);
+}
+
+/* ---------- 서버 ---------- */
+const acErr=j=>String((j&&j.error&&(j.error.message||j.error))||"").split(/[ :]/)[0];
+async function acJ(url,opt){const r=await fetch(url,opt);let j=null;try{j=await r.json();}catch(e){}return{ok:r.ok,status:r.status,j};}
+async function acSign(kind,id,pw){
+  const r=await acJ(`${AC_URL.auth}/accounts:${kind}?key=${AC_API}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:id+AC_DOM,password:pw,returnSecureToken:true})});
+  if(!r.ok)throw new Error(acErr(r.j)||("HTTP_"+r.status));
+  return r.j;
+}
+async function acTok(){
+  if(AC.tok&&Date.now()<AC.exp-60000)return AC.tok;
+  if(!AC.rt)throw new Error("NO_LOGIN");
+  const r=await acJ(`${AC_URL.tok}/token?key=${AC_API}`,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"grant_type=refresh_token&refresh_token="+encodeURIComponent(AC.rt)});
+  if(!r.ok){const e=acErr(r.j);if(/TOKEN_EXPIRED|USER_DISABLED|USER_NOT_FOUND|INVALID_REFRESH_TOKEN|INVALID_GRANT_TYPE/.test(e)){acLogout(true);acToast("다시 로그인해 주세요");}throw new Error(e||"TOKEN");}
+  AC.tok=r.j.id_token;AC.exp=Date.now()+(+r.j.expires_in||3600)*1000;if(r.j.refresh_token)AC.rt=r.j.refresh_token;acSave();return AC.tok;
+}
+async function acGet(again){const t=await acTok();const r=await acJ(`${AC_URL.db}/saves/${AC.uid}.json?auth=${encodeURIComponent(t)}`,{cache:"no-store"});if(r.status===401&&!again){AC.tok="";AC.exp=0;return acGet(true);}if(!r.ok)throw new Error("GET_"+r.status);return r.j;}
+async function acPut(rev){
+  const t=await acTok(),body=JSON.stringify({rev,t:{".sv":"timestamp"},dev:AC.dev,n:String(myName||"").slice(0,12),data:acCollect()});
+  const r=await fetch(`${AC_URL.db}/saves/${AC.uid}.json?auth=${encodeURIComponent(t)}`,{method:"PUT",body,keepalive:body.length<60000});
+  return r.status;
+}
+const acSame=d=>{const a=acCollect(),b=d||{},ka=Object.keys(a),kb=Object.keys(b);if(ka.length!==kb.length)return false;for(const k of ka)if(String(b[k])!==a[k])return false;return true;};
+
+async function acPush(n){
+  n=n|0;clearTimeout(AC.pushT);AC.pushT=0;
+  if(!AC.uid||!AC.dirty||AC.hold)return;
+  if(AC.busy){AC.pushT=setTimeout(acPush,2500);return;}
+  AC.busy=true;acSt("sync");AC.first=0;
+  let retry=false;
+  try{
+    const s=await acPut(AC.rev+1);
+    if(s>=200&&s<300){AC.rev++;AC.dirty=false;AC.last=Date.now();acSave();acSt("ok");}
+    else if(s===401||s===403){
+      const c=await acGet();
+      if(c&&+c.rev>AC.rev&&c.dev!==AC.dev){AC.busy=false;acConflict(c);return;}
+      if(c&&+c.rev!==AC.rev){AC.rev=+c.rev||0;acSave();}
+      if(n<2)retry=true;else acSt("err");
+    }else acSt("err");
+  }catch(e){acSt(/NO_LOGIN/.test(e.message)?"":/_40\d/.test(e.message)?"err":"off");}
+  finally{AC.busy=false;}
+  if(retry)acPush(n+1);
+}
+async function acPull(){
+  if(!AC.uid)return;
+  if(AC.busy){setTimeout(acPull,2000);return;}
+  AC.busy=true;AC.lastPull=Date.now();
+  let c;try{c=await acGet();}catch(e){AC.busy=false;acSt(/NO_LOGIN/.test(e.message)?"":/_40\d/.test(e.message)?"err":"off");return;}
+  AC.busy=false;
+  if(!c||!c.data){AC.rev=0;AC.dirty=true;acSave();acPush();return;}
+  const cr=+c.rev||0;
+  if(cr>AC.rev){
+    if(c.dev===AC.dev||acSame(c.data)){AC.rev=cr;AC.dirty=!acSame(c.data);acSave();if(AC.dirty)acPush();else acSt("ok");return;}
+    if(AC.dirty){acConflict(c);return;}
+    acApplySoon(c);return;
+  }
+  if(AC.dirty)acPush();else acSt("ok");
+}
+/* 계정 기록으로 바꾸기 : 이 기기 기록을 지우고 계정 기록을 넣은 뒤 다시 켬 */
+const acInGame=()=>!!(running||(typeof SCX!=="undefined"&&SCX.on)||(typeof DFX!=="undefined"&&DFX.on));
+function acApplySoon(c){if(acInGame()){AC.pend=c;acSt("wait");return;}acApply(c);}
+function acApply(c){
+  AC.block=true;
+  try{
+    const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(acSyncKey(k))ks.push(k);}
+    ks.forEach(k=>_acRem.call(localStorage,k));
+    const d=c.data||{};for(const k in d)if(acSyncKey(k))_acSet.call(localStorage,k,String(d[k]));
+    if(!localStorage.getItem("dearDashVer"))_acSet.call(localStorage,"dearDashVer",AC_VER);
+    AC.rev=+c.rev||0;AC.dirty=false;AC.last=Date.now();AC.pend=null;acSave();
+  }catch(e){}
+  acBusyView("계정 기록을 불러오는 중…");
+  setTimeout(()=>location.reload(),450);
+}
+function acLogout(silent){
+  clearTimeout(AC.pushT);
+  Object.assign(AC,{uid:"",id:"",rt:"",tok:"",exp:0,rev:0,dirty:false,last:0,pend:null,st:"",hold:false});acSave();
+  if(!silent)acToast("로그아웃했어요 · 이 기기 기록은 그대로 남아요");
+  acRowRender();if(acOv.classList.contains("on"))acView("home");
+}
+
+/* ---------- 화면 ---------- */
+const acOv=document.createElement("div");acOv.id="acOv";acOv.className="ddOvl";acOv.style.zIndex=92;game.appendChild(acOv);
+let acRow=null;
+function acToast(t){try{if(typeof gdToastShow==="function")gdToastShow(t);else spToast(t);}catch(e){}}
+function acAgo(t){if(!t)return"";const s=Math.max(0,Math.round((Date.now()-t)/1000));return s<10?"방금":s<60?s+"초 전":s<3600?Math.floor(s/60)+"분 전":Math.floor(s/3600)+"시간 전";}
+function acStTxt(){
+  if(!AC.uid)return"";
+  if(AC.st==="sync")return"저장하는 중…";
+  if(AC.st==="off")return"인터넷이 안 돼서 아직 못 올림 · 연결되면 올려요";
+  if(AC.st==="err")return"저장에 실패했어요 · 잠시 뒤 다시 해요";
+  if(AC.pend)return"다른 기기 기록이 있어요 · 메뉴에서 불러와요";
+  if(AC.dirty)return"곧 계정에 저장해요";
+  return AC.last?"계정에 저장됨 · "+acAgo(AC.last):"계정에 연결됨";
+}
+function acSt(s){AC.st=s;acRowRender();if(acOv.classList.contains("on")&&acOv.dataset.v==="me")acView("me");}
+function acRowRender(){
+  if(!acRow)return;
+  acRow.querySelector("small").textContent=AC.uid?AC.id+" · "+(AC.dirty||AC.st==="sync"?"저장 중":AC.st==="off"?"연결 안 됨":"저장됨"):"로그인하면 기록이 이어져요";
+  acRow.classList.toggle("on",!!AC.uid);
+}
+(function(){
+  const so=setOvEl();if(!so)return;const card=so.querySelector(".setCard");if(!card)return;
+  const html=`<button class="setRow acRow" id="acBtn" type="button"><span class="ic">${IC("user")}</span>계정<small></small><span class="go">›</span></button>`;
+  const man=card.querySelector("#manBtn");if(man)man.insertAdjacentHTML("afterend",html);else card.insertAdjacentHTML("afterbegin",html);
+  acRow=card.querySelector("#acBtn");acRowRender();
+  acRow.addEventListener("click",()=>{try{playSfx("click");}catch(e){}acOpen();});
+})();
+function acOpen(){acView(AC.uid?"me":"home");acOv.classList.add("on");}
+function acClose(){if(acOv.classList.contains("must"))return;acOv.classList.remove("on");}
+const AC_ERR={EMAIL_EXISTS:"이미 있는 아이디예요 · 다른 아이디를 골라 주세요",EMAIL_NOT_FOUND:"아이디나 비밀번호가 맞지 않아요",INVALID_PASSWORD:"아이디나 비밀번호가 맞지 않아요",INVALID_LOGIN_CREDENTIALS:"아이디나 비밀번호가 맞지 않아요",
+  WEAK_PASSWORD:"비밀번호는 6자 이상이어야 해요",INVALID_EMAIL:"아이디는 영문 · 숫자 · _ 만 쓸 수 있어요",TOO_MANY_ATTEMPTS_TRY_LATER:"너무 많이 시도했어요 · 잠시 뒤에 다시 해 주세요",USER_DISABLED:"사용할 수 없는 계정이에요",
+  OPERATION_NOT_ALLOWED:"로그인 서버 설정이 아직 안 됐어요",CONFIGURATION_NOT_FOUND:"로그인 서버 설정이 아직 안 됐어요",API_KEY_INVALID:"로그인 서버 설정이 아직 안 됐어요",API:"로그인 서버 설정이 아직 안 됐어요"};
+const acErrTxt=e=>{const m=String(e&&e.message||e);if(/Failed to fetch|NetworkError|Load failed|TypeError/i.test(m))return"인터넷 연결을 확인해 주세요";for(const k in AC_ERR)if(m.indexOf(k)===0)return AC_ERR[k];return"잠시 뒤에 다시 해 주세요 ("+m.slice(0,30)+")";};
+const acIdOk=v=>/^[a-z0-9_]{4,16}$/.test(v);
+const acIn=(id,ph,type,extra)=>`<input id="${id}" class="acIn" type="${type||"text"}" placeholder="${ph}" autocomplete="off" autocapitalize="off" spellcheck="false"${extra||""}>`;
+function acSum(d){
+  d=d||{};const J=(k,f)=>{try{return JSON.parse(d[k]);}catch(e){return f;}};
+  const st=J("dearDashStats",{})||{},own=J("dearDashDeers",["base"]);
+  return{n:d.dearDashName||"이름 없음",wp:+d.dearDashWP||0,co:+d.dearDashCoins||0,an:Array.isArray(own)?own.length:1,best:+d.dearDashBest||0,runs:+st.runs||0};
+}
+function acSumHTML(s,t,cls){return `<div class="acSum ${cls}"><div class="h">${t}</div><b class="nm">${escH(s.n)}</b><span>${IC("wp")} WP <b>${s.wp}</b></span><span>${IC("coin")} 코인 <b>${s.co}</b></span><span>${IC("paw")} 애니멀 <b>${s.an}</b></span><span>${IC("trophy")} 최고 점수 <b>${s.best}</b></span></div>`;}
+function acBusyView(t){acOv.classList.add("on","must");acOv.dataset.v="busy";acOv.innerHTML=`<h2>${IC("user")} 계정</h2><div class="acCard"><div class="acSpin"></div><div class="acNote">${t}</div></div>`;}
+let acChooseC=null,acChooseWhy="";
+function acConflict(c){acChoose(c,"conflict");}
+function acChoose(c,why){acChooseC=c;acChooseWhy=why;if(!AC.dirty){AC.dirty=true;acSave();}clearTimeout(AC.pushT);AC.pushT=0;AC.hold=true;acOv.classList.add("on","must");acView("choose");}
+/* 고르는 중에는 위쪽 '닫기'로 닫히지 않게 */
+try{const tb=document.getElementById("menuTopCloseBtn");if(tb)tb.addEventListener("click",e=>{if(acOv.classList.contains("must")&&acOv.classList.contains("on"))e.stopImmediatePropagation();},true);}catch(e){}
+function acView(v){
+  acOv.dataset.v=v;
+  if(v!=="choose"&&v!=="busy")acOv.classList.remove("must");
+  let h=`<h2>${IC("user")} 계정</h2>`;
+  if(v==="home"){
+    h+=`<div class="acCard"><div class="acNote">로그인하면 기록이 <b>계정</b>에 저장돼요<br>파일 · 웹 · 다른 기기 어디서든 이어서 할 수 있어요</div>
+      <button class="ddBtn" data-a="toLogin" type="button">로그인</button><button class="ddBtn acSub" data-a="toSign" type="button">회원가입</button></div>
+      <button class="ddBtn sub" data-a="close" type="button">닫기</button>`;
+  }else if(v==="login"){
+    h+=`<div class="acCard"><div class="acT">로그인</div>${acIn("acId","아이디")}${acIn("acPw","비밀번호","password")}<div class="acErr" id="acErr"></div>
+      <button class="ddBtn" data-a="login" type="button">로그인</button><div class="acLink">계정이 없나요? <button data-a="toSign" type="button">회원가입</button></div></div>
+      <button class="ddBtn sub" data-a="home" type="button">뒤로</button>`;
+  }else if(v==="sign"){
+    h+=`<div class="acCard"><div class="acT">회원가입</div>${acIn("acId","아이디 · 영문 · 숫자 · _ 4~16자","text",' maxlength="16"')}${acIn("acPw","비밀번호 · 6자 이상","password")}${acIn("acPw2","비밀번호 한 번 더","password")}
+      <div class="acWarn">⚠ 비밀번호는 잊으면 찾을 수 없어요 · 꼭 기억해 두세요</div><div class="acErr" id="acErr"></div>
+      <button class="ddBtn" data-a="sign" type="button">가입하기</button><div class="acLink">이미 계정이 있나요? <button data-a="toLogin" type="button">로그인</button></div></div>
+      <button class="ddBtn sub" data-a="home" type="button">뒤로</button>`;
+  }else if(v==="me"){
+    h+=`<div class="acCard"><div class="acMe">${IC("user")}<span>아이디</span><b>${escH(AC.id)}</b></div><div class="acSync${AC.st==="off"||AC.st==="err"?" bad":""}">${acStTxt()}</div>
+      <div class="acNote">이 아이디로 다른 기기나 웹에서 로그인하면 같은 기록으로 이어져요</div>
+      <button class="ddBtn" data-a="push" type="button">지금 저장하기</button><button class="ddBtn acSub" data-a="pull" type="button">계정 기록 다시 불러오기</button><button class="ddBtn acOut" data-a="logout" type="button">로그아웃</button></div>
+      <button class="ddBtn sub" data-a="close" type="button">닫기</button>`;
+  }else if(v==="choose"||v==="chooseOk"){
+    const c=acChooseC||{},a=acSum(acCollect()),b=acSum(c.data);
+    const why=acChooseWhy==="conflict"?"다른 기기에서 더 최근에 저장한 기록이 있어요<br>어느 기록으로 할지 골라 주세요":"이 기기에도 기록이 있어요<br>어느 기록으로 할지 골라 주세요";
+    h+=`<div class="acNote">${why}</div><div class="acVs">${acSumHTML(b,"계정 기록","cl")}${acSumHTML(a,"이 기기 기록","me")}</div>`;
+    h+=v==="choose"?`<button class="ddBtn" data-a="useCloud" type="button">계정 기록으로 할래요</button><button class="ddBtn acSub" data-a="useLocal" type="button">이 기기 기록으로 할래요</button>`
+      :`<div class="acWarn">계정에 있던 기록은 사라지고 이 기기 기록으로 바뀌어요 · 정말 할까요?</div><button class="ddBtn acOut" data-a="useLocal2" type="button">네, 이 기기 기록으로</button><button class="ddBtn sub" data-a="backChoose" type="button">다시 고를래요</button>`;
+    if(acChooseWhy==="login"&&v==="choose")h+=`<button class="ddBtn sub" data-a="cancelLogin" type="button">로그인 취소</button>`;
+  }
+  acOv.innerHTML=h;
+  acOv.querySelectorAll(".acIn").forEach(i=>{i.addEventListener("keydown",e=>{e.stopPropagation();if(e.key==="Enter"){const b=acOv.querySelector('[data-a="login"],[data-a="sign"]');if(b)b.click();}});i.addEventListener("keyup",e=>e.stopPropagation());});
+  const f=acOv.querySelector(".acIn");if(f)setTimeout(()=>{try{f.focus();}catch(e){}},60);
+}
+let acWorking=false;
+acOv.addEventListener("click",async e=>{
+  const b=e.target.closest&&e.target.closest("[data-a]");if(!b||acWorking)return;
+  const a=b.dataset.a,err=t=>{const x=acOv.querySelector("#acErr");if(x)x.textContent=t;try{buzz(30);}catch(er){}};
+  try{playSfx("click");}catch(er){}
+  if(a==="close"){acClose();return;}
+  if(a==="home"||a==="toLogin"||a==="toSign"){acView(a==="home"?"home":a==="toLogin"?"login":"sign");return;}
+  if(a==="login"||a==="sign"){
+    const id=(acOv.querySelector("#acId").value||"").trim().toLowerCase(),pw=acOv.querySelector("#acPw").value||"";
+    if(!acIdOk(id)){err("아이디는 영문 · 숫자 · _ 4~16자로 써 주세요");return;}
+    if(pw.length<6){err("비밀번호는 6자 이상이에요");return;}
+    if(a==="sign"&&pw!==acOv.querySelector("#acPw2").value){err("비밀번호가 서로 달라요");return;}
+    acWorking=true;const lbl=b.textContent;b.disabled=true;b.textContent="확인 중…";err("");
+    try{
+      const j=await acSign(a==="sign"?"signUp":"signInWithPassword",id,pw);
+      Object.assign(AC,{uid:j.localId,id,rt:j.refreshToken,tok:j.idToken,exp:Date.now()+(+j.expiresIn||3600)*1000,rev:0,dirty:false,last:0,pend:null,st:""});acSave();
+      let c=null;try{c=await acGet();}catch(er){}
+      acWorking=false;acRowRender();
+      if(!c||!c.data){AC.dirty=true;acSave();acView("me");acPush();acToast(a==="sign"?"가입 완료! 이 기기 기록을 계정에 저장해요":"로그인했어요 · 이 기기 기록을 계정에 저장해요");return;}
+      if(acSame(c.data)){AC.rev=+c.rev||0;AC.last=Date.now();acSave();acSt("ok");acView("me");acToast("로그인했어요");return;}
+      const L=acSum(acCollect());
+      if(L.runs<=1&&L.co===0&&L.wp===0&&L.an<=1){acApply(c);return;}
+      acChoose(c,"login");
+    }catch(er){acWorking=false;b.disabled=false;b.textContent=lbl;err(acErrTxt(er));}
+    return;
+  }
+  if(a==="push"){AC.dirty=true;acSave();acSt("sync");await acPush();if(acOv.dataset.v==="me")acView("me");return;}
+  if(a==="pull"){acWorking=true;b.disabled=true;b.textContent="불러오는 중…";
+    try{const c=await acGet();acWorking=false;
+      if(!c||!c.data){acView("me");acToast("계정에 저장된 기록이 아직 없어요");return;}
+      if(acSame(c.data)){AC.rev=+c.rev||0;acSave();acView("me");acToast("이미 계정 기록과 같아요");return;}
+      acChoose(c,"conflict");}
+    catch(er){acWorking=false;acView("me");acToast(acErrTxt(er));}
+    return;}
+  if(a==="logout"){
+    if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent="정말 로그아웃할까요? 한 번 더 누르세요";return;}
+    if(AC.dirty){acWorking=true;b.textContent="저장하는 중…";try{await acPush();}catch(er){}acWorking=false;}
+    acLogout();acView("home");return;}
+  if(a==="useCloud"){AC.hold=false;acApply(acChooseC);return;}
+  if(a==="useLocal"){acView("chooseOk");return;}
+  if(a==="backChoose"){acView("choose");return;}
+  if(a==="useLocal2"){const c=acChooseC;AC.hold=false;AC.rev=+c.rev||0;AC.dirty=true;AC.pend=null;acSave();acOv.classList.remove("must");acView("me");await acPush();acToast("이 기기 기록을 계정에 저장했어요");return;}
+  if(a==="cancelLogin"){AC.hold=false;acLogout(true);acOv.classList.remove("must");acView("home");acToast("로그인을 취소했어요");return;}
+});
+
+/* ---------- 언제 주고받나 ---------- */
+document.addEventListener("visibilitychange",()=>{
+  if(!AC.uid)return;
+  if(document.hidden){if(AC.dirty)acPush();}
+  else if(Date.now()-AC.lastPull>15000)acPull();
+});
+setInterval(()=>{
+  if(!AC.uid)return;
+  if(AC.pend&&!acInGame()&&!AC.block)acApply(AC.pend);
+  if(AC.dirty&&!AC.busy&&!AC.pushT&&AC.st!=="off")AC.pushT=setTimeout(acPush,1500);
+  if((AC.st==="off"||AC.st==="err")&&AC.dirty&&!AC.busy&&Date.now()-(AC.offT||0)>(AC.st==="off"?20000:60000)){AC.offT=Date.now();acPush();}
+  if(acRow&&getComputedStyle(acRow).display!=="none")acRowRender();
+},1000);
+if(AC.uid)setTimeout(acPull,1200);
+try{MAN.find(s=>s.id==="set").L.push(`<b>계정</b> : 아이디로 로그인하면 기록이 계정에 저장돼서 다른 기기 · 웹에서도 이어져요`);}catch(e){}
+
+/* =========================================================
+   개발자 패널 맨 아래 : (90) 계정
+========================================================= */
+(function(){
+  const body=document.querySelector("#devPanel #dvBody");if(!body)return;
+  body.insertAdjacentHTML("beforeend",'<h4>(90) 계정 · 클라우드 저장</h4><div id="dv90S" style="font-size:11px;line-height:1.5;opacity:.9"></div>'
+  +'<div class="r"><button id="dv90O">계정 화면</button><button id="dv90U">지금 올리기</button><button id="dv90D">지금 받기</button><button id="dv90X">로그아웃</button></div>'
+  +'<div id="dv90Msg" style="font-size:11px;color:#ffd76a;min-height:14px"></div>');
+  const msg=t=>{const m=document.getElementById("dv90Msg");if(m)m.textContent=t;};
+  const stat=()=>{const s=document.getElementById("dv90S");if(!s)return;
+    s.innerHTML=AC.uid?`아이디 ${escH(AC.id)} · uid ${AC.uid.slice(0,8)}… · rev ${AC.rev}${AC.dirty?" · 안 올린 변경 있음":""}<br>상태 ${AC.st||"-"} · 마지막 저장 ${acAgo(AC.last)||"-"} · 기기 ${AC.dev}<br>올리는 키 ${Object.keys(acCollect()).length}개 · ${(JSON.stringify(acCollect()).length/1024).toFixed(1)}KB`:`로그인 안 됨 · 기기 ${AC.dev}${AC_API.indexOf("__")===0?"<br>⚠ 웹 API 키가 아직 안 들어감":""}`;};
+  stat();setInterval(stat,1500);
+  body.addEventListener("click",async e=>{
+    const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b))return;
+    if(b.id==="dv90O"){acOpen();msg("계정 화면을 열었어요");}
+    else if(b.id==="dv90U"){if(!AC.uid){msg("로그인부터 해 주세요");return;}AC.dirty=true;await acPush();msg("결과 : "+(AC.st||"-"));}
+    else if(b.id==="dv90D"){if(!AC.uid){msg("로그인부터 해 주세요");return;}AC.lastPull=0;await acPull();msg("받기 확인 : "+(AC.st||"-"));}
+    else if(b.id==="dv90X"){acLogout();msg("로그아웃했어요");}
   });
 })();
 
