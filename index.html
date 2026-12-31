@@ -10,7 +10,7 @@
    ※ 다음 버전에서도 window.__UPD.swapped 약속은 그대로 지킬 것 */
 (function(){
 var SITE="https://tes713.github.io/animal-dash/";
-var BUILT=97;
+var BUILT=99;
 var W=window,U=W.__UPD||(W.__UPD={});
 var swappedIn=!!U.swapped;
 U.site=SITE;U.built=BUILT;U.running=BUILT;U.ok=0;
@@ -2322,6 +2322,17 @@ text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b,0 2px 0 rg
 #anDetail .sfxPvT b{display:flex;align-items:center;gap:4px;font-size:13px;color:#ffe85a;text-shadow:1.2px 0 #2b160b,-1.2px 0 #2b160b,0 1.2px #2b160b,0 -1.2px #2b160b}
 #anDetail .sfxPvT b .ic{width:15px;height:15px}
 #anDetail .sfxPvT span{font-size:11px;font-weight:800;color:#e6f5d8;line-height:1.35}
+</style>
+<style id="v99">
+#acOv .acKick{align-items:center;text-align:center}
+#acOv .acKickIc{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;margin:2px auto 0;background:radial-gradient(circle at 35% 30%,#ff9f7e,#e0402a 70%);border:4px solid #2b160b;box-shadow:0 4px 0 #170a04,inset 0 3px 0 rgba(255,255,255,.4);animation:acKickP 1.6s ease-in-out infinite}
+#acOv .acKickIc .ic{width:34px;height:34px;color:#fff;filter:drop-shadow(0 2px 0 #2b160b)}
+@keyframes acKickP{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+#acOv .acKickT{font-size:21px;font-weight:900;color:#ffe85a;text-shadow:1.6px 0 #2b160b,-1.6px 0 #2b160b,0 1.6px #2b160b,0 -1.6px #2b160b,0 3px 0 #2b160b;margin:2px 0 -2px}
+#acOv .acKickS{width:100%;box-sizing:border-box;font-size:12px;font-weight:800;color:#e8ffd8;background:rgba(20,8,0,.32);border-radius:12px;padding:8px 10px;display:flex;align-items:center;justify-content:center;gap:8px;line-height:1.45}
+#acOv .acKickS.part{color:#ffd5c5}
+#acOv .acKickS .acSpin{width:16px;height:16px;margin:0;border-width:3px;flex:none;display:inline-block}
+#acOv .acKick .ddBtn[disabled]{opacity:.55;filter:grayscale(.4)}
 </style>
 </head>
 
@@ -14342,9 +14353,9 @@ pfScreen.addEventListener("click",e=>{
    - X : 이번에만 닫음 (다음에 켜면 다시 나옴)
    - 가장 최신 것 하나만 보여 줌
 ========================================================= */
-const PATCH={id:"97",title:"패치 노트",body:[
-  ["이번 업데이트",["✨ 스킨마다 전용 <b>스킬 이펙트</b>가 생겼어요 · 능력을 쓰면 머리 위에 스킨 문양이 뜨고 스킨만의 연출이 터져요","🐾 스킨을 입으면 능력 색 · 땅 문양 · 부서진 조각 · 달릴 때 꼬리도 스킨 테마로 바뀌어요 (금화 · 나비 · 여우불 · 카드 …)","애니멀 화면 스킨 칸에서 스킬 이펙트를 미리 볼 수 있어요 · 애니멀 사커에서도 보여요"]],
-  ["지난 업데이트",["⏱ 업적 탭에 <b>일일 미션</b>이 생겼어요 · 매일 3개 · 다 받으면 보물 상자","🏆 대결 · 애니멀 사커 · WP 업적과 새 칭호 9개가 생겼어요","👑 WP 티어가 훨씬 어려워졌어요 · 마스터 5000 · 챔피언 10000 · 티어마다 프로필 배경과 테두리가 새로워졌어요","대결 · 애니멀 사커에서 오른쪽 말풍선을 누르면 <b>핀</b>으로 감정 표현을 해요"]]
+const PATCH={id:"99",title:"패치 노트",body:[
+  ["이번 업데이트",["🔐 한 아이디는 한 기기에서만 접속돼요 · 다른 기기에서 접속하면 먼저 있던 기기는 기록을 계정에 저장하고 로그아웃돼요"]],
+  ["지난 업데이트",["🔄 같은 아이디면 폰 · 컴퓨터 · 웹 어디서 해도 기록이 <b>자동으로 이어져요</b> · 폰에서 WP +10 → 컴퓨터도 +10","두 기기에서 동시에 해도 양쪽 기록을 합쳐요 · 어느 기록으로 할지 고르는 화면이 없어졌어요"]]
 ]};
 const PN_KEY="dearDashPatchHide";
 function showPatch(){
@@ -16890,7 +16901,7 @@ function drawAiLeaf(o){
    - 켤 때 · 시작 버튼 누를 때 · 앱으로 돌아올 때 · 2분마다 확인
    - 인터넷이 안 되거나 서버 값을 못 읽으면 그냥 플레이 가능
 ========================================================= */
-const GAME_VER=Math.max(+PATCH.id,97);
+const GAME_VER=Math.max(+PATCH.id,99);
 let verLocked=0,verBusy=false,verLast=0;
 async function verCheck(force){
   if(!LB_URL||verBusy)return verLocked;
@@ -17861,7 +17872,7 @@ const LD=(function(){
   function boot(){
     const fonts=(document.fonts&&document.fonts.ready)?document.fonts.ready:Promise.resolve();
     let re=null;try{re=sessionStorage.getItem("dearDashRe");sessionStorage.removeItem("dearDashRe");}catch(e){}
-    show({min:re?2.4:3.2,msg:re?"다시 접속하는 중":undefined,until:Promise.race([fonts,new Promise(r=>setTimeout(r,4500))])});
+    show({min:re==="sync"?1.1:re?2.4:3.2,msg:re==="sync"?"계정 기록 맞추는 중":re?"다시 접속하는 중":undefined,until:Promise.race([fonts,new Promise(r=>setTimeout(r,4500))])});
     setTimeout(()=>{if(on&&!hold)hide();},12000);
   }
   /* 테스트용 : 원하는 시간까지 고정 간격으로 돌려서 그 장면을 그림 */
@@ -23062,6 +23073,420 @@ try{const s=MAN.find(x=>x.id==="an");if(s&&!s.L.some(t=>t.indexOf("스킬 이펙
     else if(id==="dv97F"){play(()=>{closeP();const p=abPal(activeDeer);debris(player.x,player.y,20,p,320,accentKinds(p,["rock"]));});}
     else if(id==="dv97H"){const L=AN_SKINS.filter(s=>/^fu_/.test(s.a)).map(s=>s.n+" → "+anName(s.a));msg(L.join(" · "));}
     else if(id==="dv97W"){closeP();skReveal(["fu_griffin_gold","fu_geum_fire","fu_dosa_star"][Math.floor(Math.random()*3)]);}
+  });
+})();
+
+/* =========================================================
+   (98) 계정 기록 자동 맞추기 : "어느 기록으로 할래요?" 고르는 화면 없앰
+   - 기록의 주인은 계정 : 폰에서 WP +10 → 같은 계정 컴퓨터에도 자동으로 +10
+   - 기준 기록(adAcctBase) = 이 기기가 마지막으로 계정과 맞춘 기록
+     · 이 기기만 바뀜 → 계정에 올림 · 계정만 바뀜 → 받아옴
+     · 둘 다 바뀜 → 칸마다 합침 : WP · 코인 · 보석 · 횟수는 양쪽에서 늘고 준 만큼 모두 반영
+       최고 기록 · 강화 단계 · 티어는 큰 쪽 · 가진 애니멀 · 스킨 · 업적은 합집합
+       하루 단위(미션 · 출석 · 오늘의 스킨)는 더 최근 날짜 · 이름 · 고른 애니멀 같은 선택은 지금 기기
+   - 게임 중에는 받지 않고 끝난 뒤에 맞춤 · 받은 기록은 짧은 로딩 뒤 바로 적용
+   - 20초마다 계정 기록 번호(rev)만 살짝 확인 → 다른 기기에서 바뀌었으면 맞춤
+========================================================= */
+const AC_BASE_LS="adAcctBase";
+const AC_WHOLE=/^dearDash(Name|Pid|Mode|Skin|Deer|Ver|TurboOn|Defense|Profile)$/;
+const AC_MAXK=/best|max|lv|level|tier|upgrade|rank/i;
+let acBaseV=null;try{acBaseV=JSON.parse(localStorage.getItem(AC_BASE_LS)||"null");}catch(e){acBaseV=null;}
+function acBaseSet(rev,data){acBaseV=data?{uid:AC.uid,rev,data}:null;try{if(acBaseV)_acSet.call(localStorage,AC_BASE_LS,JSON.stringify(acBaseV));else _acRem.call(localStorage,AC_BASE_LS);}catch(e){}}
+function acBaseGet(){return acBaseV&&acBaseV.uid===AC.uid&&+acBaseV.rev===+AC.rev?acBaseV.data:null;}
+/* 97 → 98 처음 : 맞춘 뒤 안 바뀐 기기면 지금 기록을 기준으로 */
+if(AC.uid&&!acBaseGet()&&!AC.dirty&&AC.rev>0)acBaseSet(AC.rev,acCollect());
+
+/* ---------- 합치기 ---------- */
+const acEq=(a,b)=>a===b||JSON.stringify(a)===JSON.stringify(b);
+const acPrim=a=>a.every(x=>x===null||typeof x!=="object");
+const acIdOf=x=>x&&typeof x==="object"&&!Array.isArray(x)&&x.id!==undefined?String(x.id):undefined;
+function acMv(b,l,c,path,two){
+  const nb=!two&&b!==undefined;
+  if(typeof l==="number"&&typeof c==="number"){
+    if(!nb||typeof b!=="number")return Math.max(l,c);
+    if(l===b)return c;if(c===b)return l;
+    /* 양쪽 다 바뀜 : 최고 기록 · 단계 · 표시(0/1) · 시각은 큰 쪽, 나머지(WP · 코인 · 횟수)는 늘고 준 만큼 모두 */
+    const flag=(l===0||l===1)&&(c===0||c===1)&&(b===0||b===1);
+    if(flag||AC_MAXK.test(path)||path.indexOf("dearDashLB")===0||Math.max(l,c)>1e11)return Math.max(l,c);
+    const v=c+(l-b);return l>=0&&c>=0?Math.max(0,v):v;
+  }
+  if(nb){if(acEq(l,b))return c;if(acEq(c,b))return l;}
+  else if(acEq(l,c))return l;
+  if(Array.isArray(l)&&Array.isArray(c)){
+    const ba=Array.isArray(b)?b:null;
+    if(acPrim(l)&&acPrim(c)){
+      const bs=ba&&acPrim(ba)?ba:null,has=(a,x)=>a.indexOf(x)>=0,out=[];
+      for(const x of l){if(has(out,x))continue;if(two||has(c,x)||!bs||!has(bs,x))out.push(x);}
+      for(const x of c){if(has(out,x))continue;if(two||!bs||!has(bs,x))out.push(x);}
+      return out;
+    }
+    if(l.every(x=>acIdOf(x)!==undefined)&&c.every(x=>acIdOf(x)!==undefined)){
+      const bm=new Map((ba||[]).filter(x=>acIdOf(x)!==undefined).map(x=>[acIdOf(x),x])),cm=new Map(c.map(x=>[acIdOf(x),x])),seen=new Set(),out=[];
+      for(const x of l){const id=acIdOf(x);seen.add(id);if(cm.has(id))out.push(acMv(bm.get(id),x,cm.get(id),path+"."+id,two));else if(two||!bm.has(id)||!acEq(bm.get(id),x))out.push(x);}
+      for(const x of c){const id=acIdOf(x);if(seen.has(id))continue;if(two||!bm.has(id)||!acEq(bm.get(id),x))out.push(x);}
+      return out;
+    }
+    if(l.length===c.length)return l.map((x,i)=>acMv(ba?ba[i]:undefined,x,c[i],path+"."+i,two));
+    return two?c:l;
+  }
+  if(l&&c&&typeof l==="object"&&typeof c==="object"&&!Array.isArray(l)&&!Array.isArray(c)){
+    /* 하루 단위 기록 : 더 최근 날짜 쪽 */
+    for(const dk of["d","last"])if(typeof l[dk]==="string"&&typeof c[dk]==="string"&&/^\d{4}-\d\d-\d\d/.test(l[dk]+c[dk])){
+      if(l[dk]!==c[dk])return l[dk]>c[dk]?l:c;
+      if(!two&&(!b||typeof b!=="object"||b[dk]!==l[dk]))two=true;   /* 둘 다 같은 새 날로 넘어감 → 그날 기록은 큰 쪽 */
+    }
+    const bo=b&&typeof b==="object"&&!Array.isArray(b)?b:{},out={};
+    for(const k of new Set([...Object.keys(l),...Object.keys(c)])){
+      const inL=k in l,inC=k in c,inB=k in bo;
+      if(inL&&inC){out[k]=acMv(bo[k],l[k],c[k],path+"."+k,two);continue;}
+      if(inL){if(two||!inB||!acEq(bo[k],l[k]))out[k]=l[k];continue;}
+      if(inC){if(two||!inB||!acEq(bo[k],c[k]))out[k]=c[k];}
+    }
+    return out;
+  }
+  if(acEq(l,c))return l;
+  return two?c:l;
+}
+const acParse=s=>{if(typeof s!=="string")return{ok:false};try{return{ok:true,v:JSON.parse(s)};}catch(e){return{ok:false};}};
+/* B : 기준(없으면 null → 양쪽 다 살리는 방식) · L : 이 기기 · C : 계정  (모두 {키:문자열}) */
+function acMergeAll(B,L,C){
+  const two=!B,out={};B=B||{};L=L||{};C=C||{};
+  for(const k of new Set([...Object.keys(L),...Object.keys(C)])){
+    if(!acSyncKey(k))continue;
+    const l=L[k],c=C[k],b=B[k];
+    if(l===c&&(two||b===undefined||b===l)){out[k]=l;continue;}
+    if(l===undefined||c===undefined){
+      const v=l===undefined?c:l;
+      if(two){out[k]=v;continue;}
+      if(b!==undefined&&b===v)continue;     /* 한쪽이 지웠고 다른 쪽은 그대로 → 지움 */
+      out[k]=v;continue;
+    }
+    if(!two&&b===l){out[k]=c;continue;}
+    if(!two&&b===c){out[k]=l;continue;}
+    if(AC_WHOLE.test(k)){out[k]=two?c:l;continue;}
+    const pl=acParse(l),pc=acParse(c),pb=acParse(b);
+    if(pl.ok&&pc.ok){
+      const v=acMv(pb.ok?pb.v:undefined,pl.v,pc.v,k,two);
+      out[k]=typeof v==="string"?v:JSON.stringify(v);
+    }else out[k]=two?c:l;
+  }
+  return out;
+}
+const acSameD=(a,b)=>{a=a||{};b=b||{};const ka=Object.keys(a).filter(acSyncKey),kb=Object.keys(b).filter(acSyncKey);if(ka.length!==kb.length)return false;for(const k of ka)if(String(b[k])!==String(a[k]))return false;return true;};
+
+/* ---------- 서버 ---------- */
+async function acPutD(rev,data){
+  const t=await acTok(),n=String(data.dearDashName||myName||"").slice(0,12);
+  const body=JSON.stringify({rev,t:{".sv":"timestamp"},dev:AC.dev,n,data});
+  const r=await fetch(`${AC_URL.db}/saves/${AC.uid}.json?auth=${encodeURIComponent(t)}`,{method:"PUT",body,keepalive:body.length<60000});
+  if(r.status===401&&!acPutD._again){/* 토큰이 막 끝났을 수 있음 → 한 번만 다시 */AC.tok="";AC.exp=0;acPutD._again=1;try{return await acPutD(rev,data);}finally{acPutD._again=0;}}
+  return r.status;
+}
+async function acRevGet(){const t=await acTok();const r=await acJ(`${AC_URL.db}/saves/${AC.uid}/rev.json?auth=${encodeURIComponent(t)}`,{cache:"no-store"});if(!r.ok)throw new Error("GET_"+r.status);return r.j==null?0:+r.j||0;}
+
+/* ---------- 이 기기 기록을 바꾸고 다시 켬 ---------- */
+const acBusyNow=()=>acInGame()||(typeof MP!=="undefined"&&MP.st&&MP.st!=="idle")||(typeof TRN!=="undefined"&&TRN.on)||
+  (document.activeElement&&/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)&&!(acOv.contains(document.activeElement)));
+function acDiffTxt(L,M){
+  const n=(d,k)=>+((d||{})[k])||0,p=[];
+  const w0=n(L,"dearDashWP"),w1=n(M,"dearDashWP");if(w0!==w1)p.push(`WP ${w0} → ${w1}`);
+  const c0=n(L,"dearDashCoins"),c1=n(M,"dearDashCoins");if(c0!==c1)p.push(`코인 ${c0} → ${c1}`);
+  return p.join(" · ");
+}
+function acWriteLocal(M,note){
+  const L=acCollect();
+  AC.block=true;clearTimeout(AC.pushT);AC.pushT=0;
+  try{
+    for(const k of Object.keys(L))if(!(k in M))_acRem.call(localStorage,k);
+    for(const k in M)if(acSyncKey(k))_acSet.call(localStorage,k,String(M[k]));
+    if(!localStorage.getItem("dearDashVer"))_acSet.call(localStorage,"dearDashVer",AC_VER);
+  }catch(e){}
+  const d=acDiffTxt(L,M);
+  acNote((note||"다른 기기에서 한 기록을 불러왔어요")+(d?" · "+d:""));
+  try{sessionStorage.setItem("dearDashRe","sync");}catch(e){}
+  acBusyView("계정 기록 맞추는 중…");
+  setTimeout(()=>location.reload(),350);
+}
+
+/* ---------- 맞추기 (올리기 · 받기 · 합치기 모두 여기서) ---------- */
+AC.pend98=false;AC.chk=0;
+async function acSync98(why){
+  if(!AC.uid||AC.block)return;
+  if(AC.busy){AC.again=true;return;}
+  AC.busy=true;AC.hold=false;AC.first=0;clearTimeout(AC.pushT);AC.pushT=0;AC.lastPull=Date.now();AC.chk=Date.now();
+  if(AC.dirty)acSt("sync");
+  let after=null;
+  try{
+    for(let n=0;n<4;n++){
+      const c=await acGet(),cd=c&&c.data?c.data:null,cr=cd?(+c.rev||0):0;
+      if(!cd||cr===AC.rev||cr<AC.rev){
+        if(!AC.dirty&&cd&&cr===AC.rev){acSt("ok");break;}
+        const L=acCollect(),s=await acPutD((c?(+c.rev||0):0)+1,L);
+        if(s>=200&&s<300){AC.rev=(c?(+c.rev||0):0)+1;AC.dirty=!acSameD(L,acCollect());AC.last=Date.now();AC.own=AC.uid;acSave();acBaseSet(AC.rev,L);acSt(AC.dirty?"wait":"ok");break;}
+        if(s===401||s===403)continue;            /* 그 사이 다른 기기가 먼저 올림 → 다시 받아서 합침 */
+        acSt("err");break;
+      }
+      /* 계정 기록이 더 최근 (다른 기기에서 올림) */
+      if(acBusyNow()&&!AC.flushing){AC.pend98=true;acSt("wait");break;}
+      const L=acCollect(),B=acBaseGet(),M=AC.dirty?acMergeAll(B,L,cd):cd;
+      if(AC.flushing){/* 로그아웃 직전 : 합친 기록을 계정에만 올리고 끝 (이 기기 기록은 곧 지움) */
+        if(acSameD(M,cd)){AC.rev=cr;AC.dirty=false;acSave();acBaseSet(cr,cd);acSt("ok");break;}
+        const s=await acPutD(cr+1,M);
+        if(s>=200&&s<300){AC.rev=cr+1;AC.dirty=false;AC.last=Date.now();acSave();acBaseSet(AC.rev,M);acSt("ok");break;}
+        if(s===401||s===403)continue;acSt("err");break;}
+      AC.rev=cr;AC.dirty=!acSameD(M,cd);AC.own=AC.uid;AC.last=Date.now();AC.pend98=false;acSave();acBaseSet(cr,cd);
+      if(!acSameD(M,L)){after=()=>acWriteLocal(M,AC.dirty?"이 기기 기록과 다른 기기 기록을 합쳤어요":"다른 기기에서 한 기록을 불러왔어요");break;}
+      if(!AC.dirty){acSt("ok");break;}
+      /* 합친 결과 = 이 기기 기록 → 그대로 다시 올림 */
+    }
+  }catch(e){acSt(/NO_LOGIN/.test(e.message)?"":/_40\d/.test(e.message)?"err":"off");}
+  finally{AC.busy=false;}
+  if(after){after();return;}
+  if(AC.again){AC.again=false;setTimeout(()=>acSync98("again"),300);}
+}
+/* 원래 함수들을 모두 맞추기로 */
+acPush=function(){if(!AC.uid||!AC.dirty)return Promise.resolve();if(AC.pend98&&acBusyNow()){AC.pushT=0;return Promise.resolve();}return acSync98("push");};
+acPull=function(){return acSync98("pull");};
+acConflict=function(){acSync98("conflict");};
+/* 고르는 화면 대신 자동으로 합침 */
+acChoose=function(c,why){
+  AC.hold=false;acChooseC=null;acOv.classList.remove("must");
+  if(why==="login"){
+    /* 로그인 : 같은 계정 기록이면 기준 기록으로, 처음 로그인(손님 기록)이면 양쪽 다 살려서 합침 */
+    const cd=c&&c.data||{},L=acCollect(),B=acBaseV&&acBaseV.uid===AC.uid&&AC.own===AC.uid?acBaseV.data:null;
+    const M=acMergeAll(B,L,cd);
+    AC.rev=+c.rev||0;AC.own=AC.uid;AC.dirty=!acSameD(M,cd);AC.last=Date.now();AC.pend98=false;acSave();acBaseSet(AC.rev,cd);
+    acWriteLocal(M,"로그인했어요 · 이 기기 기록과 계정 기록을 합쳤어요");return;
+  }
+  AC.dirty=true;acSave();acSync98("choose");
+};
+/* 다른 계정 기록을 받거나 새로 시작할 때 기준도 같이 */
+{const _ap98=acApply;acApply=function(c){try{if(c&&c.data){AC.rev=+c.rev||0;acBaseSet(AC.rev,c.data);}}catch(e){}try{sessionStorage.setItem("dearDashRe","sync");}catch(e){}return _ap98.apply(this,arguments);};}
+{const _fr98=acFresh;acFresh=function(){acBaseSet(0,null);return _fr98.apply(this,arguments);};}
+{const _ow98=acOutWipe;acOutWipe=function(){acBaseV=null;try{_acRem.call(localStorage,AC_BASE_LS);}catch(e){}return _ow98.apply(this,arguments);};}
+{const _fl98=acFlush;acFlush=async function(){AC.flushing=true;try{return await _fl98.apply(this,arguments);}finally{AC.flushing=false;}};}
+{const _lo98=acLogout;acLogout=function(){const r=_lo98.apply(this,arguments);AC.pend98=false;return r;};}
+/* 상태 글 */
+{const _tx98=acStTxt;acStTxt=function(){if(AC.uid&&AC.pend98&&AC.st!=="sync")return"다른 기기 기록이 있어요 · 게임이 끝나면 자동으로 합쳐요";return _tx98.apply(this,arguments);};}
+{const _vw98=acView;acView=function(v){
+  if(v==="choose"||v==="chooseOk"){v="me";}
+  const r=_vw98.call(this,v);
+  if(v==="me"){try{const b=acOv.querySelector('[data-a="pull"]');if(b)b.textContent="다른 기기 기록 지금 맞추기";
+    const n=acOv.querySelector(".acCard .acNote");if(n)n.innerHTML="같은 아이디면 폰 · 컴퓨터 · 웹 어디서 해도<br>기록이 <b>자동으로 이어져요</b>";}catch(e){}}
+  if(v==="home"){try{const n=acOv.querySelector(".acCard .acNote");if(n)n.innerHTML="로그인하면 기록이 <b>계정</b>에 저장돼요<br>폰 · 컴퓨터 · 웹 어디서든 같은 기록으로 이어져요";}catch(e){}}
+  return r;};}
+/* '지금 맞추기' 버튼 : 원래 '다시 불러오기' 자리 */
+acOv.addEventListener("click",async e=>{
+  const b=e.target.closest&&e.target.closest('[data-a="pull"]');if(!b)return;
+  e.stopImmediatePropagation();if(b.disabled)return;
+  b.disabled=true;b.textContent="맞추는 중…";
+  const r0=AC.rev;await acSync98("button");
+  if(acOv.dataset.v==="me"&&!AC.block){acView("me");acToast(AC.st==="off"?"인터넷 연결을 확인해 주세요":AC.rev!==r0?"계정 기록과 맞췄어요":"이미 계정 기록과 같아요");}
+},true);
+
+/* ---------- 언제 확인하나 ---------- */
+async function acRevCheck(force){
+  if(!AC.uid||AC.busy||AC.block)return;
+  if(!force&&Date.now()-AC.chk<20000)return;
+  AC.chk=Date.now();
+  try{const r=await acRevGet();if(r!==AC.rev||AC.dirty)acSync98("rev");else if(AC.st!=="ok"&&AC.st!=="sync")acSt("ok");}
+  catch(e){if(/_40[13]/.test(e.message))acSync98("rev");}
+}
+setInterval(()=>{
+  if(!AC.uid||AC.block||document.hidden)return;
+  if(AC.pend98&&!acBusyNow()){AC.pend98=false;acSync98("after");return;}
+  if(!acInGame())acRevCheck(false);
+},1000);
+window.addEventListener("focus",()=>{if(AC.uid&&Date.now()-AC.chk>3000)acRevCheck(true);});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&AC.uid&&Date.now()-AC.chk>3000)acRevCheck(true);});
+if(AC.uid)setTimeout(()=>acSync98("start"),250);
+try{const s=MAN.find(s=>s.id==="set");if(s)s.L=s.L.map(t=>t.indexOf("<b>계정</b>")===0?`<b>계정</b> : 아이디로 로그인하면 기록이 계정에 저장돼요 · 같은 아이디면 폰 · 컴퓨터 · 웹 어디서 해도 자동으로 이어져요 (폰에서 WP +10 → 컴퓨터도 +10) · 두 기기에서 동시에 해도 양쪽 기록을 합쳐요 · 로그아웃하면 이 기기 기록은 지워지고 처음 화면으로 돌아가요`:t);}catch(e){}
+
+/* =========================================================
+   개발자 패널 맨 아래 : (98) 계정 자동 맞추기
+========================================================= */
+(function(){
+  const body=document.querySelector("#devPanel #dvBody");if(!body)return;
+  const R=(btns)=>'<div class="r">'+btns.map(([id,t])=>`<button id="${id}">${t}</button>`).join("")+"</div>";
+  body.insertAdjacentHTML("beforeend",'<h4>(98) 계정 자동 맞추기 · 고르는 화면 없음</h4><div id="dv98S" style="font-size:11px;line-height:1.5;opacity:.9"></div>'
+   +R([["dv98Y","지금 맞추기"],["dv98V","계정 rev 확인"],["dv98M","합치기 시험 (서버 안 씀)"]])
+   +R([["dv98P","다른 기기처럼 : 계정 WP +10"],["dv98B","동시에 : 이 기기 +10 · 계정 +10"]])
+   +R([["dv98C","다른 기기처럼 : 계정 코인 +100"],["dv98X","기준 기록 지우기"],["dv98L","짧은 로딩 미리보기"]])
+   +'<div style="font-size:10.5px;opacity:.75">계정 WP · 코인을 바꾸는 버튼은 로그인한 계정 기록을 진짜로 바꿔요 (시험용)</div>'
+   +'<div id="dv98Msg" style="font-size:11px;color:#ffd76a;min-height:14px;white-space:pre-line"></div>');
+  const msg=t=>{const m=document.getElementById("dv98Msg");if(m)m.textContent=t;};
+  const stat=()=>{const s=document.getElementById("dv98S");if(!s)return;
+    const b=acBaseV;s.innerHTML=AC.uid?`아이디 ${escH(AC.id)} · rev ${AC.rev} · 기준 ${b&&b.uid===AC.uid?"rev "+b.rev+(acBaseGet()?" (맞음)":" (다름)"):"없음"}<br>`
+      +`안 올린 변경 ${AC.dirty?"있음":"없음"} · 게임 뒤 합치기 ${AC.pend98?"대기":"-"} · 상태 ${AC.st||"-"} · 마지막 확인 ${acAgo(AC.chk)||"-"}<br>WP ${wpGet()} · 코인 ${coins}`
+      :"로그인 안 됨 · 계정 화면에서 로그인하면 시험할 수 있어요";};
+  stat();setInterval(stat,1000);
+  const cloudAdd=async(k,dv)=>{const c=await acGet();if(!c||!c.data)throw new Error("계정 기록 없음");const d=Object.assign({},c.data);d[k]=String((+d[k]||0)+dv);
+    const s=await acPutD((+c.rev||0)+1,d);if(!(s>=200&&s<300))throw new Error("올리기 실패 "+s);return[(+c.data[k]||0),(+d[k]||0),(+c.rev||0)+1];};
+  body.addEventListener("click",async e=>{
+    const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b)||!/^dv98/.test(b.id))return;const id=b.id;
+    if(id==="dv98M"){
+      const B={dearDashWP:"100",dearDashCoins:"500",dearDashBest:"300",dearDashDeers:'["base","rabbit"]',dearDashDeerLv:'{"base":3,"rabbit":2}',dearDashStats:'{"runs":10,"ach":{"a1":1},"wpBest":100}',dearDashName:"원래",dearDashDaily:'{"last":"2026-12-19","n":4}'};
+      const L=Object.assign({},B,{dearDashWP:"110",dearDashCoins:"450",dearDashBest:"350",dearDashDeers:'["base","rabbit","fox"]',dearDashDeerLv:'{"base":4,"rabbit":2}',dearDashStats:'{"runs":12,"ach":{"a1":1,"a2":1},"wpBest":110}',dearDashName:"컴퓨터",dearDashDaily:'{"last":"2026-12-20","n":5}'});
+      const C=Object.assign({},B,{dearDashWP:"120",dearDashCoins:"600",dearDashBest:"320",dearDashDeers:'["base","rabbit","owl"]',dearDashDeerLv:'{"base":3,"rabbit":5}',dearDashStats:'{"runs":15,"ach":{"a1":1,"a3":1},"wpBest":120}',dearDashDaily:'{"last":"2026-12-19","n":4}'});
+      const M=acMergeAll(B,L,C),J=k=>JSON.parse(M[k]);
+      const T=[["WP 100 → 이 기기 110 · 계정 120 → 130",+M.dearDashWP===130],["코인 500 → 450 · 600 → 550",+M.dearDashCoins===550],["최고 점수 → 큰 쪽 350",+M.dearDashBest===350],
+        ["애니멀 합집합 (여우 · 부엉이 둘 다)",J("dearDashDeers").length===4],["강화 단계 큰 쪽",J("dearDashDeerLv").base===4&&J("dearDashDeerLv").rabbit===5],
+        ["판 수 10 → 12 · 15 → 17",J("dearDashStats").runs===17],["업적 합집합",Object.keys(J("dearDashStats").ach).length===3],["출석 → 더 최근 날짜",J("dearDashDaily").last==="2026-12-20"],["이름 → 바꾼 쪽",M.dearDashName==="컴퓨터"]];
+      const M2=acMergeAll(null,{dearDashWP:"40",dearDashCoins:"900"},{dearDashWP:"70",dearDashCoins:"300"});
+      T.push(["기준 없음 (처음 로그인) → 큰 쪽",+M2.dearDashWP===70&&+M2.dearDashCoins===900]);
+      const M3=acMergeAll({dearDashWP:"100"},{dearDashWP:"110"},{dearDashWP:"110"});
+      T.push(["두 기기 모두 +10 → +20 (100 → 120)",+M3.dearDashWP===120]);
+      const M4=acMergeAll({dearDashWP:"100",dearDashCoins:"50"},{dearDashWP:"100",dearDashCoins:"50"},{dearDashWP:"110",dearDashCoins:"50"});
+      T.push(["폰만 +10 → 컴퓨터도 110",+M4.dearDashWP===110]);
+      msg(T.map(([t,ok])=>(ok?"[통과] ":"[실패] ")+t).join("\n"));return;}
+    if(id==="dv98X"){acBaseSet(0,null);msg("기준 기록을 지웠어요 · 다음 합치기는 양쪽을 다 살리는 방식(큰 쪽 · 합집합)으로 해요");return;}
+    if(id==="dv98L"){try{sessionStorage.setItem("dearDashRe","sync");}catch(er){}location.reload();return;}
+    if(!AC.uid){msg("먼저 로그인해 주세요 (설정 → 계정)");return;}
+    try{
+      if(id==="dv98Y"){msg("맞추는 중…");const r0=AC.rev;await acSync98("dev");msg(`rev ${r0} → ${AC.rev} · 상태 ${AC.st||"-"}${AC.block?" · 다시 켜는 중":""}`);}
+      else if(id==="dv98V"){const r=await acRevGet();msg(`계정 rev ${r} · 이 기기 rev ${AC.rev}${r!==AC.rev?" → 다르니까 곧 맞춰요":" → 같아요"}`);}
+      else if(id==="dv98P"){const[a,b2,r]=await cloudAdd("dearDashWP",10);msg(`계정 WP ${a} → ${b2} (rev ${r}) · 이 기기는 20초 안에 알아서 맞춰요 (바로 보려면 '지금 맞추기')`);}
+      else if(id==="dv98C"){const[a,b2,r]=await cloudAdd("dearDashCoins",100);msg(`계정 코인 ${a} → ${b2} (rev ${r}) · 곧 이 기기에도 들어와요`);}
+      else if(id==="dv98B"){
+        if(AC.busy){msg("잠시 뒤에 눌러 주세요");return;}
+        const w0=wpGet();AC.busy=true;try{_acSet.call(localStorage,"dearDashWP",String(w0+10));AC.dirty=true;acSave();}finally{AC.busy=false;}
+        const[a,b2]=await cloudAdd("dearDashWP",10);
+        msg(`이 기기 WP ${w0} → ${w0+10} (안 올림) · 계정 WP ${a} → ${b2}\n→ 합치면 ${w0+20} 이 돼야 해요 · 합치는 중…`);
+        setTimeout(()=>acSync98("dev"),400);}
+    }catch(er){msg("실패 : "+(er&&er.message||er));}
+  });
+})();
+
+/* =========================================================
+   (99) 한 아이디는 한 기기에서만 : 다른 기기에서 접속하면 먼저 있던 기기는 로그아웃
+   - 계정 기록(saves/<uid>)에 ses = {dev:기기 번호, t} 를 같이 저장 (Firebase 규칙은 그대로)
+   - 게임을 켜거나 로그인한 기기가 ses 를 자기 것으로 바꿈 → rev 도 1 올라감
+   - 먼저 있던 기기 : 메뉴 7초 · 게임 중 10초마다 ses 만 살짝 확인 · 화면으로 돌아올 때 바로 확인
+     → 다른 기기 것이면 "다른 기기에서 접속했어요" 창 → 안 올린 기록은 계정에 합쳐서 저장 → 확인 누르면 로그아웃 (처음 화면)
+   - 계정에 올릴 때는 지금 계정에 있는 ses 를 그대로 두고 올림 (올리기만으로 다른 기기를 쫓아내지 않음)
+========================================================= */
+AC.claimOK=false;AC.kicked=false;AC.sesC=null;AC.sesChk=0;AC.claiming=false;
+const acSesMine=()=>({dev:AC.dev,t:{".sv":"timestamp"}});
+const _acGet99=acGet;
+acPutD=async function(rev,data,ses){
+  const t=await acTok(),n=String(data.dearDashName||myName||"").slice(0,12);
+  const S=ses&&ses.dev?{dev:ses.dev,t:ses.t||0}:AC.sesC&&AC.sesC.dev?{dev:AC.sesC.dev,t:AC.sesC.t||0}:acSesMine();
+  const body=JSON.stringify({rev,t:{".sv":"timestamp"},dev:AC.dev,n,data,ses:S});
+  const r=await fetch(`${AC_URL.db}/saves/${AC.uid}.json?auth=${encodeURIComponent(t)}`,{method:"PUT",body,keepalive:body.length<60000});
+  if(r.status===401&&!acPutD._again){AC.tok="";AC.exp=0;acPutD._again=1;try{return await acPutD(rev,data,ses);}finally{acPutD._again=0;}}
+  if(r.status>=200&&r.status<300)AC.sesC=S;
+  return r.status;
+};
+acGet=async function(){
+  const c=await _acGet99.apply(this,arguments);
+  AC.sesC=c&&c.ses||null;
+  if(AC.uid&&AC.claimOK&&!AC.kicked&&c&&c.ses&&c.ses.dev&&c.ses.dev!==AC.dev){acKick(c);throw new Error("KICKED");}
+  return c;
+};
+/* 이 기기가 접속 차지 (게임 켤 때 · 로그인 뒤 다시 켤 때) */
+async function acClaim(){
+  if(!AC.uid||AC.claimOK||AC.kicked)return;
+  for(let n=0;n<3;n++){
+    let c;try{c=await _acGet99();}catch(e){return;}
+    if(!c||!c.data){AC.claimOK=true;return;}                         /* 계정 기록이 없으면 첫 저장 때 같이 */
+    if(c.ses&&c.ses.dev===AC.dev){AC.claimOK=true;AC.sesC=c.ses;return;}
+    const r0=+c.rev||0,s=await acPutD(r0+1,c.data,acSesMine());
+    if(s>=200&&s<300){
+      if(AC.rev===r0){AC.rev=r0+1;if(acBaseV&&acBaseV.uid===AC.uid&&+acBaseV.rev===r0)acBaseSet(r0+1,acBaseV.data);acSave();}
+      AC.claimOK=true;return;
+    }
+    if(s!==401&&s!==403)return;
+  }
+}
+{const _s99=acSync98;acSync98=async function(why){
+  if(!AC.uid||AC.kicked)return;
+  if(!AC.claimOK){if(AC.claiming)return;AC.claiming=true;try{await acClaim();}finally{AC.claiming=false;}if(!AC.claimOK)return;}
+  return _s99.apply(this,arguments);};}
+
+/* ---------- 쫓겨남 ---------- */
+function acKickView(st){
+  acOv.classList.add("on","must");acOv.dataset.v="kick";acOv.style.zIndex=9999;
+  const done=st!=="save";
+  acOv.innerHTML=`<h2>${IC("user")} 계정</h2><div class="acCard acKick"><div class="acKickIc">${IC("user")}</div>
+    <div class="acKickT">다른 기기에서 접속했어요</div>
+    <div class="acNote">같은 아이디 <b>${escH(AC.id||"")}</b> 로 다른 기기에서 접속해서<br>이 기기는 로그아웃돼요</div>
+    <div class="acKickS ${st}">${st==="save"?"<span class='acSpin'></span>이 기기 기록을 계정에 저장하는 중…":st==="ok"?"기록은 계정에 그대로 있어요<br>다시 하려면 로그인해 주세요":"인터넷이 끊겨서 마지막 기록 일부는 저장하지 못했어요"}</div>
+    <button class="ddBtn" data-a="kickOk" type="button" ${done?"":"disabled"}>확인</button></div>`;
+}
+async function acKick(c){
+  if(AC.kicked)return;AC.kicked=true;AC.block=true;clearTimeout(AC.pushT);AC.pushT=0;
+  try{if(typeof SCX!=="undefined"&&SCX.on&&SCX.pause)SCX.pause();}catch(e){}
+  try{if(running&&!paused)paused=true;}catch(e){}
+  try{playSfx("click");}catch(e){}
+  acKickView("save");
+  /* 이 기기에서 안 올린 기록 → 계정 기록과 합쳐서 저장 (접속은 새 기기 것 그대로) */
+  let ok=true;
+  if(AC.dirty){ok=false;
+    for(let n=0;n<3;n++){
+      try{
+        const cc=n===0?c:await _acGet99();const cd=cc&&cc.data||{},cr=+(cc&&cc.rev)||0;
+        const M=acMergeAll(acBaseGet(),acCollect(),cd);
+        if(acSameD(M,cd)){ok=true;break;}
+        const s=await acPutD(cr+1,M,cc&&cc.ses);
+        if(s>=200&&s<300){ok=true;break;}
+        if(s!==401&&s!==403)break;
+      }catch(e){break;}
+    }
+  }
+  AC.dirty=false;acSave();
+  acKickView(ok?"ok":"part");
+}
+acOv.addEventListener("click",e=>{
+  const b=e.target.closest&&e.target.closest('[data-a="kickOk"]');if(!b)return;
+  e.stopImmediatePropagation();if(b.disabled)return;b.disabled=true;
+  try{playSfx("click");}catch(er){}
+  acOutWipe("다른 기기에서 같은 아이디로 접속해서 로그아웃했어요 · 기록은 계정에 그대로 있어요");
+},true);
+
+/* ---------- 확인 : 접속 번호(ses)만 살짝 ---------- */
+async function acSesCheck(){
+  if(!AC.uid||!AC.claimOK||AC.kicked||AC.block||AC.busy)return;
+  AC.sesChk=Date.now();
+  try{
+    const t=await acTok();const r=await acJ(`${AC_URL.db}/saves/${AC.uid}/ses/dev.json?auth=${encodeURIComponent(t)}`,{cache:"no-store"});
+    if(!r.ok)return;const d=r.j;
+    if(typeof d==="string"&&d&&d!==AC.dev){try{await acGet();}catch(e){}}
+    else if(d==null){AC.claimOK=false;if(!acInGame())acSync98("reclaim");}   /* 옛 버전 기기가 지움 → 다시 차지 */
+  }catch(e){}
+}
+setInterval(()=>{if(!AC.uid||AC.kicked||document.hidden)return;if(Date.now()-AC.sesChk>(acInGame()?10000:7000))acSesCheck();},1000);
+window.addEventListener("focus",()=>{if(AC.uid&&!AC.kicked&&Date.now()-AC.sesChk>2000)acSesCheck();});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&AC.uid&&!AC.kicked&&Date.now()-AC.sesChk>2000)acSesCheck();});
+/* 게임을 켜면 바로 이 기기가 접속 차지 */
+if(AC.uid)setTimeout(()=>{if(!AC.claimOK)acSync98("claim");},120);
+try{const s=MAN.find(s=>s.id==="set");if(s)s.L=s.L.map(t=>t.indexOf("<b>계정</b>")===0&&t.indexOf("한 기기")<0?t.replace("로그아웃하면 이 기기 기록은","한 아이디는 한 기기에서만 접속돼요 · 다른 기기에서 접속하면 먼저 있던 기기는 기록을 저장하고 로그아웃돼요 · 로그아웃하면 이 기기 기록은"):t);}catch(e){}
+
+/* =========================================================
+   개발자 패널 맨 아래 : (99) 한 아이디 한 기기
+========================================================= */
+(function(){
+  const body=document.querySelector("#devPanel #dvBody");if(!body)return;
+  const R=(btns)=>'<div class="r">'+btns.map(([id,t])=>`<button id="${id}">${t}</button>`).join("")+"</div>";
+  body.insertAdjacentHTML("beforeend",'<h4>(99) 한 아이디는 한 기기에서만</h4><div id="dv99S" style="font-size:11px;line-height:1.5;opacity:.9"></div>'
+   +R([["dv99C","접속 확인 지금"],["dv99V","쫓겨남 창 미리보기"],["dv99K","다른 기기 접속 흉내 (이 기기 쫓겨남)"]])
+   +'<div style="font-size:10.5px;opacity:.75">흉내 버튼은 진짜로 이 기기를 로그아웃시켜요 (기록은 계정에 저장돼요) · 두 번 눌러야 해요</div>'
+   +'<div id="dv99Msg" style="font-size:11px;color:#ffd76a;min-height:14px"></div>');
+  const msg=t=>{const m=document.getElementById("dv99Msg");if(m)m.textContent=t;};
+  const stat=()=>{const s=document.getElementById("dv99S");if(!s)return;
+    s.innerHTML=AC.uid?`이 기기 번호 ${escH(AC.dev||"-")} · 계정 접속 기기 ${escH((AC.sesC&&AC.sesC.dev)||"-")}${AC.sesC&&AC.sesC.dev===AC.dev?" (이 기기)":""}<br>접속 차지 ${AC.claimOK?"됨":"아직"} · 쫓겨남 ${AC.kicked?"예":"아니오"} · 마지막 확인 ${acAgo(AC.sesChk)||"-"} (메뉴 7초 · 게임 중 10초마다)`
+      :`이 기기 번호 ${escH(AC.dev||"-")} · 로그인 안 됨`;};
+  stat();setInterval(stat,1000);
+  body.addEventListener("click",async e=>{
+    const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b)||!/^dv99/.test(b.id))return;const id=b.id;
+    if(id==="dv99V"){const x=document.getElementById("dvX");if(x)x.click();const z=acOv.style.zIndex;acKickView("ok");
+      const q=acOv.querySelector('[data-a="kickOk"]');if(q){q.dataset.a="kickPv";q.textContent="닫기 (미리보기)";q.addEventListener("click",()=>{acOv.classList.remove("on","must");acOv.style.zIndex=z;},{once:true});}return;}
+    if(!AC.uid){msg("먼저 로그인해 주세요 (설정 → 계정)");return;}
+    if(id==="dv99C"){const t0=AC.sesChk;await acSesCheck();msg(AC.kicked?"다른 기기가 접속 중이라 쫓겨났어요":`확인했어요 · 접속 기기 ${(AC.sesC&&AC.sesC.dev)||"-"}${AC.sesC&&AC.sesC.dev===AC.dev?" (이 기기)":""}`);return;}
+    if(id==="dv99K"){if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent="한 번 더 누르면 쫓겨나요";return;}
+      try{const c=await _acGet99();if(!c||!c.data){msg("계정 기록이 아직 없어요");return;}
+        const s=await acPutD((+c.rev||0)+1,c.data,{dev:"test"+Math.random().toString(36).slice(2,6),t:{".sv":"timestamp"}});
+        msg(s>=200&&s<300?"다른 기기가 접속한 것처럼 바꿨어요 · 7초 안에 쫓겨남 창이 떠요":"실패 "+s);
+        const x=document.getElementById("dvX");if(x)x.click();}catch(er){msg("실패 : "+(er&&er.message||er));}}
   });
 })();
 
