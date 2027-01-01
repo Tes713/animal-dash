@@ -10,7 +10,7 @@
    ※ 다음 버전에서도 window.__UPD.swapped 약속은 그대로 지킬 것 */
 (function(){
 var SITE="https://tes713.github.io/animal-dash/";
-var BUILT=99;
+var BUILT=101;
 var W=window,U=W.__UPD||(W.__UPD={});
 var swappedIn=!!U.swapped;
 U.site=SITE;U.built=BUILT;U.running=BUILT;U.ok=0;
@@ -2334,6 +2334,99 @@ text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b,0 2px 0 rg
 #acOv .acKickS .acSpin{width:16px;height:16px;margin:0;border-width:3px;flex:none;display:inline-block}
 #acOv .acKick .ddBtn[disabled]{opacity:.55;filter:grayscale(.4)}
 </style>
+<style id="v100">
+#acOv .acKickRe{display:flex;align-items:center;justify-content:center;gap:7px;height:48px!important;font-size:16px!important}
+#acOv .acKickRe .acReIc{width:20px;height:20px;flex:none}
+#acOv .acKickRe[disabled]{opacity:.55;filter:grayscale(.4)}
+#acOv .acKickH{font-size:11px;font-weight:800;color:#ffe9c8;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b;margin:-2px 0 0;line-height:1.4}
+#acOv .acKickOut{border:0;background:none;color:#ffd5c5;font-size:12px;font-weight:900;text-decoration:underline;text-underline-offset:3px;padding:6px 10px;margin:0 auto;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b;cursor:pointer}
+#acOv .acKickOut[disabled]{opacity:.45}
+#acOv .acKickS.reErr{color:#ffd5c5}
+</style>
+<style id="v101">
+/* (101) 티어 보상 */
+.tuRw{width:100%;padding:8px 10px 10px;border-radius:16px;border:3px solid #2b160b;background:linear-gradient(180deg,rgba(255,214,90,.28),rgba(10,6,4,.66));box-sizing:border-box;animation:tuIn .5s ease 1.65s both}
+.tuRwH{font-size:14px;font-weight:900;color:#fff2b0;margin-bottom:6px}
+.tuRwH small{font-size:11px;opacity:.8}
+.tuRw .rws{justify-content:center}
+#trwOv{position:absolute;inset:0;z-index:1150;display:grid;place-items:center;background:rgba(5,8,20,0);transition:background .25s;font-family:var(--font)}
+#trwOv.on{background:rgba(5,8,20,.82)}
+.trwBox{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;width:min(90%,340px);max-height:88%;padding:18px 14px 16px;border-radius:22px;border:4px solid #2b160b;background:var(--woodD);box-shadow:0 6px 0 rgba(43,22,11,.6);color:#fff;text-align:center;transform:scale(.5);opacity:0;transition:transform .45s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+#trwOv.on .trwBox{transform:none;opacity:1}
+.trwKick{position:absolute;top:-14px;padding:2px 12px;border-radius:10px;border:3px solid #2b160b;background:linear-gradient(180deg,#ffe85a,#ff9a14);color:#3b1a00;font-size:12px;font-weight:900}
+.trwBox h3{margin:4px 0 0;font-size:22px;color:#ffe14a;text-shadow:2px 0 #2b160b,-2px 0 #2b160b,0 2px #2b160b,0 -2px #2b160b}
+.trwSub{font-size:12px;font-weight:800;line-height:1.5;opacity:.92}
+.trwList{display:grid;gap:5px;width:100%;overflow:auto;padding:2px}
+.trwRow{display:flex;align-items:center;gap:6px;padding:4px 8px;border-radius:12px;border:2.5px solid #2b160b;background:rgba(0,0,0,.25)}
+.trwRow>b{font-size:14px;min-width:46px;text-align:left}
+.trwRow .rws{margin-left:auto}
+.trwIc{width:34px;height:34px;flex:none}
+.trwTot{display:flex;align-items:center;gap:8px;font-weight:900}
+/* (101) 멀티 승리 보상 */
+.chip.stC{display:inline-flex;align-items:center;gap:3px;background:linear-gradient(180deg,#f0dcff,#b27cff 60%,#7a3fd8);color:#fff;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b}
+.chip.stC small{font-size:10.5px;opacity:.9;margin-left:3px}
+.chip.stC.off{background:rgba(43,22,11,.55);opacity:.85}
+.chip.stC .stIc{width:14px;height:18px}
+.srSt101{margin-top:2px}
+/* (101) 광산 */
+.mnArt{width:120px!important;height:104px!important}
+.mnSvg{width:118px;height:98px;overflow:visible}
+.mnSvg .mnGems{animation:mnBob 1.6s ease-in-out infinite}
+.mnArt.full .mnSvg .mnGems{filter:drop-shadow(0 0 6px #d8a8ff)}
+.mnSvg .mnPick{transform-origin:110px 30px;animation:mnHit 1.2s ease-in-out infinite}
+@keyframes mnBob{50%{transform:translateY(-3px)}}
+@keyframes mnHit{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-24deg)}80%{transform:rotate(6deg)}}
+.mnAmt{display:flex;align-items:baseline;gap:5px;font-weight:900}
+.mnAmt .stIc{width:20px;height:26px;align-self:center}
+.mnAmt b{font-size:26px;color:#e8d0ff;text-shadow:2px 0 #2b160b,-2px 0 #2b160b,0 2px #2b160b,0 -2px #2b160b}
+.mnAmt span{font-size:14px;opacity:.85}
+.mnBar{height:12px;border-radius:7px;border:3px solid #2b160b;background:rgba(0,0,0,.35);overflow:hidden}
+.mnBar i{display:block;height:100%;background:linear-gradient(90deg,#b27cff,#e6c8ff);transition:width .9s linear}
+.mnRate{font-size:11.5px;font-weight:800;opacity:.92}
+.mnNext{font-size:11px;font-weight:800;opacity:.8;text-align:center}
+.spBuy .pr .stIc{width:15px;height:19px}
+.spBuy.mnUp{background:linear-gradient(180deg,#ffe27a,#f5a623 55%,#c06a08);box-shadow:0 4px 0 #5a2a00,inset 0 3px 0 rgba(255,255,255,.5)}
+.spBuy.mnUp.no{background:linear-gradient(180deg,#a39a8c,#6b6052);box-shadow:0 4px 0 #3a2c1e}
+/* (101) 시작 준비물 */
+.prGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.prCard{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 5px 7px;border-radius:16px;border:3px solid #2b160b;background:radial-gradient(circle at 50% 30%,#fff9ea,#e8d6b8 72%);box-shadow:0 4px 0 #170a04;color:#2b160b;text-align:center}
+.prCard.on{background:radial-gradient(circle at 50% 30%,#f4ffe6,#bfe8a0 72%);box-shadow:0 4px 0 #170a04,0 0 0 3px #7dff8a}
+.prIc{font-size:30px;line-height:1.1}
+.prNm{font-size:12.5px;font-weight:900;line-height:1.15;word-break:keep-all}
+.prD{font-size:10px;font-weight:800;line-height:1.3;opacity:.8;min-height:26px;word-break:keep-all}
+.prCnt{font-size:11px;font-weight:900}
+.prCnt b{font-size:14px}
+.prTg{width:100%;height:24px;margin-top:2px;border-radius:9px;border:2.5px solid #2b160b;background:#d8cbb4;color:#5a4634;font:inherit;font-size:11px;font-weight:900;cursor:pointer}
+.prTg.on{background:linear-gradient(180deg,#8dff5e,#2fd83c);color:#fff;text-shadow:1px 0 #0a3312,-1px 0 #0a3312,0 1px #0a3312,0 -1px #0a3312}
+/* (101) 오늘의 스킨 새로 뽑기 */
+.skRr{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:36px;margin-top:10px;border-radius:13px;border:3px solid #2b160b;background:linear-gradient(180deg,#e2b0ff,#a050f0 55%,#6a20b8);color:#fff;font:inherit;font-size:14px;font-weight:900;cursor:pointer;box-shadow:0 4px 0 #2a0a4a;text-shadow:1px 0 #2b160b,-1px 0 #2b160b,0 1px #2b160b,0 -1px #2b160b}
+.skRr span{padding:1px 8px;border-radius:9px;background:rgba(43,22,11,.45)}
+.skRr.poor{filter:grayscale(.6) brightness(.85)}
+.skRr.arm{background:linear-gradient(180deg,#ffe27a,#f5a623);animation:mdNope .35s}
+/* (101) 행운 부적 */
+.chRow{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:13px;border:2.5px solid #2b160b;background:rgba(0,0,0,.25)}
+.chRow.on{background:linear-gradient(90deg,rgba(125,255,138,.22),rgba(0,0,0,.25));box-shadow:0 0 0 2px rgba(125,255,138,.55)}
+.chL{display:grid;text-align:left;line-height:1.25}
+.chL b{font-size:14px}
+.chL small{font-size:10.5px;opacity:.85}
+.chStep{margin-left:auto;display:flex;align-items:center;gap:6px}
+.chStep b{min-width:16px;text-align:center;font-size:18px}
+.chStep button{width:32px;height:32px;border-radius:10px;border:3px solid #2b160b;background:linear-gradient(180deg,#ffea5e,#ffa018);color:#3b1a00;font:inherit;font-size:18px;font-weight:900;line-height:1;cursor:pointer;box-shadow:0 3px 0 #170a04}
+.chStep button:disabled{filter:grayscale(1) brightness(.75);cursor:default}
+.enhHead .rt.ch{color:#9affb0}
+.enhHead .rt.ch b{font-size:17px}
+.chPr{margin-left:2px;padding:0 6px;border-radius:8px;background:rgba(0,0,0,.3)}
+.chPr.poor{color:#ffb0b0}
+/* (101) 전설 상자 */
+.lgArt .chestRays{background:repeating-conic-gradient(rgba(255,120,90,.5) 0 8deg,rgba(255,225,74,0) 8deg 20deg)}
+.lgSvg{width:132px;height:124px;overflow:visible}
+.lgSvg .lgSpk{animation:lgTw 1.4s ease-in-out infinite}
+@keyframes lgTw{50%{opacity:.25}}
+.spBuy.lgBuy{background:linear-gradient(180deg,#fff08a,#ffb01a 55%,#d06a00);box-shadow:0 5px 0 #6a2a00,inset 0 3px 0 rgba(255,255,255,.6);text-shadow:1px 0 #4a1a00,-1px 0 #4a1a00,0 1px #4a1a00,0 -1px #4a1a00,0 2px 0 #4a1a00}
+.spBuy.lgBuy.no{background:linear-gradient(180deg,#a39a8c,#6b6052);box-shadow:0 5px 0 #3a2c1e}
+.rvOv.lgBx .rvBox .lgSvg{width:200px;height:188px}
+.bxRes.lgRes .bxResTop{color:#ffe14a}
+</style>
 </head>
 
 <body>
@@ -2502,7 +2595,7 @@ const DEERS=[
  {id:"panda",species:"panda",sp:"판다",n:"판다",icon:"🐼",r:"legendary",hp:4,size:1.1,hit:1.1,spd:-.08,dash:1,ab:{n:"강철 몸통",ic:"🛡️",cd:10,tag:"생존 특화",d:"1.5초 동안 장애물에 부딪혀도 피해를 받지 않음"}},
  {id:"fox",species:"fox",sp:"여우",n:"여우",icon:"🦊",r:"epic",hp:3,size:.95,hit:.95,spd:.2,dash:.85,ab:{n:"환영 대시",ic:"👻",cd:7,tag:"돌진과 회피",d:"바라보는 방향으로 빠르게 돌진하며 지나가는 장애물을 통과"}},
  {id:"cat",species:"cat",sp:"고양이",n:"고양이",icon:"🐱",r:"epic",hp:3,size:.95,hit:.92,spd:.08,dash:1,dodge:.12,ab:{n:"구사일생",ic:"🍀",cd:12,tag:"위기 탈출",d:"발동 중 치명적인 충돌을 한 번 회피"}},
- {id:"mole",species:"mole",sp:"두더지",n:"두더지",icon:"🦔",r:"mythic",hp:3,size:.92,hit:.9,spd:.04,dash:1,ab:{n:"땅굴 돌진",ic:"🕳️",cd:9,tag:"장애물 파괴",d:"땅속으로 들어가 앞으로 이동한 뒤 솟구치며 출구 주변 장애물을 파괴 (이동 중 버튼을 한 번 더 누르면 그 자리에서 솟구침)"}},
+ {id:"mole",species:"mole",sp:"두더지",n:"두더지",icon:"🦔",r:"epic",hp:3,size:.92,hit:.9,spd:.04,dash:1,ab:{n:"땅굴 돌진",ic:"🕳️",cd:9,tag:"장애물 파괴",d:"땅속으로 들어가 앞으로 이동한 뒤 솟구치며 출구 주변 장애물을 파괴 (이동 중 버튼을 한 번 더 누르면 그 자리에서 솟구침)"}},
  {id:"bear",species:"bear",sp:"곰",n:"곰",icon:"🐻",r:"rare",hp:5,size:1.25,hit:1.25,spd:-.1,dash:1,ab:{n:"대지 강타",ic:"💥",cd:10,tag:"강력한 범위 파괴",d:"땅을 내리쳐 주변 장애물을 파괴하고 잠시 충격파를 발생시킴"}},
  {id:"lion",species:"lion",sp:"사자",n:"사자",icon:"🦁",r:"legendary",hp:4,size:1.15,hit:1.12,spd:.1,dash:.9,ab:{n:"참격",ic:"🗡",cd:8,tag:"원거리 파괴",d:"할퀴는 참격이 앞으로 여러 번 날아가며 장애물을 파괴함"}},
  {id:"squirrel",species:"squirrel",sp:"다람쥐",n:"다람쥐",icon:"🐿",r:"common",hp:3,size:.86,hit:.84,spd:.14,dash:1,ab:{n:"도토리 함정",ic:"🌰",cd:5,tag:"설치형",d:"지금 자리에 도토리를 심음 (최대 3개) · 단풍잎이나 통나무가 닿으면 펑 터지며 주변 장애물을 없앰"}},
@@ -7947,7 +8040,7 @@ function renderAnimalDetail(id,res,msg){
     <div class="anSec">특수능력</div>
     <div class="anAb"><b>${ab.ic} 첫 번째 능력 · ${ab.n}</b><em>쿨타임 ${cur.sk}초${nx&&nx.sk!==cur.sk?` → ${nx.sk}초`:""}</em><span>${ab.d}</span><small>${ab.tag}</small></div>
     ${d.ab2?`<div class="anAb anAb2"><b>${d.ab2.ic} 두 번째 능력 · ${d.ab2.n}</b><em>쿨타임 ${d.ab2.cd}초</em><span>${d.ab2.d}</span><small>초록 버튼 · PC: E · 대결에서는 보라 버튼 · PC: Q</small></div>`:""}
-    ${d.ps?`<div class="anPs"><b>${d.ps.ic} 패시브 · ${d.ps.n}</b><span>${d.ps.d}</span><small>전설 · 신화 애니멀만 가진 능력 · 항상 켜져 있음</small></div>`:""}
+    ${d.ps?`<div class="anPs"><b>${d.ps.ic} 패시브 · ${d.ps.n}</b><span>${d.ps.d}</span><small>특별한 애니멀만 가진 능력 · 항상 켜져 있음</small></div>`:""}
     ${aw}
    </div>${enh}
    <div class="anBtns"><button class="ddBtn" data-x="pick" type="button">${eq?"메뉴로 돌아가기":"이 동물로 하기"}</button></div>`;
@@ -9018,7 +9111,7 @@ const turboOwned=()=>TURBO.some(t=>(turboCnt[t.n]||0)>0);
 function anShopHTML(){
   const RK={common:0,rare:1,epic:2,legendary:3,mythic:4};
   const list=DEERS.filter(d=>d.id!=="base"&&!ownedDeers.includes(d.id)).sort((p,q)=>RK[p.r]-RK[q.r]);
-  const price=Object.keys(AN_PRICE).map(k=>`<b style="color:${RCOL[k]}">${rarityNames[k]} ${AN_PRICE[k]}</b>`).join(" · ");
+  const price=Object.keys(AN_PRICE).filter(k=>DEERS.some(d=>d.id!=="base"&&d.r===k)).map(k=>`<b style="color:${RCOL[k]}">${rarityNames[k]} ${AN_PRICE[k]}</b>`).join(" · ");
   const ask=anBuyAsk&&performance.now()-anBuyAsk.t<2600?anBuyAsk.id:null;
   const cards=list.map(d=>{const c=AN_PRICE[d.r]||0,ok=coins>=c,q=ask===d.id;
     return `<div class="asCard${q?" ask":""}" data-card="${d.id}" style="--rc:${RCOL[d.r]}"><span class="anRar r-${d.r}">${rarityNames[d.r]}</span><canvas data-ap="${d.id}" width="140" height="140"></canvas><div class="asNm">${d.icon} ${d.n}</div>${d.ps?`<div class="asPs">${d.ps.ic} ${d.ps.n}</div>`:""}<button class="asBuy${ok?"":" no"}${q?" ask":""}" data-a="buyAn" data-v="${d.id}" type="button">${q?"한 번 더!":"🪙 "+c}</button></div>`;}).join("");
@@ -12229,7 +12322,7 @@ const killCoin=e=>e.clone?8:e.boss?Math.round((300+30*SV.turn)/(e.boss.id==="spl
 /* 보금자리 앞에서 때리는 힘 (무기가 없으면 도끼) */
 const DEN_HIT={axe:[1,1.2],spear:[5,1.7],bow:[5,2.4],gun:[10,3.2]},BOSS_DEN={saw:[10,2.5],truck:[12,3],drone:[6,2],dozer:[15,3],ghillie:[8,2.2],balloon:[8,2.4],frost:[10,2.6],magic:[8,2.2],miner:[12,2.8],mech:[14,2.6],bee:[8,2],magnet:[10,2.6],chef:[10,2.4],clock:[9,2.2],sumo:[15,3],hacker:[8,2],para:[10,2.6],split:[6,2],storm:[10,2.4],tycoon:[15,3]};
 const BOSS_HIT={saw:"부아앙!",truck:"쾅!",drone:"지지직!",dozer:"쿵!!",ghillie:"탕!",balloon:"뿅망치!",frost:"꽁꽁!",magic:"수리수리!",miner:"깡!",mech:"쿠궁!",bee:"윙윙!",magnet:"철컥!",chef:"지글지글!",clock:"째깍!",sumo:"으랏차!",hacker:"삐빅!",para:"돌격!",split:"보글보글!",storm:"우르릉!",tycoon:"콰콰쾅!!"};
-const MAX_P=4000,WIN_T=200,WIN_GEM=1000;
+const MAX_P=4000,WIN_T=200,WIN_GEM=300;
 /* (59) 스킬 : 상점에서 하나에 1000 코인 · 여러 개 사서 한 턴에 여러 번 씀 */
 const SK_P=1000;
 const SKL=[
@@ -13039,12 +13132,12 @@ function firework(){
 }
 function gameOver(){
   G.phase="over";G.over=true;sfx("over");try{Music.stop();}catch(e){}
-  const reached=SV.turn,best=SV.dev?(SV.best||0):Math.max(SV.best||0,reached-1);if(!SV.dev)lbDef(best);const gem=Math.max(1,Math.round((reached-(SV.paid||0))*10/3));
+  const reached=SV.turn,best=SV.dev?(SV.best||0):Math.max(SV.best||0,reached-1);if(!SV.dev)lbDef(best);const gem=Math.max(1,reached-(SV.paid||0));
   try{permanentGems+=gem;saveMeta();}catch(e){}
   const nb=reached-1>(SV.best||0);
   SV=fresh(best);SV.games=(SV.games||0)+1;save();
   dfBossBar(false);
-  G.denHit=.3;ovOver.querySelector(".res").innerHTML=`<b style="font-size:30px;color:#ffe14a">${reached}턴</b>에서 보금자리가 무너졌어요<br>${nb?`<span style="color:#9dff7a">🏆 최고 기록 ${best}턴 클리어!</span>`:`🏆 최고 기록 ${best}턴 클리어`}<div class="dfGem">💎 보석 <b>+${gem}</b></div><small style="display:block;opacity:.8;font-size:12px">버틴 턴만큼 보석을 받아요 · 30턴이면 100개 · ${WIN_T}턴을 버티면 ${WIN_GEM}개</small>`;
+  G.denHit=.3;ovOver.querySelector(".res").innerHTML=`<b style="font-size:30px;color:#ffe14a">${reached}턴</b>에서 보금자리가 무너졌어요<br>${nb?`<span style="color:#9dff7a">🏆 최고 기록 ${best}턴 클리어!</span>`:`🏆 최고 기록 ${best}턴 클리어`}<div class="dfGem">💎 보석 <b>+${gem}</b></div><small style="display:block;opacity:.8;font-size:12px">버틴 턴만큼 보석을 받아요 · 1턴에 1개 · ${WIN_T}턴을 버티면 ${WIN_GEM}개</small>`;
   setTimeout(()=>ovOver.classList.add("on"),900);
 }
 /* =========================================================
@@ -14353,9 +14446,9 @@ pfScreen.addEventListener("click",e=>{
    - X : 이번에만 닫음 (다음에 켜면 다시 나옴)
    - 가장 최신 것 하나만 보여 줌
 ========================================================= */
-const PATCH={id:"99",title:"패치 노트",body:[
-  ["이번 업데이트",["🔐 한 아이디는 한 기기에서만 접속돼요 · 다른 기기에서 접속하면 먼저 있던 기기는 기록을 계정에 저장하고 로그아웃돼요"]],
-  ["지난 업데이트",["🔄 같은 아이디면 폰 · 컴퓨터 · 웹 어디서 해도 기록이 <b>자동으로 이어져요</b> · 폰에서 WP +10 → 컴퓨터도 +10","두 기기에서 동시에 해도 양쪽 기록을 합쳐요 · 어느 기록으로 할지 고르는 화면이 없어졌어요"]]
+const PATCH={id:"101",title:"패치 노트",body:[
+  ["이번 업데이트",["👑 <b>전설 상자</b> (💎 50) · 보상 4개 중 동물 · 스킨 같은 큰 보상 하나는 꼭 나와요","⛏️ <b>강화석 광산</b> · 게임을 안 해도 강화석이 쌓여요 · 코인으로 레벨업하면 더 많이 쌓여요","🎒 <b>시작 준비물</b> · 방패 · 자석 목걸이 · 행운 카드를 코인으로 사서 생존에 들고 가요","🍀 <b>행운 부적</b> · 강화할 때 보석을 내고 성공률을 올려요 (한 장에 +10%p)","🏆 WP 티어를 처음 달성할 때마다 <b>티어 보상</b>을 줘요 · 이미 달성한 티어 보상도 한 번에 받아요","⚔️ AI 대결 · 애니멀 사커에서 이기면 강화석 +2 (하루 20개까지) · 🔄 오늘의 스킨을 코인으로 새로 뽑을 수 있어요","🦔 두더지가 <b>영웅</b> 등급이 됐어요 · 🛡️ 디펜스 보석은 버틴 턴마다 1개 · 승리하면 300개"]],
+  ["지난 업데이트",["🔁 다른 기기에서 접속해서 연결이 끊겨도 로그아웃되지 않아요 · <b>다시 접속하기</b> 한 번이면 비밀번호 없이 바로 돌아와요"]]
 ]};
 const PN_KEY="dearDashPatchHide";
 function showPatch(){
@@ -16901,7 +16994,7 @@ function drawAiLeaf(o){
    - 켤 때 · 시작 버튼 누를 때 · 앱으로 돌아올 때 · 2분마다 확인
    - 인터넷이 안 되거나 서버 값을 못 읽으면 그냥 플레이 가능
 ========================================================= */
-const GAME_VER=Math.max(+PATCH.id,99);
+const GAME_VER=Math.max(+PATCH.id,101);
 let verLocked=0,verBusy=false,verLast=0;
 async function verCheck(force){
   if(!LB_URL||verBusy)return verLocked;
@@ -17872,7 +17965,7 @@ const LD=(function(){
   function boot(){
     const fonts=(document.fonts&&document.fonts.ready)?document.fonts.ready:Promise.resolve();
     let re=null;try{re=sessionStorage.getItem("dearDashRe");sessionStorage.removeItem("dearDashRe");}catch(e){}
-    show({min:re==="sync"?1.1:re?2.4:3.2,msg:re==="sync"?"계정 기록 맞추는 중":re?"다시 접속하는 중":undefined,until:Promise.race([fonts,new Promise(r=>setTimeout(r,4500))])});
+    show({min:re==="sync"||re==="recon"?1.1:re?2.4:3.2,msg:re==="sync"?"계정 기록 맞추는 중":re?"다시 접속하는 중":undefined,until:Promise.race([fonts,new Promise(r=>setTimeout(r,4500))])});
     setTimeout(()=>{if(on&&!hold)hide();},12000);
   }
   /* 테스트용 : 원하는 시간까지 고정 간격으로 돌려서 그 장면을 그림 */
@@ -23469,7 +23562,7 @@ try{const s=MAN.find(s=>s.id==="set");if(s)s.L=s.L.map(t=>t.indexOf("<b>계정</
   const R=(btns)=>'<div class="r">'+btns.map(([id,t])=>`<button id="${id}">${t}</button>`).join("")+"</div>";
   body.insertAdjacentHTML("beforeend",'<h4>(99) 한 아이디는 한 기기에서만</h4><div id="dv99S" style="font-size:11px;line-height:1.5;opacity:.9"></div>'
    +R([["dv99C","접속 확인 지금"],["dv99V","쫓겨남 창 미리보기"],["dv99K","다른 기기 접속 흉내 (이 기기 쫓겨남)"]])
-   +'<div style="font-size:10.5px;opacity:.75">흉내 버튼은 진짜로 이 기기를 로그아웃시켜요 (기록은 계정에 저장돼요) · 두 번 눌러야 해요</div>'
+   +'<div style="font-size:10.5px;opacity:.75">흉내 버튼을 누르면 끊김 창이 떠요 · \'다시 접속하기\'로 돌아와요 · 두 번 눌러야 해요</div>'
    +'<div id="dv99Msg" style="font-size:11px;color:#ffd76a;min-height:14px"></div>');
   const msg=t=>{const m=document.getElementById("dv99Msg");if(m)m.textContent=t;};
   const stat=()=>{const s=document.getElementById("dv99S");if(!s)return;
@@ -23479,7 +23572,7 @@ try{const s=MAN.find(s=>s.id==="set");if(s)s.L=s.L.map(t=>t.indexOf("<b>계정</
   body.addEventListener("click",async e=>{
     const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b)||!/^dv99/.test(b.id))return;const id=b.id;
     if(id==="dv99V"){const x=document.getElementById("dvX");if(x)x.click();const z=acOv.style.zIndex;acKickView("ok");
-      const q=acOv.querySelector('[data-a="kickOk"]');if(q){q.dataset.a="kickPv";q.textContent="닫기 (미리보기)";q.addEventListener("click",()=>{acOv.classList.remove("on","must");acOv.style.zIndex=z;},{once:true});}return;}
+      acOv.querySelectorAll('[data-a="kickRe"],[data-a="kickOut"]').forEach(q=>{q.dataset.a="kickPv";q.disabled=false;q.addEventListener("click",()=>{acOv.classList.remove("on","must");acOv.style.zIndex=z;},{once:true});});return;}
     if(!AC.uid){msg("먼저 로그인해 주세요 (설정 → 계정)");return;}
     if(id==="dv99C"){const t0=AC.sesChk;await acSesCheck();msg(AC.kicked?"다른 기기가 접속 중이라 쫓겨났어요":`확인했어요 · 접속 기기 ${(AC.sesC&&AC.sesC.dev)||"-"}${AC.sesC&&AC.sesC.dev===AC.dev?" (이 기기)":""}`);return;}
     if(id==="dv99K"){if(b.dataset.sure!=="1"){b.dataset.sure="1";b.textContent="한 번 더 누르면 쫓겨나요";return;}
@@ -23487,6 +23580,534 @@ try{const s=MAN.find(s=>s.id==="set");if(s)s.L=s.L.map(t=>t.indexOf("<b>계정</
         const s=await acPutD((+c.rev||0)+1,c.data,{dev:"test"+Math.random().toString(36).slice(2,6),t:{".sv":"timestamp"}});
         msg(s>=200&&s<300?"다른 기기가 접속한 것처럼 바꿨어요 · 7초 안에 쫓겨남 창이 떠요":"실패 "+s);
         const x=document.getElementById("dvX");if(x)x.click();}catch(er){msg("실패 : "+(er&&er.message||er));}}
+  });
+})();
+
+/* =========================================================
+   (100) 다른 기기에서 접속해서 끊기면 '다시 접속하기' (비밀번호 다시 안 침)
+   - 끊겨도 로그아웃하지 않음 : 아이디 · 이 기기 기록은 그대로 둠 (안 올린 기록은 그 순간 계정에 합쳐서 저장)
+   - '다시 접속하기' → 이 기기가 접속을 되찾음 (다른 기기에 끊김 창) → 계정 최신 기록을 받아서 다시 켬
+   - 끊긴 채로 창을 닫았다가 나중에 켜도 바로 다시 접속 (브롤스타즈처럼)
+   - 공용 기기면 아래 작은 '이 기기에서 로그아웃'
+========================================================= */
+const AC_RE_SVG='<svg class="acReIc" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 12.5a7.5 7.5 0 1 1-2.2-5.8" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M19.6 3.6v4.9h-4.9" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+acKickView=function(st){
+  acOv.classList.add("on","must");acOv.dataset.v="kick";acOv.style.zIndex=9999;
+  const wait=st==="save"||st==="re";
+  const S={save:"<span class='acSpin'></span>이 기기 기록을 계정에 저장하는 중…",ok:"이 기기 기록은 계정에 저장했어요",
+    part:"인터넷이 끊겨서 마지막 기록 일부는 저장하지 못했어요",re:"<span class='acSpin'></span>다시 접속하는 중…",
+    reErr:"다시 접속하지 못했어요<br>인터넷 연결을 확인하고 다시 눌러 주세요"}[st]||"";
+  acOv.innerHTML=`<h2>${IC("user")} 계정</h2><div class="acCard acKick"><div class="acKickIc">${IC("user")}</div>
+    <div class="acKickT">다른 기기에서 접속했어요</div>
+    <div class="acNote">같은 아이디 <b>${escH(AC.id||"")}</b> 로 다른 기기에서 접속해서<br>이 기기는 연결이 끊겼어요</div>
+    <div class="acKickS ${st}">${S}</div>
+    <button class="ddBtn acKickRe" data-a="kickRe" type="button" ${wait?"disabled":""}>${AC_RE_SVG}다시 접속하기</button>
+    <div class="acKickH">비밀번호 없이 바로 이어져요 · 대신 다른 기기의 연결이 끊겨요</div>
+    <button class="acKickOut" data-a="kickOut" type="button" ${wait?"disabled":""}>이 기기에서 로그아웃</button></div>`;
+};
+acOv.addEventListener("click",async e=>{
+  const re=e.target.closest&&e.target.closest('[data-a="kickRe"]'),out=e.target.closest&&e.target.closest('[data-a="kickOut"]');
+  if(!re&&!out)return;e.stopImmediatePropagation();
+  const b=re||out;if(b.disabled)return;
+  try{playSfx("click");}catch(er){}
+  if(out){if(out.dataset.sure!=="1"){out.dataset.sure="1";out.textContent="한 번 더 누르면 로그아웃해요";return;}
+    acOutWipe("로그아웃했어요 · 기록은 계정에 그대로 있어서 다시 로그인하면 이어져요");return;}
+  acKickView("re");
+  /* 멈춘 게임은 정리 (곧 다시 켬) → 계정 기록을 바로 받을 수 있게 */
+  try{running=false;}catch(er){}try{if(typeof SCX!=="undefined")SCX.on=false;}catch(er){}try{if(typeof DFX!=="undefined")DFX.on=false;}catch(er){}
+  AC.kicked=false;AC.block=false;AC.claimOK=false;AC.pend98=false;
+  const t0=Date.now();
+  try{await acSync98("reconnect");}catch(er){}
+  if(AC.block)return;                                   /* 계정 기록을 받아서 다시 켜는 중 */
+  if(!AC.claimOK){AC.kicked=true;AC.block=true;await new Promise(r=>setTimeout(r,Math.max(0,600-(Date.now()-t0))));acKickView("reErr");return;}
+  acNote("다시 접속했어요 · 다른 기기는 연결이 끊겼어요");
+  try{sessionStorage.setItem("dearDashRe","recon");}catch(er){}
+  setTimeout(()=>location.reload(),Math.max(150,600-(Date.now()-t0)));
+},true);
+/* 다시 접속해서 계정 기록을 받았을 때 안내 */
+{const _wl100=acWriteLocal;acWriteLocal=function(M,note){if(acOv.dataset.v==="kick")note="다시 접속했어요 · 다른 기기에서 한 기록을 불러왔어요";return _wl100.call(this,M,note);};}
+try{const s=MAN.find(s=>s.id==="set");if(s)s.L=s.L.map(t=>t.indexOf("<b>계정</b>")===0?t.replace("다른 기기에서 접속하면 먼저 있던 기기는 기록을 저장하고 로그아웃돼요","다른 기기에서 접속하면 먼저 있던 기기는 기록을 저장하고 연결이 끊겨요 · '다시 접속하기' 한 번이면 비밀번호 없이 돌아와요"):t);}catch(e){}
+
+/* =========================================================
+   개발자 패널 맨 아래 : (100) 다시 접속하기
+========================================================= */
+(function(){
+  const body=document.querySelector("#devPanel #dvBody");if(!body)return;
+  const R=(btns)=>'<div class="r">'+btns.map(([id,t])=>`<button id="${id}">${t}</button>`).join("")+"</div>";
+  body.insertAdjacentHTML("beforeend",'<h4>(100) 끊기면 다시 접속하기</h4><div id="dv100S" style="font-size:11px;line-height:1.5;opacity:.9"></div>'
+   +R([["dv100V","끊김 창 미리보기"],["dv100K","다른 기기 접속 흉내 → 끊김 창"]])
+   +R([["dv100E","다시 접속 실패 화면 미리보기"]])
+   +'<div style="font-size:10.5px;opacity:.75">흉내 버튼을 누르면 7초 안에 끊김 창이 떠요 · 거기서 \'다시 접속하기\'를 누르면 비밀번호 없이 돌아와요</div>'
+   +'<div id="dv100Msg" style="font-size:11px;color:#ffd76a;min-height:14px"></div>');
+  const msg=t=>{const m=document.getElementById("dv100Msg");if(m)m.textContent=t;};
+  const stat=()=>{const s=document.getElementById("dv100S");if(!s)return;
+    s.textContent=AC.uid?`끊김 ${AC.kicked?"예 (다시 접속 기다리는 중)":"아니오"} · 접속 차지 ${AC.claimOK?"됨":"아직"} · 접속 기기 ${(AC.sesC&&AC.sesC.dev)||"-"}${AC.sesC&&AC.sesC.dev===AC.dev?" (이 기기)":""}`:"로그인 안 됨";};
+  stat();setInterval(stat,1000);
+  const preview=st=>{const x=document.getElementById("dvX");if(x)x.click();const z=acOv.style.zIndex;acKickView(st);
+    acOv.querySelectorAll('[data-a="kickRe"],[data-a="kickOut"]').forEach(q=>{q.disabled=false;q.dataset.a="kickPv";});
+    const q=acOv.querySelector(".acKickRe");if(q)q.lastChild.textContent="닫기 (미리보기)";
+    acOv.querySelectorAll('[data-a="kickPv"]').forEach(q=>q.addEventListener("click",()=>{acOv.classList.remove("on","must");acOv.style.zIndex=z;},{once:true}));};
+  body.addEventListener("click",async e=>{
+    const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b)||!/^dv100/.test(b.id))return;const id=b.id;
+    if(id==="dv100V"){preview("ok");return;}
+    if(id==="dv100E"){preview("reErr");return;}
+    if(id==="dv100K"){if(!AC.uid){msg("먼저 로그인해 주세요 (설정 → 계정)");return;}
+      try{const c=await _acGet99();if(!c||!c.data){msg("계정 기록이 아직 없어요");return;}
+        const s=await acPutD((+c.rev||0)+1,c.data,{dev:"test"+Math.random().toString(36).slice(2,6),t:{".sv":"timestamp"}});
+        msg(s>=200&&s<300?"다른 기기가 접속한 것처럼 바꿨어요 · 곧 끊김 창이 떠요":"실패 "+s);const x=document.getElementById("dvX");if(x)x.click();}
+      catch(er){msg("실패 : "+(er&&er.message||er));}}
+  });
+})();
+
+/* =========================================================
+   (101) 자원 쓸 곳 · 버는 길
+   - WP 티어 보상 : 티어를 처음 달성할 때마다 💎 · 🪙 · 강화석 (이미 달성한 티어는 한 번에 받기)
+   - 멀티 승리 보상 : AI 대결 · 애니멀 사커에서 이기면 강화석 2개 (하루 20개까지)
+   - 강화석 광산 : 시간이 지나면 쌓임 · 코인으로 레벨업 (1 ~ 10)
+   - 시작 준비물 (🪙) : 방패 · 보석 자석 · 행운 카드 — 생존 한 판에 하나씩 씀
+   - 오늘의 스킨 새로 뽑기 (🪙) : 하루 안에서 할 때마다 두 배
+   - 행운 부적 (💎) : 강화 성공률 +10%p씩 · 최대 3장
+   - 전설 상자 (💎 50) : 보상 4개 · 큰 보상(동물 · 스킨 · 중복 강화석) 하나는 꼭
+   - 저장 : dearDashTierRw · dearDashMwin · dearDashMine · dearDashPrep (모두 계정에 같이 맞춰짐)
+========================================================= */
+const e1Today=()=>typeof msToday==="function"?msToday():new Date().toISOString().slice(0,10);
+function e1Get(k,def){try{const v=JSON.parse(localStorage.getItem(k)||"null");return v===null||v===undefined?def:v;}catch(e){return def;}}
+function e1Set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+function e1Cur(){try{if(menuCurrency)menuCurrency.innerHTML=curTxt();}catch(e){}try{const g=document.getElementById("spG"),s=document.getElementById("spS"),c=document.getElementById("spC");if(g)g.textContent="💎 "+permanentGems;if(s)s.innerHTML=STONE_IC+" "+stones;if(c)c.textContent="🪙 "+coins;}catch(e){}}
+function e1Toast(t,bad){try{spToast(t,bad);}catch(e){}}
+const e1N=n=>(+n||0).toLocaleString();
+function e1Hm(ms){const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);return h?h+"시간 "+m+"분":m?m+"분":s+"초";}
+
+/* ---------- WP 티어 보상 ---------- */
+const TIER_RW=[null,
+  {ge:30,co:500,st:10},      /* 실버 150 */
+  {ge:50,co:1000,st:20},     /* 골드 400 */
+  {ge:80,co:1500,st:30},     /* 다이아 750 */
+  {ge:120,co:2500,st:50},    /* 영웅 1200 */
+  {ge:180,co:4000,st:80},    /* 전설 1800 */
+  {ge:250,co:6000,st:120},   /* 신화 2500 */
+  {ge:400,co:10000,st:200},  /* 마스터 5000 */
+  {ge:700,co:20000,st:400}]; /* 챔피언 10000 */
+const TRW_KEY="dearDashTierRw";
+function trwGet(){const v=parseInt(localStorage.getItem(TRW_KEY)||"0",10);return isFinite(v)?Math.max(0,Math.min(TIERS.length-1,v)):0;}
+function trwSet(i){try{localStorage.setItem(TRW_KEY,String(i));}catch(e){}}
+function trwSum(a,b){const r={ge:0,co:0,st:0};for(let i=Math.max(1,a);i<=b;i++){const x=TIER_RW[i];if(!x)continue;r.ge+=x.ge;r.co+=x.co;r.st+=x.st;}return r;}
+tierCheck=function(){
+  const i=tierIdx(wpGet()),m=tierMax();if(i<=m)return;
+  tierMaxSet(i);
+  const g=trwGet();let r=null;
+  if(i>g){r=trwSum(g+1,i);trwSet(i);rwGive(r);}
+  setTimeout(()=>{try{tierUpShow(i,false,r);}catch(e){}},1500);
+};
+{const _tu101=tierUpShow;tierUpShow=function(i,preview,rw){
+  _tu101.apply(this,arguments);
+  try{const ov=document.getElementById("tuOv"),r=rw||(preview?TIER_RW[i]:null);if(!ov||!r||!(r.ge||r.co||r.st))return;
+    const bt=ov.querySelector(".tuBtns");if(!bt)return;
+    bt.insertAdjacentHTML("beforebegin",`<div class="tuRw"><div class="tuRwH">🏆 티어 보상${preview?" <small>(미리보기 · 받지 않아요)</small>":""}</div>${rwHTML(r,true)}</div>`);
+  }catch(e){}
+};}
+/* 이미 달성한 티어 : 한 번에 받기 */
+function trwPending(){const m=tierMax(),g=trwGet();return m>g?{from:g+1,to:m}:null;}
+function trwPopup(force){
+  const p=trwPending();if(!p)return false;
+  if(!force&&(running||document.getElementById("trwOv")||document.getElementById("tuOv")))return false;
+  const r=trwSum(p.from,p.to);if(!(r.ge||r.co||r.st)){trwSet(p.to);return false;}
+  const rows=[];for(let i=p.from;i<=p.to;i++){const x=TIER_RW[i];if(!x)continue;rows.push(`<div class="trwRow">${tierSVG(i,40,"trwIc")}<b>${TIERS[i].n}</b>${rwHTML(x)}</div>`);}
+  const ov=document.createElement("div");ov.id="trwOv";
+  ov.innerHTML=`<div class="trwBox"><div class="trwKick">새 기능</div><h3>🏆 티어 보상</h3>
+    <div class="trwSub">이제 WP 티어를 처음 달성할 때마다 보상을 줘요<br>이미 달성한 티어 보상을 한 번에 받아 가세요</div>
+    <div class="trwList">${rows.join("")}</div>
+    <div class="trwTot"><span>합계</span>${rwHTML(r,true)}</div>
+    <button class="ddBtn" data-trw="go" type="button">모두 받기</button></div>`;
+  game.appendChild(ov);requestAnimationFrame(()=>ov.classList.add("on"));
+  try{playSfx("card");}catch(e){}
+  ov.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-trw]");if(!b)return;
+    if(trwGet()<p.to){trwSet(p.to);rwGive(r);}
+    try{playSfx("buy");buzz([15,25,15]);const q=b.getBoundingClientRect();domConfetti(q.left+q.width/2,q.top,26);}catch(er){}
+    e1Cur();ov.classList.remove("on");setTimeout(()=>ov.remove(),260);});
+  return true;
+}
+{let tries=0;const t=setInterval(()=>{tries++;
+  try{if(!trwPending()||tries>40){clearInterval(t);return;}
+    if(running||(typeof AC!=="undefined"&&AC.busy)||document.querySelector(".rvOv,.bxRes,#tuOv,.skRev"))return;
+    if(trwPopup())clearInterval(t);}catch(e){clearInterval(t);}},3000);}
+
+/* ---------- 멀티 승리 보상 : 강화석 ---------- */
+const MW_KEY="dearDashMwin",MW_N=2,MW_CAP=20;
+function mwState(){let s=e1Get(MW_KEY,{});if(!s||typeof s!=="object"||s.d!==e1Today())s={d:e1Today(),n:0};return s;}
+function mwGive(){const s=mwState(),g=Math.max(0,Math.min(MW_N,MW_CAP-(s.n|0)));if(g){s.n=(s.n|0)+g;e1Set(MW_KEY,s);stones+=g;saveMeta();e1Cur();}return{g,n:s.n|0};}
+const mwChip=r=>r.g?`<span class="chip stC">${STONE_IC}강화석 +${r.g}<small>오늘 ${r.n}/${MW_CAP}</small></span>`:`<span class="chip stC off">${STONE_IC}오늘 승리 보상 끝</span>`;
+{const _fg101=finishGameOver;finishGameOver=function(){
+  const w=gameMode==="battle"&&!!bt&&bt.result==="win"&&!TUT;
+  const r0=_fg101.apply(this,arguments);
+  if(w){try{const r=mwGive(),ch=result.querySelector(".rsChips");if(ch)ch.insertAdjacentHTML("beforeend",mwChip(r));}catch(e){}}
+  return r0;
+};}
+{const _me101=msEv;msEv=function(type,d){
+  const r0=_me101.apply(this,arguments);
+  try{if(type==="sc_end"&&d&&d.won){const r=mwGive();setTimeout(()=>{try{const w=[...document.querySelectorAll(".srWp")].pop();if(w)w.insertAdjacentHTML("beforeend",`<div class="srSt101">${mwChip(r)}</div>`);}catch(er){}},0);}}catch(e){}
+  return r0;
+};}
+
+/* ---------- 강화석 광산 ---------- */
+const MN_KEY="dearDashMine";
+const MN_LV=[null,
+  {r:.5,c:6,u:1500},{r:.75,c:8,u:3000},{r:1,c:10,u:5000},{r:1.25,c:12,u:8000},{r:1.5,c:15,u:12000},
+  {r:1.75,c:18,u:17000},{r:2,c:21,u:23000},{r:2.5,c:24,u:30000},{r:3,c:28,u:40000},{r:3.5,c:32,u:0}];
+function mnGet(){let m=e1Get(MN_KEY,null);if(!m||typeof m!=="object")m={};m.lv=Math.max(1,Math.min(10,(m.lv|0)||1));if(!(+m.t>0)){m.t=Date.now();e1Set(MN_KEY,{lv:m.lv,t:m.t});}return m;}
+function mnAmt(m){m=m||mnGet();const L=MN_LV[m.lv],h=Math.max(0,(Date.now()-m.t)/3600000);return Math.min(L.c,h*L.r);}
+function mnFull(){try{const m=mnGet();return mnAmt(m)>=MN_LV[m.lv].c;}catch(e){return false;}}
+function mnClaim(){
+  const m=mnGet(),L=MN_LV[m.lv],v=mnAmt(m),a=Math.floor(v);if(a<1)return 0;
+  const t=v>=L.c?Date.now():m.t+a/L.r*3600000;
+  e1Set(MN_KEY,{lv:m.lv,t});stones+=a;saveMeta();e1Cur();return a;
+}
+function mnUp(){
+  const m=mnGet();if(m.lv>=10)return false;const L=MN_LV[m.lv];
+  if(coins<L.u){e1Toast("🪙 코인이 "+e1N(L.u-coins)+"개 부족해요",true);try{playSfx("hurt");buzz(40);}catch(e){}return false;}
+  const got=mnClaim();const m2=mnGet();coins-=L.u;e1Set(MN_KEY,{lv:m2.lv+1,t:m2.t});saveMeta();e1Cur();
+  e1Toast("⛏️ 광산 Lv "+(m2.lv+1)+" · 1시간에 "+MN_LV[m2.lv+1].r+"개"+(got?" · 강화석 +"+got+" 받음":""));
+  try{sfx3("fanfare");buzz([15,25,15]);}catch(e){try{playSfx("buy");}catch(er){}}
+  return true;
+}
+function mnArt(){
+  return `<svg class="mnSvg" viewBox="0 0 120 100" aria-hidden="true">
+    <rect x="6" y="84" width="108" height="6" rx="3" fill="#5a3a22" stroke="#2b160b" stroke-width="3"/>
+    <g class="mnGems"><use href="#stoneG" transform="translate(40,38) scale(.9)"/><use href="#stoneG" transform="translate(60,32) scale(1.05)"/><use href="#stoneG" transform="translate(80,40) scale(.85)"/></g>
+    <path d="M22 46 L98 46 L90 78 L30 78 Z" fill="#8f5628" stroke="#2b160b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M26 54 L94 54" stroke="#c98a4a" stroke-width="3"/><path d="M28 64 L92 64" stroke="#6b3c18" stroke-width="3"/>
+    <circle cx="40" cy="82" r="8" fill="#4a4a52" stroke="#2b160b" stroke-width="3.5"/><circle cx="80" cy="82" r="8" fill="#4a4a52" stroke="#2b160b" stroke-width="3.5"/>
+    <g class="mnPick"><path d="M96 12 L112 34" stroke="#8f5628" stroke-width="5" stroke-linecap="round"/><path d="M90 18 Q102 2 116 10" fill="none" stroke="#c9d0da" stroke-width="6" stroke-linecap="round"/><path d="M90 18 Q102 2 116 10" fill="none" stroke="#2b160b" stroke-width="1.5"/></g>
+  </svg>`;
+}
+function mnHTML(){
+  const m=mnGet(),L=MN_LV[m.lv],v=mnAmt(m),a=Math.floor(v),full=v>=L.c,pct=Math.min(100,v/L.c*100),nx=MN_LV[m.lv+1];
+  const left=full?0:(L.c-v)/L.r*3600000;
+  return `<div class="spSec mnSec" style="--sbg:linear-gradient(180deg,#5a4434,#2e2018);--shd:linear-gradient(180deg,#ffd27a,#d0841c)">
+    <div class="spHead">⛏️ 강화석 광산</div><div class="spTag">Lv ${m.lv}${m.lv>=10?" · 최고":""}</div>
+    <div class="wbRow"><div class="wbArt mnArt${full?" full":""}">${mnArt()}</div>
+      <div class="wbInfo">
+        <div class="mnAmt">${STONE_IC}<b id="mnA">${a}</b><span>/ ${L.c}</span></div>
+        <div class="mnBar"><i id="mnBar" style="width:${pct.toFixed(1)}%"></i></div>
+        <div class="mnRate" id="mnRate">1시간에 ${L.r}개 · ${full?"가득 찼어요! 받아야 다시 쌓여요":"가득까지 "+e1Hm(left)}</div>
+        <button class="spBuy${a>=1?"":" no"}" data-mn="claim" type="button">받기${a>=1?` <span class="pr">${STONE_IC} +${a}</span>`:""}</button>
+        ${nx?`<button class="spBuy all mnUp${coins>=L.u?"":" no"}" data-mn="up" type="button">레벨업 <span class="pr">🪙 ${e1N(L.u)}</span></button>
+        <div class="mnNext">Lv ${m.lv+1} · 1시간에 ${nx.r}개 · 최대 ${nx.c}개</div>`:`<div class="mnNext">최고 레벨이에요 · 1시간에 ${L.r}개</div>`}
+      </div></div>
+    <div class="spNote">게임을 안 해도 시간이 지나면 강화석이 쌓여요 · 가득 차면 더 안 쌓이니 자주 받아 가세요</div></div>`;
+}
+setInterval(()=>{try{if(!shopScreen.classList.contains("on"))return;const A=document.getElementById("mnA");if(!A)return;
+  const m=mnGet(),L=MN_LV[m.lv],v=mnAmt(m),a=Math.floor(v),full=v>=L.c;
+  if(String(a)!==A.textContent){renderShop();return;}
+  const b=document.getElementById("mnBar");if(b)b.style.width=Math.min(100,v/L.c*100).toFixed(1)+"%";
+  const r=document.getElementById("mnRate");if(r)r.textContent=`1시간에 ${L.r}개 · ${full?"가득 찼어요! 받아야 다시 쌓여요":"가득까지 "+e1Hm((L.c-v)/L.r*3600000)}`;
+}catch(e){}},1000);
+/* 광산이 가득 차면 상점 버튼에 알림 점 */
+{const _rdb101=refreshDailyBtn;refreshDailyBtn=function(){_rdb101.apply(this,arguments);
+  try{let d=shopBtn.querySelector(".mbDot");if(!d&&mnFull()){d=document.createElement("i");d.className="mbDot";d.textContent="!";shopBtn.appendChild(d);}}catch(e){}};}
+setInterval(()=>{try{refreshDailyBtn();}catch(e){}},60000);
+
+/* ---------- 시작 준비물 (생존) ---------- */
+const PR_KEY="dearDashPrep",PR_MAX=9;
+const PREP=[
+  {id:"shield",ic:"🛡️",n:"든든한 방패",d:"처음 한 번은 부딪혀도 안 다쳐요",p:300},
+  {id:"magnet",ic:"🧲",n:"자석 목걸이",d:"이번 판 내내 가까운 보석이 끌려와요",p:200},
+  {id:"card",ic:"🃏",n:"행운 카드",d:"시작하자마자 카드를 한 장 골라요",p:400}];
+function prGet(){let s=e1Get(PR_KEY,{});if(!s||typeof s!=="object")s={};if(!s.n||typeof s.n!=="object")s.n={};if(!s.off||typeof s.off!=="object")s.off={};return s;}
+const PR={shield:0,magnet:0,card:0};
+function prHTML(){
+  const s=prGet();
+  return `<div class="spSec prSec" style="--sbg:var(--wood);--shd:linear-gradient(180deg,#ffc27a,#e8681a)">
+    <div class="spHead">🎒 시작 준비물</div><div class="spTag">생존 한 판용</div>
+    <div class="prGrid">${PREP.map(it=>{const n=s.n[it.id]|0,on=n>0&&!s.off[it.id],full=n>=PR_MAX,can=!full&&coins>=it.p;
+      return `<div class="prCard${on?" on":""}"><div class="prIc">${it.ic}</div><div class="prNm">${it.n}</div><div class="prD">${it.d}</div>
+        <div class="prCnt">보유 <b>${n}</b> / ${PR_MAX}</div>
+        <button class="skBuy${can?"":" poor"}" data-pr="buy" data-v="${it.id}" type="button">${full?"가득":"🪙 "+e1N(it.p)}</button>
+        ${n?`<button class="prTg${on?" on":""}" data-pr="tg" data-v="${it.id}" type="button">${on?"다음 판에 씀":"안 씀"}</button>`:""}</div>`;}).join("")}</div>
+    <div class="spNote">생존을 시작할 때 켜 둔 준비물을 하나씩 써요 · AI 대결 · 사커 · 디펜스에서는 안 써요</div></div>`;
+}
+{const _st101=start;start=function(){
+  const r0=_st101.apply(this,arguments);
+  PR.shield=PR.magnet=PR.card=0;
+  try{if(gameMode==="survival"&&!TUT){
+    const s=prGet(),used=[];
+    for(const it of PREP){if((s.n[it.id]|0)>0&&!s.off[it.id]){s.n[it.id]=(s.n[it.id]|0)-1;PR[it.id]=1;used.push(it.ic);}}
+    if(used.length){e1Set(PR_KEY,s);setTimeout(()=>{try{if(running&&!dying)floatText(player.x,player.y-48,"준비물 "+used.join(" "),"#ffe14a");}catch(e){}},1400);}
+  }}catch(e){}
+  return r0;
+};}
+{const _up101=update;update=function(dt){
+  if(PR.card&&running&&!dying&&!pausedForCard&&!INTRO&&!(typeof WARP!=="undefined"&&WARP)&&gameMode==="survival"){
+    PR.card=0;try{showCardChoice();const t=document.getElementById("cardTitle");if(t&&cardOverlay.classList.contains("show"))t.textContent="🃏 행운 카드 · 시작 준비물";}catch(e){}
+  }
+  return _up101.apply(this,arguments);
+};}
+{const _dm101=damage;damage=function(){
+  if(PR.shield&&!dying&&!TUT&&gameMode==="survival"&&!(player.inv>0||player.shield||S.imm>0||(S.jump>0&&hitBy!=="운석 폭발"))){
+    PR.shield=0;try{hitSrc=null;}catch(e){}
+    player.inv=Math.max(player.inv,1.2);
+    try{floatText(player.x,player.y-36,"방패가 막았어요!","#9fe8ff");ringEffect(player.x,player.y,"#9fe8ff",14,.4);burst(player.x,player.y,16,"#9fe8ff");playSfx("gem");buzz([20,20,40]);}catch(e){}
+    return;
+  }
+  return _dm101.apply(this,arguments);
+};}
+{const _ug101=updateGems;updateGems=function(dt){
+  if(PR.magnet&&gameMode==="survival"&&!dying){
+    for(const g of gems){const dx=player.x-g.x,dy=player.y-g.y,d=Math.hypot(dx,dy);
+      if(d<170&&d>1){const v=Math.min(d,(240+(170-d)*4)*dt);g.x+=dx/d*v;g.y+=dy/d*v;}}
+  }
+  return _ug101.apply(this,arguments);
+};}
+/* 방패가 남아 있으면 플레이어 둘레에 얇은 고리 */
+{const _dr101=draw;draw=function(){
+  const r0=_dr101.apply(this,arguments);
+  try{if(PR.shield&&running&&!dying&&gameMode==="survival"&&typeof toScreen==="function"){
+    const [x,y]=toScreen(player.x,player.y),c=ctx,t=performance.now()/1000,r=(player.r||16)+12+Math.sin(t*4)*1.5;
+    c.save();c.globalAlpha=.75;c.strokeStyle="#9fe8ff";c.lineWidth=3;c.setLineDash([6,5]);c.lineDashOffset=-t*20;c.beginPath();c.arc(x,y,r,0,6.283);c.stroke();c.restore();}}catch(e){}
+  return r0;
+};}
+
+/* ---------- 오늘의 스킨 새로 뽑기 ---------- */
+const SKR_BASE=200;
+let skrArm=false;
+function skrCount(){const S=e1Get(SK_SHOP_KEY,null);return S&&S.d===e1Today()?(S.r|0):0;}
+const skrPrice=()=>SKR_BASE*Math.pow(2,Math.min(8,skrCount()));
+const skrPool=()=>AN_SKINS.filter(s=>!skOwned(s.id)&&(ownedDeers.includes(s.a)||!/^fu_/.test(s.a)));
+{const _sl101=skShopList;skShopList=function(){const L=_sl101.apply(this,arguments);return Array.isArray(L)?L.slice(0,5):L;};}
+function skReroll(){
+  const price=skrPrice(),pool=skrPool();if(pool.length<=5)return false;
+  if(coins<price){e1Toast("🪙 코인이 "+e1N(price-coins)+"개 부족해요",true);try{playSfx("hurt");buzz(40);}catch(e){}return false;}
+  const d=e1Today(),cur=skShopList(),r=skrCount()+1;
+  const rng=skRng(skHash(d+"|"+(typeof pid!=="undefined"?pid:"")+"|"+(myName||"")+"|r"+r));
+  const sh=L=>{L=L.slice();for(let i=L.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[L[i],L[j]]=[L[j],L[i]];}return L;};
+  const fresh=pool.filter(s=>!cur.includes(s.id)),old=pool.filter(s=>cur.includes(s.id));
+  const L=sh(fresh.filter(s=>ownedDeers.includes(s.a))).concat(sh(fresh.filter(s=>!ownedDeers.includes(s.a))),sh(old)).slice(0,5).map(s=>s.id);
+  coins-=price;saveMeta();e1Set(SK_SHOP_KEY,{d,L,r});e1Cur();
+  try{playSfx("buy");buzz([15,25,15]);}catch(e){}
+  e1Toast("👕 오늘의 스킨을 새로 뽑았어요");
+  return true;
+}
+
+/* ---------- 행운 부적 (강화) ---------- */
+const CH={sel:0},CH_UP=.1,CH_MAX=3,CH_P={n:6,f:15};
+function chInfo(id){
+  if(!ownedDeers.includes(id))return null;const L=lvOf(id);if(L>=10)return null;
+  const n=L+1,fu=isFu(id),base=(fu?FU_RATE:ENH_RATE)[n]||1;if(base>=1)return null;
+  const maxK=Math.min(CH_MAX,Math.ceil((1-base)/CH_UP-1e-9)),k=Math.max(0,Math.min(CH.sel,maxK)),unit=fu?CH_P.f:CH_P.n;
+  return{n,fu,base,k,maxK,unit,price:k*unit,rate:Math.min(1,base+k*CH_UP),cost:(fu?FU_COST:ENH_COST)[n]||0};
+}
+{const _de101=doEnhance;doEnhance=function(id){
+  const c=chInfo(id);if(!c||!c.k||stones<c.cost)return _de101.apply(this,arguments);
+  if(permanentGems<c.price){e1Toast("💎 보석이 "+(c.price-permanentGems)+"개 부족해요 · 부적을 줄여 보세요",true);try{playSfx("hurt");buzz(40);}catch(e){}return;}
+  permanentGems-=c.price;saveMeta();
+  const A=c.fu?FU_RATE:ENH_RATE,b=A[c.n];A[c.n]=c.rate;
+  try{return _de101.apply(this,arguments);}finally{A[c.n]=b;e1Cur();}
+};}
+function chInject(id){
+  try{const btn=anDetail.querySelector("[data-x=enh]");if(!btn||anDetail.querySelector(".chRow"))return;
+    const c=chInfo(id);if(!c)return;
+    btn.insertAdjacentHTML("beforebegin",`<div class="chRow${c.k?" on":""}"><div class="chL"><b>🍀 행운 부적</b><small>한 장에 성공률 +10%p · 💎 ${c.unit}</small></div>
+      <div class="chStep"><button type="button" data-ch="-"${c.k<=0?" disabled":""}>−</button><b>${c.k}</b><button type="button" data-ch="+"${c.k>=c.maxK?" disabled":""}>+</button></div></div>`);
+    if(c.k){const rt=anDetail.querySelector(".enhHead .rt");if(rt){rt.innerHTML=`성공 ${Math.round(c.base*100)}% → <b>${Math.round(c.rate*100)}%</b>`;rt.classList.add("ch");}
+      const pr=btn.querySelector(".price");if(pr)pr.insertAdjacentHTML("beforeend",` <span class="chPr${permanentGems>=c.price?"":" poor"}">+ 💎 ${c.price}</span>`);}
+  }catch(e){}
+}
+{const _rad101=renderAnimalDetail;renderAnimalDetail=function(id){const r=_rad101.apply(this,arguments);chInject(id);return r;};}
+{const _fd101=fuDetail;fuDetail=function(id){const r=_fd101.apply(this,arguments);chInject(id);return r;};}
+anDetail.addEventListener("click",e=>{
+  const b=e.target.closest&&e.target.closest("[data-ch]");if(!b||!anDetail.contains(b))return;e.stopPropagation();
+  const id=anDetail.dataset.id,c=chInfo(id);if(!c)return;
+  CH.sel=Math.max(0,Math.min(c.maxK,c.k+(b.dataset.ch==="+"?1:-1)));
+  try{playSfx("click");}catch(er){}
+  const y=anDetail.scrollTop;renderAnimalDetail(id);anDetail.scrollTop=y;
+},true);
+
+/* ---------- 전설 상자 ---------- */
+const LG_PRICE=50,LG_SLOTS=4;
+const LG_TABLE=[["coin",18],["stone",40],["skin",14],["epic",16],["legendary",12]];
+const LG_COIN=[[150,35],[200,30],[300,22],[500,13]],LG_STONE=[[4,35],[6,30],[8,22],[12,13]];
+const LG_DUP={common:4,rare:8,epic:16,legendary:30,mythic:40};
+let lgBusy=false;
+function lgTable(){return LG_TABLE.filter(([k])=>k==="coin"||k==="stone"||k==="skin"||boxPool(k).length);}
+function lgOddsHTML(){const tb=lgTable(),tot=tb.reduce((s,r)=>s+r[1],0);
+  return tb.map(([k,p])=>{const v=p/tot*100,nm=k==="coin"?"🪙 코인":k==="stone"?STONE_IC+" 강화석":k==="skin"?"👕 스킨":rarityNames[k],col=k==="coin"?"#ffd24a":k==="stone"?"#c9a0ff":k==="skin"?"#ff9ad5":RCOL[k];
+    return `<span style="--rc:${col}">${nm} ${v.toFixed(0)}%</span>`;}).join("");}
+function lgRoll(){
+  const got=new Set(ownedDeers),gotSk=new Set(skOwn),out=[];let big=false;
+  const one=force=>{
+    const tb=force?lgTable().filter(([k])=>k!=="coin"&&k!=="stone"):lgTable(),k=wpick(tb);
+    if(k==="coin")return{k:"coin",v:wpick(LG_COIN)};
+    if(k==="stone")return{k:"stone",v:wpick(LG_STONE)};
+    if(k==="skin"){
+      const all=AN_SKINS.filter(s=>!gotSk.has(s.id)&&(got.has(s.a)||!/^fu_/.test(s.a))),mine=all.filter(s=>got.has(s.a));
+      const pool=mine.length&&Math.random()<.7?mine:all;
+      if(!pool.length)return{k:"stone",v:15,big:1};
+      const s=pool[Math.floor(Math.random()*pool.length)];gotSk.add(s.id);return{k:"skin",id:s.id};
+    }
+    const pool=boxPool(k);if(!pool.length)return{k:"stone",v:LG_DUP[k]||8,big:1};
+    const d=pool[Math.floor(Math.random()*pool.length)];
+    if(got.has(d.id))return{k:"stone",v:LG_DUP[k]||8,big:1};
+    got.add(d.id);return{k:"animal",d};
+  };
+  for(let i=0;i<LG_SLOTS;i++){const it=one(i===LG_SLOTS-1&&!big);if(it.k==="animal"||it.k==="skin"||it.big)big=true;out.push(it);}
+  const ord=it=>it.k==="coin"?0:it.k==="stone"?1:it.k==="skin"?2:3+BOX_RK[it.d.r];
+  return out.sort((a,b)=>ord(a)-ord(b));
+}
+let _lgN=0;
+function lgBoxSVG(){
+  const u="lg"+(++_lgN);
+  return `<svg class="wbSvg lgSvg" viewBox="0 0 160 150" role="img" aria-label="전설 상자"><defs>
+    <linearGradient id="${u}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset=".5" stop-color="#ffc53a"/><stop offset="1" stop-color="#c77a10"/></linearGradient>
+    <linearGradient id="${u}r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a7a"/><stop offset="1" stop-color="#a0142e"/></linearGradient></defs>
+    <ellipse cx="80" cy="136" rx="56" ry="8" fill="rgba(0,0,0,.3)"/>
+    <path d="M26 76 L134 76 L128 132 L32 132 Z" fill="url(#${u}r)" stroke="#2b160b" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M30 92 L130 92 M31 114 L129 114" stroke="#5a0a18" stroke-width="3" opacity=".6"/>
+    <rect x="22" y="70" width="116" height="14" rx="5" fill="url(#${u}g)" stroke="#2b160b" stroke-width="4"/>
+    <path d="M24 72 Q80 24 136 72 Z" fill="url(#${u}r)" stroke="#2b160b" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M40 66 Q80 34 120 66" fill="none" stroke="url(#${u}g)" stroke-width="6" stroke-linecap="round"/>
+    <rect x="70" y="40" width="20" height="92" rx="4" fill="url(#${u}g)" stroke="#2b160b" stroke-width="4"/>
+    <rect x="64" y="80" width="32" height="26" rx="6" fill="url(#${u}g)" stroke="#2b160b" stroke-width="4"/>
+    <use href="#stoneG" transform="translate(80,93) scale(.62)"/>
+    <path d="M56 26 L62 10 L72 20 L80 4 L88 20 L98 10 L104 26 Z" fill="url(#${u}g)" stroke="#2b160b" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="80" cy="16" r="3" fill="#ff3a5a" stroke="#2b160b" stroke-width="1.5"/>
+    <g fill="#fff" class="lgSpk"><path d="M20 40 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z"/><path d="M142 48 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z"/><path d="M132 14 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2z"/></g>
+  </svg>`;
+}
+function lgHTML(){
+  const can=permanentGems>=LG_PRICE;
+  return `<div class="spSec lgSec" style="--sbg:linear-gradient(180deg,#7a3a12,#3a1606);--shd:linear-gradient(180deg,#fff08a,#ffb01a)">
+    <div class="spHead">👑 전설 상자</div><div class="spTag">보상 4개 · 큰 보상 확정</div>
+    <div class="wbRow"><div class="wbArt lgArt"><div class="chestRays"></div><div class="boxArt">${lgBoxSVG()}</div></div>
+      <div class="wbInfo"><h3>영웅 이상 · 스킨!</h3>
+        <div class="wbList"><span class="sure">🎁 큰 보상 1개 확정</span><span>👕 스킨</span><span>🐾 영웅 · 전설</span></div>
+        <div class="wbOdds">${lgOddsHTML()}</div>
+        <button class="spBuy lgBuy${can?"":" no"}" data-lg="1" type="button">열기 <span class="pr">💎 ${LG_PRICE}</span></button></div></div>
+    <div class="spNote">큰 보상 = 새 동물 · 새 스킨 · 이미 가진 동물이면 강화석 많이 (영웅 16 · 전설 30)</div></div>`;
+}
+function buyLegend(free){
+  if(lgBusy||(typeof boxBusy!=="undefined"&&boxBusy))return;
+  if(!free&&permanentGems<LG_PRICE){e1Toast("💎 보석이 "+(LG_PRICE-permanentGems)+"개 부족해요",true);try{playSfx("hurt");buzz(40);}catch(e){}return;}
+  lgBusy=true;setTimeout(()=>{lgBusy=false;},90000);
+  if(!free)permanentGems-=LG_PRICE;
+  const items=lgRoll(),sum={n:1,cost:free?0:LG_PRICE,coin:0,stone:0,an:[],lg:1,sk:[]};
+  for(const it of items){
+    if(it.k==="animal"){if(!ownedDeers.includes(it.d.id)){ownedDeers.push(it.d.id);sum.an.push(it.d);}}
+    else if(it.k==="stone"){stones+=it.v;sum.stone+=it.v;}
+    else if(it.k==="coin"){coins+=it.v;sum.coin+=it.v;}
+    else if(it.k==="skin"){if(!skOwn.includes(it.id)){skOwn.push(it.id);sum.sk.push(it.id);}}
+  }
+  saveDeers();saveMeta();if(sum.sk.length)skSave();
+  try{Ach.check();}catch(e){}try{ach95Check();}catch(e){}
+  try{playSfx("buy");buzz([15,25,15]);}catch(e){}
+  const fin=()=>{lgBusy=false;try{renderShop();}catch(e){}e1Cur();
+    const q=sum.sk.slice();const next=()=>{const id=q.shift();if(!id)return;skReveal(id);
+      const ov=[...document.querySelectorAll(".skRev")].pop();if(!ov)return;
+      const mo=new MutationObserver(()=>{if(!ov.isConnected){mo.disconnect();setTimeout(next,120);}});mo.observe(game,{childList:true});};
+    next();};
+  const show=items.filter(it=>it.k!=="skin");
+  if(!show.length){fin();return;}
+  try{showBoxRewards(show,fin,sum);
+    const ov=[...document.querySelectorAll(".rvOv.rvBx")].pop();if(ov){ov.classList.add("lgBx");const bx=ov.querySelector(".rvBox");if(bx)bx.innerHTML=lgBoxSVG();}
+  }catch(e){try{reportErr(e);}catch(er){}fin();}
+}
+{const _sbr101=showBoxResult;showBoxResult=function(sum,done){
+  const r0=_sbr101.apply(this,arguments);
+  try{if(sum&&sum.lg){const ov=[...document.querySelectorAll(".bxRes")].pop();if(ov){ov.classList.add("lgRes");
+    const t=ov.querySelector(".bxResTop");if(t)t.textContent="👑 전설 상자 결과";
+    const s=ov.querySelector(".bxResSub");if(s)s.textContent=sum.cost?"전설 상자 · 💎 "+sum.cost+" 사용":"전설 상자 (개발자 패널 · 공짜)";
+    const row=ov.querySelector(".bxResRow");if(row)row.insertAdjacentHTML("beforeend",`<div class="bxRI"><span class="ic">👕</span><b>${sum.sk.length}</b><small>새 스킨</small></div>`);
+    if(sum.sk.length){const no=ov.querySelector(".bxNone");if(no)no.innerHTML="새 스킨이 나왔어요! 닫으면 바로 보여 줘요";}
+  }}}catch(e){}
+  return r0;
+};}
+
+/* ---------- 상점 화면에 넣기 ---------- */
+{const _rs101=renderShop;renderShop=function(){
+  const r0=_rs101.apply(this,arguments);
+  try{const y=shopScreen.scrollTop,w=shopScreen.querySelector(".spWrap");if(!w)return r0;
+    const mk=h=>{const b=document.createElement("div");b.innerHTML=h;return b.firstElementChild;};
+    /* 광산 : 맨 위 (출석 · 오늘의 스킨 다음) */
+    const sk=w.querySelector(".skShop"),dl=w.querySelector(".spDaily"),mn=mk(mnHTML());
+    if(sk)sk.after(mn);else if(dl)dl.after(mn);else w.prepend(mn);
+    /* 오늘의 스킨 : 새로 뽑기 */
+    if(sk&&skrPool().length>5){const p=skrPrice(),note=sk.querySelector(".spNote"),arm=skrArm;
+      const h=`<button class="skRr${coins>=p?"":" poor"}${arm?" arm":""}" data-skr="1" type="button">${arm?"한 번 더 누르면 새로 뽑아요":`🔄 오늘의 스킨 새로 뽑기 <span>🪙 ${e1N(p)}</span>`}</button>`;
+      if(note)note.insertAdjacentHTML("beforebegin",h);else sk.insertAdjacentHTML("beforeend",h);}
+    /* 전설 상자 · 시작 준비물 : 와일드 박스 다음 */
+    const wb=[...w.querySelectorAll(".spSec")].find(x=>x.querySelector(".wbRow")&&x.querySelector('[data-a="box"]'));
+    const lg=mk(lgHTML()),pr=mk(prHTML());
+    if(wb){wb.after(lg);lg.after(pr);}else{w.append(lg);w.append(pr);}
+    shopScreen.scrollTop=y;
+  }catch(e){}
+  return r0;
+};}
+shopScreen.addEventListener("click",e=>{
+  const b=e.target.closest&&e.target.closest("[data-mn],[data-pr],[data-lg],[data-skr]");if(!b||!shopScreen.contains(b))return;
+  e.stopPropagation();
+  if(b.dataset.mn==="claim"){const a=mnClaim();if(a){try{playSfx("gem");buzz([15,25,15]);const q=b.getBoundingClientRect();domConfetti(q.left+q.width/2,q.top,18);}catch(er){}e1Toast("⛏️ 강화석 +"+a);}else{e1Toast("아직 쌓인 강화석이 없어요",true);}renderShop();try{refreshDailyBtn();}catch(er){}return;}
+  if(b.dataset.mn==="up"){if(mnUp())renderShop();return;}
+  if(b.dataset.pr){const it=PREP.find(x=>x.id===b.dataset.v);if(!it)return;const s=prGet();
+    if(b.dataset.pr==="buy"){const n=s.n[it.id]|0;if(n>=PR_MAX){e1Toast("더 가질 수 없어요 · 최대 "+PR_MAX+"개",true);return;}
+      if(coins<it.p){e1Toast("🪙 코인이 "+e1N(it.p-coins)+"개 부족해요",true);try{playSfx("hurt");buzz(40);}catch(er){}return;}
+      coins-=it.p;s.n[it.id]=n+1;if(n===0)delete s.off[it.id];e1Set(PR_KEY,s);saveMeta();e1Cur();
+      try{playSfx("buy");buzz(15);}catch(er){}e1Toast(it.ic+" "+it.n+" · 보유 "+(n+1)+"개");}
+    else if(b.dataset.pr==="tg"){if(s.off[it.id])delete s.off[it.id];else s.off[it.id]=1;e1Set(PR_KEY,s);try{playSfx("click");}catch(er){}}
+    renderShop();return;}
+  if(b.dataset.lg){buyLegend();return;}
+  if(b.dataset.skr){if(!skrArm){skrArm=true;try{playSfx("click");}catch(er){}renderShop();setTimeout(()=>{if(skrArm){skrArm=false;if(shopScreen.classList.contains("on"))renderShop();}},3500);return;}
+    skrArm=false;skReroll();renderShop();return;}
+},true);
+
+/* =========================================================
+   개발자 패널 맨 아래 : (101) 자원 쓸 곳 · 버는 길
+========================================================= */
+(function(){
+  const body=document.querySelector("#devPanel #dvBody");if(!body)return;
+  const R=(btns)=>'<div class="r">'+btns.map(([id,t])=>`<button id="${id}">${t}</button>`).join("")+"</div>";
+  body.insertAdjacentHTML("beforeend",'<h4>(101) 자원 쓸 곳 · 버는 길</h4><div id="dv101S" style="font-size:11px;line-height:1.5;opacity:.9"></div>'
+   +R([["dv101G","💎 +500 · 🪙 +20000 · 강화석 +300"]])
+   +'<div style="font-size:10.5px;opacity:.75;margin-top:4px">WP 티어 보상</div>'
+   +R([["dv101T1","티어 보상 미리보기 (지금 티어)"],["dv101T4","다음 티어까지 WP 올리기 → 진짜 보상"]])
+   +R([["dv101T2","지난 티어 보상 창 띄우기"],["dv101T3","티어 보상 기록 0으로"]])
+   +'<div style="font-size:10.5px;opacity:.75;margin-top:4px">강화석 광산</div>'
+   +R([["dv101M1","광산 +1시간"],["dv101M2","광산 가득 채우기"],["dv101M3","광산 Lv 1로"],["dv101M4","광산 Lv 10으로"]])
+   +'<div style="font-size:10.5px;opacity:.75;margin-top:4px">시작 준비물</div>'
+   +R([["dv101P1","준비물 +1씩"],["dv101P2","준비물 모두 0"],["dv101P3","준비물 켜고 생존 시작"]])
+   +'<div style="font-size:10.5px;opacity:.75;margin-top:4px">전설 상자 · 오늘의 스킨 · 멀티 보상</div>'
+   +R([["dv101L1","전설 상자 공짜로 열기"],["dv101L2","전설 상자 1000번 계산"]])
+   +R([["dv101S1","스킨 새로 뽑기 횟수 0으로"],["dv101W1","오늘 승리 보상 기록 지우기"],["dv101W2","승리 보상 한 번 받아 보기"]])
+   +'<div style="font-size:10.5px;opacity:.75">광산은 실제 시간으로 쌓여요 · +1시간은 마지막으로 받은 시각을 1시간 앞으로 옮겨요</div>'
+   +'<div id="dv101Msg" style="font-size:11px;color:#ffd76a;min-height:14px;white-space:pre-line"></div>');
+  const msg=t=>{const m=document.getElementById("dv101Msg");if(m)m.textContent=t;};
+  const close=()=>{const x=document.getElementById("dvX");if(x)x.click();};
+  const stat=()=>{const s=document.getElementById("dv101S");if(!s)return;
+    try{const m=mnGet(),p=prGet(),w=mwState();
+      s.textContent=`티어 최고 ${TIERS[tierMax()].n} · 보상 받은 티어 ${TIERS[trwGet()].n} · 광산 Lv ${m.lv} (${mnAmt(m).toFixed(2)}/${MN_LV[m.lv].c}) · 준비물 🛡️${p.n.shield|0} 🧲${p.n.magnet|0} 🃏${p.n.card|0} · 오늘 승리 보상 ${w.n|0}/${MW_CAP} · 스킨 새로 뽑기 ${skrCount()}번 (다음 🪙 ${skrPrice()})`;}catch(e){s.textContent="상태를 읽지 못했어요";}};
+  stat();setInterval(stat,1000);
+  const mnT=dh=>{const m=mnGet();e1Set(MN_KEY,{lv:m.lv,t:m.t-dh*3600000});};
+  body.addEventListener("click",e=>{
+    const b=e.target.closest&&e.target.closest("button");if(!b||!body.contains(b)||!/^dv101/.test(b.id))return;const id=b.id;
+    if(id==="dv101G"){permanentGems+=500;coins+=20000;stones+=300;saveMeta();e1Cur();msg("재화를 넣었어요");}
+    else if(id==="dv101T1"){close();tierUpShow(Math.max(1,tierIdx(wpGet())),true);}
+    else if(id==="dv101T4"){const i=tierIdx(wpGet());if(i>=TIERS.length-1){msg("이미 챔피언이에요");return;}
+      tierMaxSet(Math.max(tierMax(),i));close();wpAdd(TIERS[i+1].min-wpGet());msg(TIERS[i+1].n+" 달성 · 1.5초 뒤에 보상과 함께 떠요");}
+    else if(id==="dv101T2"){if(!trwPending()){if(tierMax()<1){msg("티어 최고 기록이 브론즈라 받을 보상이 없어요 · 먼저 WP를 올려 주세요");return;}trwSet(0);}close();trwPopup(true);}
+    else if(id==="dv101T3"){trwSet(0);msg("티어 보상 기록을 지웠어요 · 다음에 티어를 처음 달성하면 그 아래 티어 보상도 한꺼번에 받아요");}
+    else if(id==="dv101M1"){mnT(1);msg("광산 +1시간");}
+    else if(id==="dv101M2"){const m=mnGet();mnT(MN_LV[m.lv].c/MN_LV[m.lv].r+1);try{refreshDailyBtn();}catch(er){}msg("광산을 가득 채웠어요 · 상점 버튼에 알림 점이 떠요");}
+    else if(id==="dv101M3"||id==="dv101M4"){const m=mnGet();e1Set(MN_KEY,{lv:id==="dv101M3"?1:10,t:m.t});msg("광산 Lv "+(id==="dv101M3"?1:10));}
+    else if(id==="dv101P1"){const s=prGet();for(const it of PREP)s.n[it.id]=Math.min(PR_MAX,(s.n[it.id]|0)+1);e1Set(PR_KEY,s);msg("준비물을 하나씩 넣었어요");}
+    else if(id==="dv101P2"){e1Set(PR_KEY,{n:{},off:{}});msg("준비물을 모두 지웠어요");}
+    else if(id==="dv101P3"){const s=prGet();for(const it of PREP)s.n[it.id]=Math.max(1,s.n[it.id]|0);s.off={};e1Set(PR_KEY,s);close();
+      try{if(running)goToMenu();}catch(er){}setTimeout(()=>{try{chooseMode("survival");document.getElementById("startBtn").click();}catch(er){}},300);}
+    else if(id==="dv101L1"){close();buyLegend(true);}
+    else if(id==="dv101L2"){const N=1000,c={coin:0,stone:0,skin:0,animal:0,big:0},v={coin:0,stone:0};
+      for(let i=0;i<N;i++){const L=lgRoll();let big=false;for(const it of L){c[it.k]++;if(it.k==="coin")v.coin+=it.v;if(it.k==="stone")v.stone+=it.v;if(it.k!=="coin"&&!(it.k==="stone"&&!it.big))big=true;}if(big)c.big++;}
+      msg(`전설 상자 ${N}번 (지금 가진 것 기준 · 실제로 주지 않음)\n한 상자 평균 : 🪙 ${(v.coin/N).toFixed(0)} · 강화석 ${(v.stone/N).toFixed(1)} · 새 동물 ${(c.animal/N).toFixed(2)} · 새 스킨 ${(c.skin/N).toFixed(2)}\n큰 보상 있는 상자 ${(c.big/N*100).toFixed(0)}%`);}
+    else if(id==="dv101S1"){const S=e1Get(SK_SHOP_KEY,null);if(S){S.r=0;e1Set(SK_SHOP_KEY,S);}msg("스킨 새로 뽑기 횟수를 0으로 · 다음은 🪙 "+SKR_BASE);}
+    else if(id==="dv101W1"){e1Set(MW_KEY,{d:e1Today(),n:0});msg("오늘 승리 보상 기록을 지웠어요");}
+    else if(id==="dv101W2"){const r=mwGive();msg(r.g?`강화석 +${r.g} · 오늘 ${r.n}/${MW_CAP}`:"오늘 승리 보상을 다 받았어요");}
+    stat();
   });
 })();
 
